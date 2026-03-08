@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC 26 - Ïáíá ÍÓÇã ÇáÔÇãá</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Rajdhani:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #00ff87;
+    --dark-green: #00c96b;
+    --bg: #050a0e;
+    --card: #0d1a22;
+    --card2: #0a1520;
+    --accent: #ff6b35;
+    --gold: #ffd700;
+    --text: #e8f4f8;
+    --muted: #7a9db0;
+    --border: rgba(0,255,135,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+    direction: rtl;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    padding: 2rem;
+    background: 
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0,255,135,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 40% at 80% 100%, rgba(0,200,255,0.08) 0%, transparent 60%),
+      var(--bg);
+    overflow: hidden;
+  }
+
+  .pitch-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,255,135,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,255,135,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: gridMove 20s linear infinite;
+  }
+
+  @keyframes gridMove {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(60px); }
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--green), var(--dark-green));
+    color: #050a0e;
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    padding: 0.4rem 1.2rem;
+    border-radius: 50px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    animation: fadeDown 0.8s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(4rem, 12vw, 9rem);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    animation: fadeDown 0.9s ease 0.1s both;
+  }
+
+  .hero h1 span.green { color: var(--green); text-shadow: 0 0 40px rgba(0,255,135,0.5); }
+
+  .hero-sub {
+    font-size: clamp(1.4rem, 4vw, 2.2rem);
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 1rem;
+    animation: fadeDown 0.9s ease 0.2s both;
+  }
+
+  .hero-desc {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 520px;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+    animation: fadeDown 0.9s ease 0.3s both;
+  }
+
+  .hero-scroll {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: fadeDown 0.9s ease 0.4s both;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--green), var(--dark-green));
+    color: #050a0e;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    padding: 0.9rem 2.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+  }
+
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,255,135,0.35); }
+
+  /* ===== NAV ===== */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(5,10,14,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: 50px;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+
+  nav a:hover {
+    color: var(--green);
+    border-color: var(--border);
+    background: rgba(0,255,135,0.06);
+  }
+
+  /* ===== SECTIONS ===== */
+  section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+
+  .section-title span { color: var(--green); }
+
+  .section-desc {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 3rem;
+  }
+
+  /* ===== CARDS GRID ===== */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.8rem;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 60%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--green));
+    border-radius: 2px;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0,255,135,0.35);
+    box-shadow: 0 20px 50px rgba(0,255,135,0.08);
+  }
+
+  .card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .card h3 {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 0.7rem;
+    color: var(--text);
+  }
+
+  .card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .card-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 900;
+    padding: 0.25rem 0.8rem;
+    border-radius: 50px;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .tag-green { background: rgba(0,255,135,0.12); color: var(--green); }
+  .tag-orange { background: rgba(255,107,53,0.12); color: var(--accent); }
+  .tag-gold { background: rgba(255,215,0,0.12); color: var(--gold); }
+
+  /* ===== DIVIDER ===== */
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border) 30%, var(--border) 70%, transparent);
+    margin: 0 1.5rem;
+  }
+
+  /* ===== TACTICS TABLE ===== */
+  .tactic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+
+  .tactic-card {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.25s;
+    cursor: pointer;
+  }
+
+  .tactic-card:hover {
+    border-color: var(--green);
+    background: rgba(0,255,135,0.04);
+  }
+
+  .formation {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--green);
+    margin-bottom: 0.4rem;
+  }
+
+  .tactic-card h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+
+  .tactic-card p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* ===== TIPS LIST ===== */
+  .tips-list {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .tip-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.4rem 1.6rem;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+
+  .tip-item:hover {
+    transform: translateX(-6px);
+    border-color: rgba(0,255,135,0.3);
+  }
+
+  .tip-num {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--green);
+    opacity: 0.5;
+    min-width: 3rem;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .tip-content h4 {
+    font-size: 1.05rem;
+    font-weight: 900;
+    margin-bottom: 0.4rem;
+  }
+
+  .tip-content p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+
+  /* ===== CONTROLS TABLE ===== */
+  .controls-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+
+  .control-card {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .btn-badge {
+    background: linear-gradient(135deg, #1a2d3a, #0f1e28);
+    border: 1px solid rgba(0,255,135,0.2);
+    color: var(--green);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0.4rem 0.9rem;
+    border-radius: 8px;
+    white-space: nowrap;
+    letter-spacing: 0.05em;
+  }
+
+  .control-label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  /* ===== FUT SECTION ===== */
+  .fut-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  @media (max-width: 700px) {
+    .fut-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 3.5rem; }
+  }
+
+  .fut-block {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 2rem;
+  }
+
+  .fut-block h3 {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .fut-block ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .fut-block ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-size: 0.92rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .fut-block ul li::before {
+    content: '?';
+    color: var(--green);
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+    background: var(--card2);
+  }
+
+  footer .big { font-size: 1.8rem; font-weight: 900; color: var(--green); margin-bottom: 0.5rem; }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== HIGHLIGHT BAR ===== */
+  .highlight-bar {
+    background: linear-gradient(135deg, rgba(0,255,135,0.08), rgba(0,255,135,0.02));
+    border: 1px solid rgba(0,255,135,0.2);
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .highlight-bar .icon { font-size: 1.8rem; flex-shrink: 0; }
+
+  /* ===== SKILL METER ===== */
+  .skill-meter {
+    margin-top: 0.6rem;
+    height: 5px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .skill-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--green), var(--dark-green));
+    transition: width 1.2s ease;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-8px); }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="pitch-lines"></div>
+  <div class="hero-badge">?? Ïáíá ÇáãÈÊÏÆíä ÇáÔÇãá</div>
+  <h1><span class="green">FC</span><br>26</h1>
+  <div class="hero-sub">æÏÇÚß íÇ ÍÓÇã ãä ÇáÊÚÈ ??</div>
+  <p class="hero-desc">ßá Çááí ÊÍÊÇÌ ÊÚÑİå Úä FC 26 — ãä Ãæá ÊÓÏíÏÉ áÍÏ ãÇ ÊÈäí İÑíŞ ÇáÃÍáÇã æÊİæÒ Úáì ßá Çááí ÍæÇáíß.</p>
+  <div class="hero-scroll">
+    <a href="#basics" class="btn-primary">ÇÈÏÃ ÇáÊÚáã ?</a>
+  </div>
+  <div class="scroll-indicator">
+    <span>ÇÓßÑæá ááÃÓİá</span>
+    <span style="font-size:1.2rem">?</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#basics">ÇáÃÓÇÓíÇÊ</a>
+  <a href="#controls">ÇáÃÒÑÇÑ</a>
+  <a href="#tactics">ÇáÊÔßíáÇÊ</a>
+  <a href="#strategies">ÇáÇÓÊÑÇÊíÌíÇÊ</a>
+  <a href="#fut">FUT</a>
+  <a href="#tips">äÕÇÆÍ ĞåÈíÉ</a>
+</nav>
+
+<!-- BASICS -->
+<section id="basics">
+  <div class="fade-in">
+    <div class="section-label">ÇáÈÏÇíÉ</div>
+    <h2 class="section-title">ÃÓÇÓíÇÊ <span>ÇááÚÈÉ</span></h2>
+    <p class="section-desc">ŞÈá ãÇ ÊäÒá ÇáãáÚÈ áÇÒã Êİåã Çááí íÕíÑ. åĞí Ãåã ÇáãİÇåíã Çááí ßá áÇÚÈ íÍÊÇÌåÇ.</p>
+  </div>
+
+  <div class="highlight-bar fade-in">
+    <span class="icon">??</span>
+    <div>FC 26 åæ ÊØæÑ FIFA — äİÓ ÇááÚÈÉ Çááí ÊÍÈåÇ ÈÓ ÈãíÒÇÊ ÌÏíÏÉ Òí <strong>Rush Mode</strong> æ<strong>ÊÍÓíäÇÊ ÇáĞßÇÁ ÇáÇÕØäÇÚí</strong> ááÇÚÈíä. ÅĞÇ áÚÈÊ FIFA ŞÈá¡ ãÇ ÑÇÍ ÊÖíÚ!</div>
+  </div>
+
+  <div class="cards fade-in">
+    <div class="card">
+      <span class="card-tag tag-green">ÃÓÇÓí</span>
+      <span class="card-icon">?</span>
+      <h3>ÃæÖÇÚ ÇááÚÈ ÇáÑÆíÓíÉ</h3>
+      <p>
+        <strong style="color:var(--green)">Career Mode:</strong> ÊáÚÈ ãÏÑÈ Ãæ áÇÚÈ æÊÈäí ãÓíÑÊß<br><br>
+        <strong style="color:var(--green)">FUT (Ultimate Team):</strong> ÊÈäí İÑíŞß ãä ÇáßÑæÊ<br><br>
+        <strong style="color:var(--green)">Kick Off:</strong> ãÈÇÑíÇÊ ÓÑíÚÉ ãÚ ÕÇÍÈß<br><br>
+        <strong style="color:var(--green)">Rush:</strong> æÖÚ ÌÏíÏ 5v5 ÓÑíÚ æãËíÑ
+      </p>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-orange">ãåã</span>
+      <span class="card-icon">??</span>
+      <h3>ÊŞííãÇÊ ÇááÇÚÈíä</h3>
+      <p>ßá áÇÚÈ ÚäÏå <strong style="color:var(--accent)">Overall Rating (OVR)</strong> ãä 1-99. ÇááÇÚÈæä İæŞ 85 íõÚÊÈÑæä ããÊÇÒíä. ÇáÕİÇÊ ÇáÃåã:<br><br>
+      ?? ÇáÓÑÚÉ (PAC) · ? ÇáÊÓÏíÏ (SHO) · ?? ÇáÊãÑíÑ (PAS) · ?? ÇáãåÇÑÉ (DRI) · ??? ÇáÏİÇÚ (DEF) · ?? ÇáÌÓã (PHY)</p>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-gold">ĞåÈí</span>
+      <span class="card-icon">???</span>
+      <h3>İåã ÇáãáÚÈ</h3>
+      <p>ÇáãáÚÈ ãŞÓã áÜ 3 ãäÇØŞ:<br><br>
+      <strong style="color:var(--gold)">ÇáÏİÇÚ:</strong> ÇááÇÚÈæä íÑÌÚæä æíßÓÑæä ÇáåÌãÇÊ<br><br>
+      <strong style="color:var(--gold)">ÇáæÓØ:</strong> ŞáÈ ÇááÚÈ — ÇáßÑÉ ÊãÑ ãäå<br><br>
+      <strong style="color:var(--gold)">ÇáåÌæã:</strong> ãäå ÊÌí ÇáÃåÏÇİ¡ ÇÓÍÈ ÇáãÓÇÍÉ æÊÓÏÏ</p>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-green">ÌÏíÏ</span>
+      <span class="card-icon">??</span>
+      <h3>FC IQ — ÇáĞßÇÁ ÇáÇÕØäÇÚí</h3>
+      <p>ãíÒÉ ÌÏíÏÉ İí FC 26 ÊÎáí ÇááÇÚÈíä íÊÍÑßæä ÈĞßÇÁ ÃßËÑ. ßá áÇÚÈ íİåã ÏæÑå ÈÔßá ãÎÊáİ. íãßäß ÊÚÏíá <strong style="color:var(--green)">Player Roles</strong> áßá áÇÚÈ ÚÔÇä íÊÍÑß ÈÇáØÑíŞÉ Çááí ÊÈíåÇ.</p>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-orange">ÃÓÇÓí</span>
+      <span class="card-icon">?</span>
+      <h3>ÃäæÇÚ ÇáßÑæÊ İí FUT</h3>
+      <p>
+        ?? <strong>ĞåÈíÉ:</strong> ÃİÖá äÓÎÉ ááÇÚÈ<br>
+        ?? <strong>ÈÑÊŞÇáíÉ:</strong> TOTS/TOTY — ÎÇÕÉ æãÍÏæÏÉ<br>
+        ?? <strong>ÒÑŞÇÁ:</strong> ãä ÇáãÇäÔÇİÊ (ÑÎíÕÉ ááÊÌÑÈÉ)<br>
+        ? <strong>ICON:</strong> ÃÓÇØíÑ ÇáßÑÉ¡ ÛÇáíÉ ÌÏÇğ
+      </p>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-gold">ãåã</span>
+      <span class="card-icon">?</span>
+      <h3>ÇáßíãíÇÁ (Chemistry)</h3>
+      <p>İí FUT¡ ÇááÇÚÈíä ãä äİÓ ÇáÏæÑí Ãæ ÇáÈáÏ Ãæ ÇáäÇÏí íÚØæäß <strong style="color:var(--gold)">ßíãíÇÁ ÃÚáì</strong> — æÇáßíãíÇÁ ÊÑİÚ ÃÏÇÁ ÇááÇÚÈíä. ÍÇæá ÊæÕá áÜ <strong style="color:var(--gold)">33/33</strong> ßíãíÇÁ ááİÑíŞ.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTROLS -->
+<section id="controls">
+  <div class="fade-in">
+    <div class="section-label">ÇáÊÍßã</div>
+    <h2 class="section-title">ÇáÃÒÑÇÑ <span>ÇáãåãÉ</span></h2>
+    <p class="section-desc">åĞí Ãåã ÇáÃÒÑÇÑ Çááí áÇÒã ÊÚÑİåÇ — ÓæÇÁ PS Ãæ Xbox. ãÚ ÇáæŞÊ ÑÇÍ ÊÕíÑ ÊÖÛØåÇ ÊáŞÇÆíÇğ.</p>
+  </div>
+
+  <div style="margin-bottom: 2rem;" class="fade-in">
+    <h3 style="font-size:1.1rem; font-weight:900; color:var(--green); margin-bottom:1rem;">?? ÇáåÌæã</h3>
+    <div class="controls-grid">
+      <div class="control-card"><span class="btn-badge">? / X</span><span class="control-label">ÊÓÏíÏÉ ÚÇÏíÉ</span></div>
+      <div class="control-card"><span class="btn-badge">? / Y</span><span class="control-label">ÊãÑíÑ ÚÇáí / ßÑÉ ãÚáŞÉ</span></div>
+      <div class="control-card"><span class="btn-badge">? / B</span><span class="control-label">ÃÏÇÁ ÌÓÏí / ÖÑÈ ÈÑÃÓ</span></div>
+      <div class="control-card"><span class="btn-badge">× / A</span><span class="control-label">ÊãÑíÑÉ ŞÕíÑÉ / ÊÑßíÒ</span></div>
+      <div class="control-card"><span class="btn-badge">L1 / LB</span><span class="control-label">ÊãÑíÑÉ Åáì ÇáİÑÇÛ</span></div>
+      <div class="control-card"><span class="btn-badge">R1 / RB</span><span class="control-label">ÇáÊÓÏíÏÉ ÇáãÊŞäÉ / ÈÇáÚŞÈ</span></div>
+      <div class="control-card"><span class="btn-badge">L2 / LT</span><span class="control-label">ÍãÇíÉ ÇáßÑÉ / ÊãÑíÑÉ ÚãíŞÉ</span></div>
+      <div class="control-card"><span class="btn-badge">R2 / RT</span><span class="control-label">ÇáÓÑÚÉ ÇáãİÇÌÆÉ</span></div>
+    </div>
+  </div>
+
+  <div style="margin-bottom: 2rem;" class="fade-in">
+    <h3 style="font-size:1.1rem; font-weight:900; color:var(--accent); margin-bottom:1rem;">??? ÇáÏİÇÚ</h3>
+    <div class="controls-grid">
+      <div class="control-card"><span class="btn-badge">? / X</span><span class="control-label">ÊÏÎá / ÇÓÊÑÏÇÏ ÇáßÑÉ</span></div>
+      <div class="control-card"><span class="btn-badge">? / B</span><span class="control-label">ÖÛØ Úáì ÍÇãá ÇáßÑÉ</span></div>
+      <div class="control-card"><span class="btn-badge">L2 / LT</span><span class="control-label">ÊÏÎá ÈÇáÒáŞ</span></div>
+      <div class="control-card"><span class="btn-badge">R1 / RB</span><span class="control-label">ÇáÏİÇÚ ÇáËÇäí</span></div>
+    </div>
+  </div>
+
+  <div class="highlight-bar fade-in">
+    <span class="icon">??</span>
+    <div><strong>äÕíÍÉ ÇáÃÒÑÇÑ:</strong> Ãåã Ôí ÊÊÚáãå İí ÇáÈÏÇíÉ åæ <strong style="color:var(--green)">ÇáÊãÑíÑÉ Åáì ÇáİÑÇÛ (L1+X)</strong> — åí Çááí ÊİÊÍ ÇáÏİÇÚÇÊ æÊÎáŞ İÑÕ ÍŞíŞíÉ. ÊÏÑÈ ÚáíåÇ ßËíÑ!</div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TACTICS / FORMATIONS -->
+<section id="tactics">
+  <div class="fade-in">
+    <div class="section-label">ÇáãáÚÈ</div>
+    <h2 class="section-title">ÇáÊÔßíáÇÊ <span>æÇáÃÏæÇÑ</span></h2>
+    <p class="section-desc">ÇáÊÔßíáÉ åí Çáåíßá Çááí ÊáÚÈ İíå. ÇÎÊÑ Çááí íäÇÓÈ ÃÓáæÈß — ãÇİí ÊÔßíáÉ "ÇáÃÍÓä"¡ İí Çááí ÊİåãåÇ ÃäÊ.</p>
+  </div>
+
+  <div class="tactic-grid fade-in">
+    <div class="tactic-card">
+      <div class="formation">4-3-3</div>
+      <div class="stars">?????</div>
+      <h4>ÇáÃßËÑ ÇÓÊÎÏÇãÇğ</h4>
+      <p>åÌæãíÉ ææÇÓÚÉ. ÇáÃÌäÍÉ íİÊÍæä ÇáãáÚÈ. ÇáÃİÖá ááãÈÊÏÆíä. ÖÛØ ÚÇáí.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-green">ááãÈÊÏÆíä ?</span></div>
+    </div>
+    <div class="tactic-card">
+      <div class="formation">4-2-3-1</div>
+      <div class="stars">?????</div>
+      <h4>ãÊæÇÒäÉ æãÊÚÏÏÉ</h4>
+      <p>ÏİÇÚ Şæí ÈáÇÚÈóíä İí ÇáæÓØ¡ æãÑæäÉ İí ÇáåÌæã. ãËÇáíÉ ááÊÍßã ÈÇáßÑÉ.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-orange">ãÊæÓØ</span></div>
+    </div>
+    <div class="tactic-card">
+      <div class="formation">4-4-2</div>
+      <div class="stars">?????</div>
+      <h4>ÇáßáÇÓíßí ÇáÃÕíá</h4>
+      <p>ÈÓíØÉ ææÇÖÍÉ. ãåÇÌãóíä íÖÛØÇä ÏÇÆãÇğ. ÇáæÓØ ÇáãÓØÍ ŞÏ íÊÑß İÑÇÛÇÊ.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-green">ÈÓíØÉ ?</span></div>
+    </div>
+    <div class="tactic-card">
+      <div class="formation">3-5-2</div>
+      <div class="stars">?????</div>
+      <h4>ÓíØÑÉ æÓØ ÇáãáÚÈ</h4>
+      <p>ÇáÃÈß ÇáãÊÍÑßÉ åí ÇáãİÊÇÍ. ÊÍßã ããÊÇÒ ÈÇáßÑÉ æÖÛØ ãÊæÇÕá.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-gold">ÎÈíÑ</span></div>
+    </div>
+    <div class="tactic-card">
+      <div class="formation">5-3-2</div>
+      <div class="stars">?????</div>
+      <h4>ÇáÏÑÚ ÇáÏİÇÚíÉ</h4>
+      <p>ÏİÇÚ ãäíÚ Ëã åÌæã ãÖÇÏ ÓÑíÚ. ãËÇáíÉ ÖÏ ÇáİÑŞ ÇáåÌæãíÉ.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-orange">ÏİÇÚí</span></div>
+    </div>
+    <div class="tactic-card">
+      <div class="formation">4-1-2-1-2</div>
+      <div class="stars">?????</div>
+      <h4>ÇáãÇÓ ÇáÖíŞ</h4>
+      <p>ŞæíÉ İí ÇáæÓØ áßä ÖÚíİÉ Úáì ÇáÃØÑÇİ. ÊÍÊÇÌ ÌäÇÍóíä ÓÑíÚóíä Úáì ÇáÃÈß.</p>
+      <div style="margin-top:0.8rem"><span class="card-tag tag-gold">ãÊŞÏã</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- STRATEGIES -->
+<section id="strategies">
+  <div class="fade-in">
+    <div class="section-label">ÇáÇÍÊÑÇİ</div>
+    <h2 class="section-title">ÇÓÊÑÇÊíÌíÇÊ <span>ÇáİæÒ</span></h2>
+    <p class="section-desc">åĞí åí ÇáİÑŞ Èíä ÇááÇÚÈ ÇáÚÇÏí æÇááÇÚÈ Çááí íİæÒ ÈÇÓÊãÑÇÑ. ÇŞÑÃåÇ æØÈŞåÇ.</p>
+  </div>
+
+  <div class="cards fade-in">
+    <div class="card">
+      <span class="card-tag tag-green">åÌæã</span>
+      <span class="card-icon">??</span>
+      <h3>ÇáåÌæã ÇáãÖÇÏ</h3>
+      <p>æÇÍÏÉ ãä ÃŞæì ÇáÇÓÊÑÇÊíÌíÇÊ. áãÇ ÊßÓÈ ÇáßÑÉ İí ÇáÏİÇÚ¡ <strong style="color:var(--green)">ÓÑøÚ İæÑÇğ</strong> ŞÈá ãÇ ÇáÎÕã íÑÌÚ. ÇááÇÚÈ ÇáÓÑíÚ + ÊãÑíÑÉ ÚãíŞÉ = åÏİ ãÖãæä 90% ãä ÇáæŞÊ.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:90%"></div></div>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-orange">æÓØ</span>
+      <span class="card-icon">??</span>
+      <h3>ÇáÖÛØ ÇáÚÇáí</h3>
+      <p>ÇÖÛØ Úáì ÇáÎÕã İí äÕİå. ÇÓÊÎÏã <strong style="color:var(--accent)">L2/LT</strong> ááÖÛØ ÇáİÑÏí æ<strong style="color:var(--accent)">R1/RB</strong> áÒãíá íÓÇÚÏ. ÎØÑ: íÓÊåáß ØÇŞÉ ÇááÇÚÈíä — ÇÍĞÑ İí ÇáÔæØ ÇáËÇäí.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:75%"></div></div>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-gold">ÊßÊíß</span>
+      <span class="card-icon">??</span>
+      <h3>ÊŞØíÚ ÇáÏİÇÚ</h3>
+      <p>ÈÏá ãÇ ÊÍÇæá ÊÎÊÑŞ ãä ÇáãäÊÕİ¡ <strong style="color:var(--gold)">ÇáÚÈ Úáì ÇáÃØÑÇİ</strong> Ëã ŞØÚ Åáì ÇáÏÇÎá. ÇáÊãÑíÑÉ ÇáÚÑÖíÉ ááãåÇÌã ÇáÍÑ ÃÎØÑ ãä Ãí ãåÇÑÉ İÑÏíÉ.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:85%"></div></div>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-green">ÊÓÏíÏ</span>
+      <span class="card-icon">??</span>
+      <h3>ÇáÊÓÏíÏ ÇáĞßí</h3>
+      <p>áÇ ÊÊÓÏÏ ãä Ãí ãßÇä! ÃİÖá ÒæÇíÇ ÇáÊÓÏíÏ: <strong style="color:var(--green)">ÏÇÎá ãäØŞÉ ÇáÌÒÇÁ</strong>¡ ÒÇæíÉ 45 ÏÑÌÉ ãä íãíä Ãæ íÓÇÑ. æÊĞßÑ: ÇáÊÓÏíÏ ÈÇáŞÏã ÇáÃŞæì ÏÇÆãÇğ ÃİÖá.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:80%"></div></div>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-orange">ÏİÇÚ</span>
+      <span class="card-icon">???</span>
+      <h3>ÇáÏİÇÚ ÇáãæÖÚí</h3>
+      <p>ÃßÈÑ ÎØÃ ááãÈÊÏÆíä: ÇáÖÛØ ÇáÏÇÆã = İÑÇÛÇÊ ßÈíÑÉ. ÈÏáÇğ ãä ßĞÇ¡ <strong style="color:var(--accent)">ÇÍÌÈ ÇáãÓÇÑÇÊ</strong> æÎáí ÇáÎÕã íÃÊí Åáíß. ÇáÕÈÑ İí ÇáÏİÇÚ íßÓÈ ÃßËÑ.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:70%"></div></div>
+    </div>
+    <div class="card">
+      <span class="card-tag tag-gold">ãÊŞÏã</span>
+      <span class="card-icon">?</span>
+      <h3>ÇáãåÇÑÇÊ ÇáÃÓÇÓíÉ</h3>
+      <p>ÇÈÏÃ ÈÜ <strong style="color:var(--gold)">La Croqueta</strong> (ÊÍÑß ÌÇäÈí ÓÑíÚ) æ<strong style="color:var(--gold)">Heel-to-Heel</strong>. áÇ ÊÈÇáÛ İí ÇáãåÇÑÇÊ — ÇáãåÇÑÉ İí ÇááÍÙÉ ÇáÕÍ ÊİæŞ 10 ãåÇÑÇÊ İí ÇááÍÙÉ ÇáÛáØ.</p>
+      <div class="skill-meter"><div class="skill-fill" style="width:65%"></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FUT -->
+<section id="fut">
+  <div class="fade-in">
+    <div class="section-label">Ultimate Team</div>
+    <h2 class="section-title">Ïáíá <span>FUT</span> ÇáÔÇãá</h2>
+    <p class="section-desc">FUT åæ ÇáæÖÚ ÇáÃÔåÑ İí FC 26. ÇÈäö İÑíŞ ÇáÃÍáÇã ãä ÇáÕİÑ æÊÍÏì ÇáÚÇáã.</p>
+  </div>
+
+  <div class="fut-grid fade-in">
+    <div class="fut-block">
+      <h3>? ßíİ ÊÈÏÃ ÕÍ</h3>
+      <ul>
+        <li>ÇáÚÈ ßá ÇáÜ Squad Battles æÇáÜ Division Rivals ÇáÃÓÈæÚíÉ</li>
+        <li>Ãßãá ÇáÜ Squad Building Challenges (SBCs) ÇáÑÎíÕÉ ááÍÕæá Úáì ßÑæÊ ãÌÇäíÉ</li>
+        <li>ÈÚÉ ÇááÇÚÈíä ÇáÒíÇÏíä İæÑÇğ áÇ ÊÎÒäåã</li>
+        <li>áÇ ÊÔÊÑí áÇÚÈíä ÛÇáííä İí ÇáÈÏÇíÉ — æİÑ ÇáÜ Coins</li>
+        <li>ÇáÚÈ ßá ÇáÜ Objectives ááÍÕæá Úáì áÇÚÈíä ãÌÇäííä</li>
+        <li>ÇİÊÍ ÇáÈßÌ İí ÃæŞÇÊ ÇáÜ Promo ááÍÕæá Úáì ÃİÖá ÇáßÑæÊ</li>
+      </ul>
+    </div>
+    <div class="fut-block">
+      <h3>?? ÅÏÇÑÉ ÇáßæíäÒ ÈĞßÇÁ</h3>
+      <ul>
+        <li>ÇÔÊÑí ÇááÇÚÈíä İí íæã ÇáÌãÚÉ Çááíá — ÃÓÚÇÑ ÃÚáì æÃÍÓä</li>
+        <li>ÈÚÉ ÇááÇÚÈíä ÇáÃÍÏ Çááíá — æŞÊ ÇáĞÑæÉ İí ÇáÓæŞ</li>
+        <li>ÊÇÌÑ İí ßÑæÊ ÇáÜ Bronze/Silver ááÑÈÍ ÇáÓÑíÚ</li>
+        <li>áÇ ÊÔÊÑí ÈßÌ ÈÇáÜ Coins ÅáÇ İí ÃæŞÇÊ ÇáÜ Promo ÇáßÈíÑÉ</li>
+        <li>ÑßÒ Úáì ÈäÇÁ İÑíŞ ÈÜ ßíãíÇÁ 33 ŞÈá ãÇ ÊÔÊÑí äÌæã</li>
+      </ul>
+    </div>
+    <div class="fut-block">
+      <h3>?? ßíİ ÊİæÒ İí Division Rivals</h3>
+      <ul>
+        <li>ÇáÚÈ ÈÊÔßíáÉ ÊÚÑİåÇ Òíä æáÇ ÊÌÑÈ ÌÏíÏ İí ÇáÑÇäßÏ</li>
+        <li>áæ ÎÓÑÊ ãÈÇÑÇÊíä ãÊÊÇáíÊíä¡ æŞİ æÇÑÊÇÍ</li>
+        <li>ÇáÚÈ İí ÃæŞÇÊ ãÇ İíåÇ ßËíÑ áÇÚÈíä (ÇáÕÈÍ ãËáÇğ)</li>
+        <li>ÑßÒ Úáì ÇáÜ Skill Score ãæ ÈÓ Úáì ÇáİæÒ</li>
+        <li>ÇÌãÚ ÇáÜ Weekly Rewards ßá íæã ÅËäíä ÈáÇ ÇÓÊËäÇÁ</li>
+      </ul>
+    </div>
+    <div class="fut-block">
+      <h3>?? ÃİÖá ÇááÇÚÈíä ááãÈÊÏÆíä</h3>
+      <ul>
+        <li>ÇÈÍË Úä áÇÚÈíä ÓÑíÚíä ÈÜ PAC İæŞ 85 ßÌäÇÍóíä</li>
+        <li>ÇáãåÇÌã: íÍÊÇÌ SHO ÃÚáì ãä 80 æÌÓã Şæí PHY</li>
+        <li>ÇáæÓØ: PAS æ STAM (ÇáÊÍãá) åã ÇáÃåã</li>
+        <li>ÇáÏİÇÚ: DEF æ PACE — áÇÚÈ ÈØíÁ = ßÇÑËÉ</li>
+        <li>ÇáÍÇÑÓ: áÇ ÊÊæŞÚ ãÚÌÒÇÊ¡ ÑßÒ Úáì ÇáİÑíÏ ßáå ÃæáÇğ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TIPS -->
+<section id="tips">
+  <div class="fade-in">
+    <div class="section-label">ÇáäÕÇÆÍ ÇáĞåÈíÉ</div>
+    <h2 class="section-title">Çááí <span>ãÇ íŞæáß</span> ÅíÇå ÃÍÏ</h2>
+    <p class="section-desc">åĞí ÇáäÕÇÆÍ ÌÇÁÊ ãä ÎÈÑÉ — ÇÊÈÚåÇ æåÊáÇÍÙ ÇáİÑŞ ãä Ãæá ãÈÇÑÇÉ.</p>
+  </div>
+
+  <div class="tips-list fade-in">
+    <div class="tip-item">
+      <div class="tip-num">01</div>
+      <div class="tip-content">
+        <h4>?? ãÇ ÊáÚÈ æÃäÊ ÒÚáÇä Ãæ ÊÚÈÇä</h4>
+        <p>ÏÑÇÓÇÊ İÚáíÉ ÊËÈÊ Åä ÇáÃÏÇÁ íäÒá ÈÔßá ßÈíÑ áãÇ Êßæä ãÊÚÈ Ãæ ãÊæÊÑ. áæ ÎÓÑÊ 3 ãÑÇÊ ãÊÊÇáíÉ¡ ÃÛáŞ ÇááÚÈÉ æÇÑÌÚ ÈßÑÉ — åÊáÚÈ ÃÍÓä.</p>
+      </div>
+    </div>
+    <div class="tip-item">
+      <div class="tip-num">02</div>
+      <div class="tip-content">
+        <h4>?? ÊÚáã ÇáÊÔßíáÉ ŞÈá Ãí Ôí ËÇäí</h4>
+        <p>ŞÈá ãÇ ÊÊÚáã ãåÇÑÇÊ Ãæ ÊßÊíßÇÊ ãÚŞÏÉ¡ ÊÚáã <strong>æíä ßá áÇÚÈ íÑæÍ</strong> æÅíÔ ÏæÑå. ÅĞÇ ãÇ İåãÊ ÇáÊÔßíáÉ¡ ßá ÇáÈÇŞí ãÇ ÑÇÍ íİíÏ.</p>
+      </div>
+    </div>
+    <div class="tip-item">
+      <div class="tip-num">03</div>
+      <div class="tip-content">
+        <h4>? áÇ ÊÖÛØ ÈÏæä åÏİ</h4>
+        <p>ßá ÖÛØÉ ÒÑ ÈÏæä ÓÈÈ = ØÇŞÉ ÖÇÆÚÉ. ÇÖÛØ <strong>ÚäÏãÇ íßæä ÇáÎÕã ÈÙåÑå</strong> Ãæ áÇÚÈß ÃŞÑÈ äÇÓ. ÇáÖÛØ ÇáÃÚãì íİÊÍ İÑÇÛÇÊ Îáİ ÙåÑß.</p>
+      </div>
+    </div>
+    <div class="tip-item">
+      <div class="tip-num">04</div>
+      <div class="tip-content">
+        <h4>?? ÇáÓÑÚÉ ãæ ßá Ôí</h4>
+        <p>ÇááÇÚÈ ÇáÓÑíÚ ÈÏæä ĞßÇÁ ÊßÊíßí = áÇ Ôí. ÊÚáã <strong>ŞÑÇÁÉ ÇáãÓÇÍÇÊ</strong> — ÇááÇÚÈ ÇáĞßí íÌÏ ÇáİÑÇÛÇÊ ŞÈá ãÇ Êßæä ÓÑíÚÇğ.</p>
+      </div>
+    </div>
+    <div class="tip-item">
+      <div class="tip-num">05</div>
+      <div class="tip-content">
+        <h4>?? ÔÇåÏ áÇÚÈíä ãÍÊÑİíä</h4>
+        <p>ÃİÖá ØÑíŞÉ ááÊÚáã åí ãÔÇåÏÉ <strong>Pro Players</strong> Úáì íæÊíæÈ Ãæ ÊæíÊÔ. áÇÍÙ ßíİ íÍÑßæä ÇáßÑÉ¡ æíä íÓÏøÏæä¡ æãÊì íÖÛØæä — Ëã ØÈŞ äİÓ ÇáÃÔíÇÁ.</p>
+      </div>
+    </div>
+    <div class="tip-item">
+      <div class="tip-num">06</div>
+      <div class="tip-content">
+        <h4>?? ÊÏÑÈ İí Skill Games</h4>
+        <p>ŞÈá ßá ÌáÓÉ¡ ÎĞ 5 ÏŞÇÆŞ İí <strong>Skill Games</strong> — åÊŞæí ÑÏæÏ ÃİÚÇáß æÊÏÎá ÇááÚÈÉ æÃäÊ ãÊåíÃ. ãÇ İí áÇÚÈ ãÍÊÑİ íÈÏÃ ÈÏæä ÅÍãÇÁ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="big">ÍÓÇã ??</div>
+  <p style="margin-bottom:0.5rem">ÇáÂä ÚäÏß ßá Çááí ÊÍÊÇÌ — ãÇ ÈÇŞí ÛíÑ ÇáããÇÑÓÉ!</p>
+  <p style="color:rgba(122,157,176,0.5); font-size:0.8rem; margin-top:1rem">FC 26 · Ïáíá ÇáãÈÊÏÆíä · ÕõäÚ ÈÜ ??</p>
+</footer>
+
+<script>
+  // Intersection Observer for fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Skill meter animation on scroll
+  const meterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.skill-fill').forEach(fill => {
+          const w = fill.style.width;
+          fill.style.width = '0%';
+          setTimeout(() => fill.style.width = w, 300);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  document.querySelectorAll('.cards').forEach(el => meterObserver.observe(el));
+
+  // Smooth scroll for nav
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+</body>
+</html>
