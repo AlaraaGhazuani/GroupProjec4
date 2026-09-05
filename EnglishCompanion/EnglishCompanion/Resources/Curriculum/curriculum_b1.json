@@ -1,0 +1,1305 @@
+{
+ "level": "B1",
+ "units": [
+  {
+   "id": "b1-u1",
+   "order": 1,
+   "level": "B1",
+   "titleEn": "Experiences",
+   "titleAr": "التجارب",
+   "summaryAr": "احكِ تجاربك في الحياة باستخدام المضارع التام.",
+   "systemImage": "star.circle",
+   "lessons": [
+    {
+     "id": "b1-u1-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Present Perfect",
+     "titleAr": "المضارع التام",
+     "explanationAr": "نستخدم have/has + التصريف الثالث للحديث عن تجربة حدثت في وقت غير محدد، أو بدأت في الماضي وما زالت مستمرة.",
+     "keyPointsAr": [
+      "I have visited Turkey. (تجربة، الوقت غير مهم)",
+      "I visited Turkey in 2019. (ماضٍ بسيط، وقت محدد)",
+      "ever / never / already / yet / just تصاحب المضارع التام.",
+      "for = لمدة، since = منذ."
+     ],
+     "examples": [
+      {
+       "en": "I have never been to London.",
+       "ar": "لم أزر لندن أبدًا."
+      },
+      {
+       "en": "She has just finished her work.",
+       "ar": "أنهت عملها للتو."
+      },
+      {
+       "en": "We have lived here for ten years.",
+       "ar": "نعيش هنا منذ عشر سنوات."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I ___ never been to Japan.",
+       "options": [
+        "have",
+        "has",
+        "am"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "مع I نستخدم have."
+      },
+      {
+       "id": "b1-u1-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She has lived here ___ 2015.",
+       "options": [
+        "for",
+        "since",
+        "from"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع نقطة زمنية محددة نستخدم since."
+      },
+      {
+       "id": "b1-u1-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "Have you ___ eaten Japanese food?",
+       "acceptedAnswers": [
+        "ever"
+       ],
+       "explanationAr": "ever تُستخدم في سؤال التجربة."
+      },
+      {
+       "id": "b1-u1-l1-p4",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "I have seen him yesterday.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع yesterday نستخدم الماضي البسيط: I saw him yesterday."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 25
+    },
+    {
+     "id": "b1-u1-l2",
+     "order": 2,
+     "skill": "writing",
+     "titleEn": "Describe an Experience",
+     "titleAr": "صف تجربة",
+     "explanationAr": "اكتب فقرة من ست جمل عن تجربة مهمة في حياتك. استخدم المضارع التام في الجملة الأولى ثم انتقل إلى الماضي البسيط للتفاصيل.",
+     "keyPointsAr": [
+      "ابدأ بـ: I have always wanted to…",
+      "ثم فصّل بالماضي البسيط: Last year I…",
+      "أنهِ بأثر التجربة عليك: It taught me…"
+     ],
+     "examples": [
+      {
+       "en": "I have always wanted to learn a new language.",
+       "ar": "لطالما أردت تعلم لغة جديدة."
+      },
+      {
+       "en": "Last year I started studying English seriously.",
+       "ar": "العام الماضي بدأت دراسة الإنجليزية بجدية."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": "اكتب ست جمل عن تجربة غيّرت شيئًا فيك: ما هي؟ متى حدثت؟ وماذا تعلّمت منها؟",
+     "practice": [
+      {
+       "id": "b1-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which opening is best for describing an experience?",
+       "options": [
+        "I have always wanted to travel alone.",
+        "I travel alone.",
+        "I will travel alone."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "المضارع التام مناسب لتقديم تجربة."
+      },
+      {
+       "id": "b1-u1-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "changed",
+        "It",
+        "has",
+        "the",
+        "way",
+        "I",
+        "think"
+       ],
+       "correctSentence": "It has changed the way I think.",
+       "explanationAr": "has + التصريف الثالث changed."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b1-u1-w1",
+     "en": "experience",
+     "ar": "تجربة",
+     "example": "It was an unforgettable experience.",
+     "exampleAr": "كانت تجربة لا تُنسى.",
+     "phonetic": "/ɪkˈspɪriəns/",
+     "partOfSpeech": "noun",
+     "category": "life",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w2",
+     "en": "achieve",
+     "ar": "يحقق",
+     "example": "She achieved her goal.",
+     "exampleAr": "حققت هدفها.",
+     "phonetic": "/əˈtʃiːv/",
+     "partOfSpeech": "verb",
+     "category": "life",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w3",
+     "en": "challenge",
+     "ar": "تحدٍ",
+     "example": "Learning a language is a challenge.",
+     "exampleAr": "تعلّم لغة تحدٍ.",
+     "phonetic": "/ˈtʃælɪndʒ/",
+     "partOfSpeech": "noun",
+     "category": "life",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w4",
+     "en": "opportunity",
+     "ar": "فرصة",
+     "example": "This is a great opportunity.",
+     "exampleAr": "هذه فرصة عظيمة.",
+     "phonetic": "/ˌɑːpərˈtuːnəti/",
+     "partOfSpeech": "noun",
+     "category": "life",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w5",
+     "en": "improve",
+     "ar": "يحسّن",
+     "example": "I want to improve my speaking.",
+     "exampleAr": "أريد تحسين تحدثي.",
+     "phonetic": "/ɪmˈpruːv/",
+     "partOfSpeech": "verb",
+     "category": "learning",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w6",
+     "en": "confident",
+     "ar": "واثق",
+     "example": "He is confident in meetings.",
+     "exampleAr": "هو واثق في الاجتماعات.",
+     "phonetic": "/ˈkɑːnfɪdənt/",
+     "partOfSpeech": "adjective",
+     "category": "personality",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w7",
+     "en": "abroad",
+     "ar": "في الخارج",
+     "example": "She studied abroad for a year.",
+     "exampleAr": "درست في الخارج لمدة عام.",
+     "phonetic": "/əˈbrɔːd/",
+     "partOfSpeech": "adverb",
+     "category": "travel",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u1"
+    },
+    {
+     "id": "b1-u1-w8",
+     "en": "memorable",
+     "ar": "لا يُنسى",
+     "example": "It was a memorable trip.",
+     "exampleAr": "كانت رحلة لا تُنسى.",
+     "phonetic": "/ˈmemərəbl/",
+     "partOfSpeech": "adjective",
+     "category": "life",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b1-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "We ___ known each other for years.",
+     "options": [
+      "have",
+      "has",
+      "are"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "مع we نستخدم have."
+    },
+    {
+     "id": "b1-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«opportunity» means:",
+     "options": [
+      "مشكلة",
+      "فرصة",
+      "تجربة"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "opportunity = فرصة."
+    },
+    {
+     "id": "b1-u1-q3",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "He has worked here ___ five years.",
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanationAr": "مع المدة نستخدم for."
+    },
+    {
+     "id": "b1-u1-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "never",
+      "I",
+      "travelled",
+      "have",
+      "abroad"
+     ],
+     "correctSentence": "I have never travelled abroad.",
+     "explanationAr": "have + never + التصريف الثالث."
+    }
+   ]
+  },
+  {
+   "id": "b1-u2",
+   "order": 2,
+   "level": "B1",
+   "titleEn": "Technology and Media",
+   "titleAr": "التقنية والإعلام",
+   "summaryAr": "ناقش التقنية ووسائل التواصل وأثرها على حياتنا.",
+   "systemImage": "iphone.gen3",
+   "lessons": [
+    {
+     "id": "b1-u2-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Passive Voice",
+     "titleAr": "المبني للمجهول",
+     "explanationAr": "نستخدم المبني للمجهول عندما يكون الفاعل غير معروف أو غير مهم. الصيغة: be + التصريف الثالث.",
+     "keyPointsAr": [
+      "The app was created in 2020.",
+      "Millions of messages are sent every second.",
+      "لإضافة الفاعل نستخدم by: It was written by a student."
+     ],
+     "examples": [
+      {
+       "en": "This phone is made in China.",
+       "ar": "هذا الهاتف مصنوع في الصين."
+      },
+      {
+       "en": "The website was designed last year.",
+       "ar": "صُمِّم الموقع العام الماضي."
+      },
+      {
+       "en": "New features are added every month.",
+       "ar": "تُضاف ميزات جديدة كل شهر."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "The email ___ yesterday.",
+       "options": [
+        "sent",
+        "was sent",
+        "is sending"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "المبني للمجهول في الماضي: was + التصريف الثالث."
+      },
+      {
+       "id": "b1-u2-l1-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "These cars ___ made in Japan.",
+       "acceptedAnswers": [
+        "are"
+       ],
+       "explanationAr": "الجمع في المضارع يأخذ are."
+      },
+      {
+       "id": "b1-u2-l1-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "The book was wrote by him.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: was written — نستخدم التصريف الثالث."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    },
+    {
+     "id": "b1-u2-l2",
+     "order": 2,
+     "skill": "reading",
+     "titleEn": "Screens and Sleep",
+     "titleAr": "الشاشات والنوم",
+     "explanationAr": "اقرأ المقال القصير واستخرج الفكرة الرئيسية والأدلة.",
+     "keyPointsAr": [
+      "الفكرة الرئيسية غالبًا في الجملة الأولى أو الأخيرة.",
+      "ابحث عن الأرقام والدراسات كأدلة."
+     ],
+     "examples": [
+      {
+       "en": "Screens affect the quality of sleep.",
+       "ar": "تؤثر الشاشات على جودة النوم."
+      },
+      {
+       "en": "Researchers recommend a break before bed.",
+       "ar": "يوصي الباحثون بفاصل قبل النوم."
+      }
+     ],
+     "readingPassage": "Most of us look at a screen right before we go to bed. Researchers say this is a bad habit. The blue light from phones and laptops reduces melatonin, the hormone that tells the body it is time to sleep. In one study, people who used a phone in bed needed twenty extra minutes to fall asleep. The advice is simple: put screens away about an hour before bed, and read a paper book instead.",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What is the main idea of the text?",
+       "options": [
+        "Phones are expensive.",
+        "Using screens late at night makes sleep worse.",
+        "Blue light is used in hospitals."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "المقال كله عن أثر الشاشات ليلًا على النوم."
+      },
+      {
+       "id": "b1-u2-l2-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What do researchers suggest?",
+       "options": [
+        "Stop using phones completely.",
+        "Put screens away about an hour before sleeping.",
+        "Read only on a tablet."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "النص: put screens away about an hour before bed."
+      },
+      {
+       "id": "b1-u2-l2-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "B1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "The text says blue light helps you sleep faster.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بالعكس: الضوء الأزرق يقلل هرمون النوم."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b1-u2-w1",
+     "en": "device",
+     "ar": "جهاز",
+     "example": "This device is very fast.",
+     "exampleAr": "هذا الجهاز سريع جدًا.",
+     "phonetic": "/dɪˈvaɪs/",
+     "partOfSpeech": "noun",
+     "category": "technology",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w2",
+     "en": "screen",
+     "ar": "شاشة",
+     "example": "The screen is too bright.",
+     "exampleAr": "الشاشة ساطعة جدًا.",
+     "phonetic": "/skriːn/",
+     "partOfSpeech": "noun",
+     "category": "technology",
+     "difficulty": 2,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w3",
+     "en": "software",
+     "ar": "برمجيات",
+     "example": "The software needs an update.",
+     "exampleAr": "البرنامج يحتاج تحديثًا.",
+     "phonetic": "/ˈsɔːftwer/",
+     "partOfSpeech": "noun",
+     "category": "technology",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w4",
+     "en": "network",
+     "ar": "شبكة",
+     "example": "The network is slow today.",
+     "exampleAr": "الشبكة بطيئة اليوم.",
+     "phonetic": "/ˈnetwɜːrk/",
+     "partOfSpeech": "noun",
+     "category": "technology",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w5",
+     "en": "affect",
+     "ar": "يؤثر في",
+     "example": "Noise affects concentration.",
+     "exampleAr": "الضوضاء تؤثر في التركيز.",
+     "phonetic": "/əˈfekt/",
+     "partOfSpeech": "verb",
+     "category": "general",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w6",
+     "en": "research",
+     "ar": "بحث",
+     "example": "The research took two years.",
+     "exampleAr": "استغرق البحث سنتين.",
+     "phonetic": "/rɪˈsɜːrtʃ/",
+     "partOfSpeech": "noun",
+     "category": "academic",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w7",
+     "en": "habit",
+     "ar": "عادة",
+     "example": "Reading daily is a good habit.",
+     "exampleAr": "القراءة يوميًا عادة جيدة.",
+     "phonetic": "/ˈhæbɪt/",
+     "partOfSpeech": "noun",
+     "category": "life",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    },
+    {
+     "id": "b1-u2-w8",
+     "en": "reduce",
+     "ar": "يقلّل",
+     "example": "Try to reduce screen time.",
+     "exampleAr": "حاول تقليل وقت الشاشة.",
+     "phonetic": "/rɪˈduːs/",
+     "partOfSpeech": "verb",
+     "category": "general",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b1-u2-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "This app ___ by two students.",
+     "options": [
+      "created",
+      "was created",
+      "is creating"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مبني للمجهول في الماضي."
+    },
+    {
+     "id": "b1-u2-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«reduce» means:",
+     "options": [
+      "يزيد",
+      "يقلّل",
+      "يشرح"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "reduce = يقلّل."
+    },
+    {
+     "id": "b1-u2-q3",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "The results ___ published last week.",
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanationAr": "الجمع في الماضي يأخذ were."
+    },
+    {
+     "id": "b1-u2-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "B1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "Blue light reduces the sleep hormone.",
+     "options": [
+      "It reduces the sleep hormone.",
+      "It increases the sleep hormone.",
+      "It removes the sleep hormone."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "reduces = يقلّل."
+    }
+   ]
+  },
+  {
+   "id": "b1-u3",
+   "order": 3,
+   "level": "B1",
+   "titleEn": "Environment",
+   "titleAr": "البيئة",
+   "summaryAr": "تحدث عن البيئة والمشكلات والحلول.",
+   "systemImage": "leaf",
+   "lessons": [
+    {
+     "id": "b1-u3-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "First Conditional",
+     "titleAr": "الشرط من النوع الأول",
+     "explanationAr": "نستخدمه لنتيجة محتملة في المستقبل: If + مضارع بسيط، will + فعل.",
+     "keyPointsAr": [
+      "If we recycle more, we will reduce waste.",
+      "لا نستخدم will بعد if في هذا النوع.",
+      "يمكن عكس الترتيب: We will reduce waste if we recycle more."
+     ],
+     "examples": [
+      {
+       "en": "If it rains, we will stay home.",
+       "ar": "إذا أمطرت، سنبقى في المنزل."
+      },
+      {
+       "en": "If you study daily, you will improve fast.",
+       "ar": "إذا درست يوميًا، ستتحسن سريعًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u3-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "If we ___ water, there will be enough for everyone.",
+       "options": [
+        "will save",
+        "save",
+        "saved"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد if نستخدم المضارع البسيط."
+      },
+      {
+       "id": "b1-u3-l1-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "If you plant trees, the air ___ be cleaner.",
+       "acceptedAnswers": [
+        "will",
+        "'ll"
+       ],
+       "explanationAr": "النتيجة تأخذ will."
+      },
+      {
+       "id": "b1-u3-l1-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "If it will rain, we will cancel the trip.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: If it rains, we will cancel the trip."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    },
+    {
+     "id": "b1-u3-l2",
+     "order": 2,
+     "skill": "speaking",
+     "titleEn": "Discuss a Problem",
+     "titleAr": "ناقش مشكلة",
+     "explanationAr": "تدرب على عرض مشكلة واقتراح حل بلغة واضحة ومنظمة.",
+     "keyPointsAr": [
+      "One of the biggest problems is…",
+      "A possible solution is to…",
+      "In my opinion, we should…"
+     ],
+     "examples": [
+      {
+       "en": "One of the biggest problems is plastic waste.",
+       "ar": "من أكبر المشكلات نفايات البلاستيك."
+      },
+      {
+       "en": "A possible solution is to use reusable bags.",
+       "ar": "أحد الحلول استخدام أكياس قابلة لإعادة الاستخدام."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "One of the biggest problems in my city is traffic.",
+      "A possible solution is to improve public transport.",
+      "If people use buses, the air will be cleaner."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u3-l2-p1",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which phrase introduces a solution?",
+       "options": [
+        "The problem is that…",
+        "A possible solution is to…",
+        "I disagree because…"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "A possible solution is to… تقدّم حلًا."
+      },
+      {
+       "id": "b1-u3-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "reduce",
+        "We",
+        "plastic",
+        "should",
+        "waste"
+       ],
+       "correctSentence": "We should reduce plastic waste.",
+       "explanationAr": "should + فعل مجرد."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b1-u3-w1",
+     "en": "environment",
+     "ar": "بيئة",
+     "example": "We must protect the environment.",
+     "exampleAr": "علينا حماية البيئة.",
+     "phonetic": "/ɪnˈvaɪrənmənt/",
+     "partOfSpeech": "noun",
+     "category": "environment",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w2",
+     "en": "pollution",
+     "ar": "تلوث",
+     "example": "Air pollution is increasing.",
+     "exampleAr": "تلوث الهواء يزداد.",
+     "phonetic": "/pəˈluːʃn/",
+     "partOfSpeech": "noun",
+     "category": "environment",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w3",
+     "en": "waste",
+     "ar": "نفايات / يهدر",
+     "example": "Don't waste water.",
+     "exampleAr": "لا تهدر الماء.",
+     "phonetic": "/weɪst/",
+     "partOfSpeech": "noun",
+     "category": "environment",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w4",
+     "en": "recycle",
+     "ar": "يعيد التدوير",
+     "example": "We recycle paper at school.",
+     "exampleAr": "نعيد تدوير الورق في المدرسة.",
+     "phonetic": "/ˌriːˈsaɪkl/",
+     "partOfSpeech": "verb",
+     "category": "environment",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w5",
+     "en": "protect",
+     "ar": "يحمي",
+     "example": "Trees protect the soil.",
+     "exampleAr": "الأشجار تحمي التربة.",
+     "phonetic": "/prəˈtekt/",
+     "partOfSpeech": "verb",
+     "category": "environment",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w6",
+     "en": "energy",
+     "ar": "طاقة",
+     "example": "Solar energy is clean.",
+     "exampleAr": "الطاقة الشمسية نظيفة.",
+     "phonetic": "/ˈenərdʒi/",
+     "partOfSpeech": "noun",
+     "category": "environment",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w7",
+     "en": "climate",
+     "ar": "مناخ",
+     "example": "The climate is changing.",
+     "exampleAr": "المناخ يتغير.",
+     "phonetic": "/ˈklaɪmət/",
+     "partOfSpeech": "noun",
+     "category": "environment",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u3"
+    },
+    {
+     "id": "b1-u3-w8",
+     "en": "solution",
+     "ar": "حل",
+     "example": "We need a practical solution.",
+     "exampleAr": "نحتاج حلًا عمليًا.",
+     "phonetic": "/səˈluːʃn/",
+     "partOfSpeech": "noun",
+     "category": "general",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u3"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b1-u3-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "If we ___ now, we will arrive on time.",
+     "options": [
+      "leave",
+      "will leave",
+      "left"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "بعد if نستخدم المضارع البسيط."
+    },
+    {
+     "id": "b1-u3-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«pollution» means:",
+     "options": [
+      "تدوير",
+      "تلوث",
+      "طاقة"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "pollution = تلوث."
+    },
+    {
+     "id": "b1-u3-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "B1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "We should ___ paper and plastic.",
+     "acceptedAnswers": [
+      "recycle"
+     ],
+     "explanationAr": "recycle = يعيد التدوير."
+    },
+    {
+     "id": "b1-u3-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "If",
+      "we",
+      "save",
+      "water,",
+      "we",
+      "will",
+      "help",
+      "the",
+      "city."
+     ],
+     "correctSentence": "If we save water, we will help the city.",
+     "explanationAr": "الشرط الأول: if + مضارع، ثم will."
+    }
+   ]
+  },
+  {
+   "id": "b1-u4",
+   "order": 4,
+   "level": "B1",
+   "titleEn": "Education",
+   "titleAr": "التعليم",
+   "summaryAr": "تحدث عن الدراسة والجامعة وطرق التعلم.",
+   "systemImage": "graduationcap",
+   "lessons": [
+    {
+     "id": "b1-u4-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Relative Clauses",
+     "titleAr": "الجمل الوصلية",
+     "explanationAr": "نستخدم who للأشخاص، وwhich للأشياء، وthat للاثنين، لربط جملتين ووصف الاسم.",
+     "keyPointsAr": [
+      "The teacher who helped me is retired now.",
+      "The book which I read was excellent.",
+      "that يمكن أن تحل محل who وwhich في الكلام اليومي."
+     ],
+     "examples": [
+      {
+       "en": "This is the student who won the prize.",
+       "ar": "هذا هو الطالب الذي فاز بالجائزة."
+      },
+      {
+       "en": "The course which I took was very useful.",
+       "ar": "الدورة التي أخذتها كانت مفيدة جدًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u4-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "The man ___ lives next door is a doctor.",
+       "options": [
+        "which",
+        "who",
+        "where"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع الأشخاص نستخدم who."
+      },
+      {
+       "id": "b1-u4-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "This is the app ___ helped me learn.",
+       "options": [
+        "who",
+        "which",
+        "whose"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع الأشياء نستخدم which."
+      },
+      {
+       "id": "b1-u4-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "The city ___ I was born is small.",
+       "acceptedAnswers": [
+        "where"
+       ],
+       "explanationAr": "مع الأماكن نستخدم where."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    },
+    {
+     "id": "b1-u4-l2",
+     "order": 2,
+     "skill": "listening",
+     "titleEn": "A Study Tip",
+     "titleAr": "نصيحة للدراسة",
+     "explanationAr": "استمع إلى نصيحة قصيرة عن الدراسة، ودوّن الفكرة الرئيسية والخطوات.",
+     "keyPointsAr": [
+      "ركّز على الكلمات الدالة: first, then, finally.",
+      "لا تكتب كل شيء، اكتب الكلمات المفتاحية فقط."
+     ],
+     "examples": [
+      {
+       "en": "Study in short sessions.",
+       "ar": "ادرس في جلسات قصيرة."
+      },
+      {
+       "en": "Review what you learned the next day.",
+       "ar": "راجع ما تعلمته في اليوم التالي."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": "Here is a simple study method. Study for twenty-five minutes, then take a five-minute break. Repeat this four times, then rest for half an hour. But the most important step is to review the material the next day, because that is when memory becomes strong.",
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b1-u4-l2-p1",
+       "type": "listening",
+       "skill": "listening",
+       "level": "B1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "Study for twenty-five minutes, then take a five-minute break.",
+       "options": [
+        "25 minutes study, 5 minutes break",
+        "50 minutes study, 10 minutes break",
+        "15 minutes study, 15 minutes break"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "twenty-five ثم five."
+      },
+      {
+       "id": "b1-u4-l2-p2",
+       "type": "listening",
+       "skill": "listening",
+       "level": "B1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "The most important step is to review the material the next day.",
+       "options": [
+        "Review the next day.",
+        "Study only at night.",
+        "Read the book twice."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "أهم خطوة هي المراجعة في اليوم التالي."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b1-u4-w1",
+     "en": "university",
+     "ar": "جامعة",
+     "example": "She studies at a university in Jazan.",
+     "exampleAr": "تدرس في جامعة بجازان.",
+     "phonetic": "/ˌjuːnɪˈvɜːrsəti/",
+     "partOfSpeech": "noun",
+     "category": "education",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w2",
+     "en": "degree",
+     "ar": "شهادة جامعية",
+     "example": "He has a degree in engineering.",
+     "exampleAr": "لديه شهادة في الهندسة.",
+     "phonetic": "/dɪˈɡriː/",
+     "partOfSpeech": "noun",
+     "category": "education",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w3",
+     "en": "subject",
+     "ar": "مادة دراسية",
+     "example": "Maths is my favourite subject.",
+     "exampleAr": "الرياضيات مادتي المفضلة.",
+     "phonetic": "/ˈsʌbdʒɪkt/",
+     "partOfSpeech": "noun",
+     "category": "education",
+     "difficulty": 2,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w4",
+     "en": "exam",
+     "ar": "اختبار",
+     "example": "The exam was difficult.",
+     "exampleAr": "كان الاختبار صعبًا.",
+     "phonetic": "/ɪɡˈzæm/",
+     "partOfSpeech": "noun",
+     "category": "education",
+     "difficulty": 2,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w5",
+     "en": "revise",
+     "ar": "يراجع",
+     "example": "I revise every evening.",
+     "exampleAr": "أراجع كل مساء.",
+     "phonetic": "/rɪˈvaɪz/",
+     "partOfSpeech": "verb",
+     "category": "education",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w6",
+     "en": "knowledge",
+     "ar": "معرفة",
+     "example": "Knowledge grows when shared.",
+     "exampleAr": "المعرفة تنمو بالمشاركة.",
+     "phonetic": "/ˈnɑːlɪdʒ/",
+     "partOfSpeech": "noun",
+     "category": "education",
+     "difficulty": 4,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w7",
+     "en": "method",
+     "ar": "طريقة",
+     "example": "This method works well.",
+     "exampleAr": "هذه الطريقة فعّالة.",
+     "phonetic": "/ˈmeθəd/",
+     "partOfSpeech": "noun",
+     "category": "academic",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u4"
+    },
+    {
+     "id": "b1-u4-w8",
+     "en": "progress",
+     "ar": "تقدّم",
+     "example": "You are making good progress.",
+     "exampleAr": "أنت تحرز تقدمًا جيدًا.",
+     "phonetic": "/ˈprɑːɡres/",
+     "partOfSpeech": "noun",
+     "category": "learning",
+     "difficulty": 3,
+     "level": "B1",
+     "unitID": "b1-u4"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b1-u4-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The teacher ___ taught us English moved to Riyadh.",
+     "options": [
+      "which",
+      "who",
+      "what"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "who مع الأشخاص."
+    },
+    {
+     "id": "b1-u4-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«revise» means:",
+     "options": [
+      "يكتب",
+      "يراجع",
+      "يسأل"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "revise = يراجع."
+    },
+    {
+     "id": "b1-u4-q3",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "This is the book ___ changed my life.",
+     "acceptedAnswers": [
+      "which",
+      "that"
+     ],
+     "explanationAr": "مع الأشياء which أو that."
+    },
+    {
+     "id": "b1-u4-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "B1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "making",
+      "I",
+      "am",
+      "good",
+      "progress",
+      "in",
+      "English"
+     ],
+     "correctSentence": "I am making good progress in English.",
+     "explanationAr": "am + making + المفعول."
+    }
+   ]
+  }
+ ]
+}

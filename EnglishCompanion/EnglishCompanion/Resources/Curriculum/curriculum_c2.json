@@ -1,0 +1,656 @@
+{
+ "level": "C2",
+ "units": [
+  {
+   "id": "c2-u1",
+   "order": 1,
+   "level": "C2",
+   "titleEn": "Precision and Style",
+   "titleAr": "الدقة والأسلوب",
+   "summaryAr": "اكتب وتحدث بدقة عالية وأسلوب واثق يميّز المتحدث المتمكن.",
+   "systemImage": "pencil.and.outline",
+   "lessons": [
+    {
+     "id": "c2-u1-l1",
+     "order": 1,
+     "skill": "writing",
+     "titleEn": "Cutting the Fat",
+     "titleAr": "تشذيب الجملة",
+     "explanationAr": "الأسلوب المتمكن ليس الأطول، بل الأدق. احذف الحشو، وحوّل الأسماء إلى أفعال، وابتعد عن المبني للمجهول بلا سبب.",
+     "keyPointsAr": [
+      "due to the fact that → because",
+      "make a decision → decide",
+      "in the event that → if",
+      "it is widely believed that → many believe"
+     ],
+     "examples": [
+      {
+       "en": "Because the data was incomplete, we postponed the launch.",
+       "ar": "لأن البيانات كانت ناقصة، أجّلنا الإطلاق."
+      },
+      {
+       "en": "We decided to revise the plan.",
+       "ar": "قررنا مراجعة الخطة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c2-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the tighter sentence:",
+       "options": [
+        "Due to the fact that it was raining, we stayed in.",
+        "Because it was raining, we stayed in.",
+        "It being the case that rain occurred, we stayed in."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "because أوجز وأوضح."
+      },
+      {
+       "id": "c2-u1-l1-p2",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Replace «conduct an investigation into»:",
+       "options": [
+        "investigate",
+        "make investigation",
+        "do investigating"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "الفعل المباشر investigate أقوى."
+      },
+      {
+       "id": "c2-u1-l1-p3",
+       "type": "fillInBlank",
+       "skill": "writing",
+       "level": "C2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "In the event ___ the flight is delayed, call us. (استبدلها بكلمة واحدة)",
+       "acceptedAnswers": [
+        "if",
+        "that"
+       ],
+       "explanationAr": "In the event that = If."
+      }
+     ],
+     "estimatedMinutes": 10,
+     "xpReward": 25
+    },
+    {
+     "id": "c2-u1-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Subjunctive and Hedging",
+     "titleAr": "صيغة الوجوب والتحوّط",
+     "explanationAr": "في اللغة الرسمية العالية نستخدم المصدر المجرد بعد أفعال الاقتراح، ونستخدم التحوّط لتخفيف الجزم.",
+     "keyPointsAr": [
+      "I suggest that he be informed immediately.",
+      "It is essential that every form be signed.",
+      "التحوّط: appears to, tends to, may well, arguably."
+     ],
+     "examples": [
+      {
+       "en": "The committee recommended that the policy be revised.",
+       "ar": "أوصت اللجنة بأن تُراجَع السياسة."
+      },
+      {
+       "en": "The data appears to suggest a modest improvement.",
+       "ar": "يبدو أن البيانات تشير إلى تحسن طفيف."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c2-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I insist that she ___ present at the meeting.",
+       "options": [
+        "is",
+        "be",
+        "will be"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد insist that نستخدم المصدر المجرد be."
+      },
+      {
+       "id": "c2-u1-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which sentence hedges most carefully?",
+       "options": [
+        "This proves the theory.",
+        "This may well support the theory.",
+        "This absolutely confirms everything."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "may well تعبير تحوّط دقيق."
+      },
+      {
+       "id": "c2-u1-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "C2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "It is essential that every application ___ reviewed.",
+       "acceptedAnswers": [
+        "be"
+       ],
+       "explanationAr": "صيغة الوجوب تستخدم be."
+      }
+     ],
+     "estimatedMinutes": 10,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "c2-u1-w1",
+     "en": "concision",
+     "ar": "الإيجاز",
+     "example": "Concision is a skill.",
+     "exampleAr": "الإيجاز مهارة.",
+     "phonetic": "/kənˈsɪʒn/",
+     "partOfSpeech": "noun",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w2",
+     "en": "redundant",
+     "ar": "زائد لا لزوم له",
+     "example": "That clause is redundant.",
+     "exampleAr": "تلك العبارة زائدة.",
+     "phonetic": "/rɪˈdʌndənt/",
+     "partOfSpeech": "adjective",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w3",
+     "en": "hedge",
+     "ar": "يتحوّط في العبارة",
+     "example": "Academics often hedge their claims.",
+     "exampleAr": "يتحوّط الأكاديميون في ادعاءاتهم.",
+     "phonetic": "/hedʒ/",
+     "partOfSpeech": "verb",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w4",
+     "en": "assertion",
+     "ar": "ادعاء/تأكيد",
+     "example": "That assertion needs support.",
+     "exampleAr": "هذا الادعاء يحتاج إسنادًا.",
+     "phonetic": "/əˈsɜːrʃn/",
+     "partOfSpeech": "noun",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w5",
+     "en": "eloquent",
+     "ar": "بليغ",
+     "example": "It was an eloquent speech.",
+     "exampleAr": "كان خطابًا بليغًا.",
+     "phonetic": "/ˈeləkwənt/",
+     "partOfSpeech": "adjective",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w6",
+     "en": "meticulous",
+     "ar": "شديد الدقة",
+     "example": "She is meticulous in her work.",
+     "exampleAr": "هي شديدة الدقة في عملها.",
+     "phonetic": "/məˈtɪkjələs/",
+     "partOfSpeech": "adjective",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w7",
+     "en": "compelling",
+     "ar": "مقنع بقوة",
+     "example": "He made a compelling case.",
+     "exampleAr": "قدّم حجة مقنعة بقوة.",
+     "phonetic": "/kəmˈpelɪŋ/",
+     "partOfSpeech": "adjective",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    },
+    {
+     "id": "c2-u1-w8",
+     "en": "understated",
+     "ar": "متحفظ في التعبير",
+     "example": "The tone is deliberately understated.",
+     "exampleAr": "النبرة متحفظة عن قصد.",
+     "phonetic": "/ˌʌndərˈsteɪtɪd/",
+     "partOfSpeech": "adjective",
+     "category": "style",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "c2-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "C2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The board requested that the report ___ submitted by Friday.",
+     "options": [
+      "is",
+      "be",
+      "was"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "صيغة الوجوب بعد request that."
+    },
+    {
+     "id": "c2-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "C2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«redundant» here means:",
+     "options": [
+      "أساسي",
+      "زائد لا لزوم له",
+      "غامض"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "redundant = زائد."
+    },
+    {
+     "id": "c2-u1-q3",
+     "type": "fillInBlank",
+     "skill": "writing",
+     "level": "C2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "Replace «due to the fact that» with one word: ___",
+     "acceptedAnswers": [
+      "because"
+     ],
+     "explanationAr": "because أوجز."
+    },
+    {
+     "id": "c2-u1-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "C2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "findings",
+      "The",
+      "appear",
+      "to",
+      "support",
+      "the",
+      "hypothesis."
+     ],
+     "correctSentence": "The findings appear to support the hypothesis.",
+     "explanationAr": "appear to + فعل للتحوّط."
+    }
+   ]
+  },
+  {
+   "id": "c2-u2",
+   "order": 2,
+   "level": "C2",
+   "titleEn": "Cultural Fluency",
+   "titleAr": "الطلاقة الثقافية",
+   "summaryAr": "افهم ما بين السطور: التهذيب غير المباشر، والسخرية، والتلميح.",
+   "systemImage": "globe",
+   "lessons": [
+    {
+     "id": "c2-u2-l1",
+     "order": 1,
+     "skill": "reading",
+     "titleEn": "Reading Between the Lines",
+     "titleAr": "القراءة بين السطور",
+     "explanationAr": "في الإنجليزية المهنية كثيرًا ما يُقال «لا» بصيغة مهذبة. من يقرأ حرفيًا فقط يفوته المعنى الحقيقي.",
+     "keyPointsAr": [
+      "\"That's an interesting idea\" قد تعني: لست مقتنعًا.",
+      "\"I'll bear it in mind\" قد تعني: لن أفعل ذلك غالبًا.",
+      "\"With respect…\" غالبًا تسبق اعتراضًا قويًا."
+     ],
+     "examples": [
+      {
+       "en": "With respect, I think we are missing the point.",
+       "ar": "مع احترامي، أظن أننا نغفل عن جوهر الموضوع."
+      },
+      {
+       "en": "That's certainly one way of looking at it.",
+       "ar": "هذه بالتأكيد إحدى طرق النظر إليه (تلميح باعتراض)."
+      }
+     ],
+     "readingPassage": "In many English-speaking workplaces, disagreement is wrapped in politeness. \"I hear what you're saying, but…\" almost always introduces an objection. \"That's an interesting idea\" can be genuine praise, or a gentle way of saying the speaker is unconvinced. The signal is rarely in the words alone: it is in the tone, the pause, and what is left unsaid. Advanced learners listen for that gap between the literal and the intended.",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c2-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "\"I hear what you're saying, but…\" usually signals:",
+       "options": [
+        "full agreement",
+        "polite disagreement",
+        "a change of topic"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "إنها مقدمة اعتراض مهذب."
+      },
+      {
+       "id": "c2-u2-l1-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "\"We'll keep that on file\" often means:",
+       "options": [
+        "We will act on it soon.",
+        "Probably nothing will happen.",
+        "It is confidential."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "غالبًا رفض مهذب."
+      },
+      {
+       "id": "c2-u2-l1-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "C2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "\"That's an interesting idea\" is always a compliment.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قد تكون تحفّظًا مهذبًا حسب النبرة والسياق."
+      }
+     ],
+     "estimatedMinutes": 10,
+     "xpReward": 20
+    },
+    {
+     "id": "c2-u2-l2",
+     "order": 2,
+     "skill": "speaking",
+     "titleEn": "Diplomatic Language",
+     "titleAr": "اللغة الدبلوماسية",
+     "explanationAr": "تدرب على الاعتراض دون مواجهة، وعلى تليين الطلب دون ضعف.",
+     "keyPointsAr": [
+      "I'm not entirely convinced that…",
+      "Would it be worth considering…?",
+      "I may be missing something, but…",
+      "استخدم الأسئلة بدل الأوامر."
+     ],
+     "examples": [
+      {
+       "en": "I'm not entirely convinced that this is the fastest route.",
+       "ar": "لست مقتنعًا تمامًا بأن هذا أسرع طريق."
+      },
+      {
+       "en": "Would it be worth considering a phased rollout?",
+       "ar": "هل يستحق الأمر النظر في إطلاق تدريجي؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "I'm not entirely convinced that this approach will scale.",
+      "Would it be worth revisiting the assumptions?",
+      "I may be missing something, but the numbers seem optimistic.",
+      "Perhaps we could look at this from another angle."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c2-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "C2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which is the most diplomatic objection?",
+       "options": [
+        "You're wrong about the timeline.",
+        "I'm not entirely convinced the timeline is realistic.",
+        "The timeline is nonsense."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصيغة الثانية تعترض دون مواجهة."
+      },
+      {
+       "id": "c2-u2-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "C2",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "Would",
+        "it",
+        "be",
+        "worth",
+        "revisiting",
+        "the",
+        "budget?"
+       ],
+       "correctSentence": "Would it be worth revisiting the budget?",
+       "explanationAr": "Would it be worth + ing صيغة اقتراح مهذبة."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "c2-u2-w1",
+     "en": "diplomatic",
+     "ar": "دبلوماسي/لبق",
+     "example": "She gave a diplomatic answer.",
+     "exampleAr": "أعطت إجابة لبقة.",
+     "phonetic": "/ˌdɪpləˈmætɪk/",
+     "partOfSpeech": "adjective",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w2",
+     "en": "implicit",
+     "ar": "ضمني",
+     "example": "The criticism was implicit.",
+     "exampleAr": "كان النقد ضمنيًا.",
+     "phonetic": "/ɪmˈplɪsɪt/",
+     "partOfSpeech": "adjective",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w3",
+     "en": "explicit",
+     "ar": "صريح",
+     "example": "Be explicit about the deadline.",
+     "exampleAr": "كن صريحًا بشأن الموعد.",
+     "phonetic": "/ɪkˈsplɪsɪt/",
+     "partOfSpeech": "adjective",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w4",
+     "en": "irony",
+     "ar": "سخرية/مفارقة",
+     "example": "The irony was lost on him.",
+     "exampleAr": "فاتته المفارقة.",
+     "phonetic": "/ˈaɪrəni/",
+     "partOfSpeech": "noun",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w5",
+     "en": "connotation",
+     "ar": "دلالة إيحائية",
+     "example": "The word has a negative connotation.",
+     "exampleAr": "للكلمة دلالة سلبية.",
+     "phonetic": "/ˌkɑːnəˈteɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w6",
+     "en": "tactful",
+     "ar": "لبق",
+     "example": "That was a tactful reply.",
+     "exampleAr": "كان ردًا لبقًا.",
+     "phonetic": "/ˈtæktfl/",
+     "partOfSpeech": "adjective",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w7",
+     "en": "candid",
+     "ar": "صريح بصدق",
+     "example": "Let me be candid with you.",
+     "exampleAr": "دعني أكون صريحًا معك.",
+     "phonetic": "/ˈkændɪd/",
+     "partOfSpeech": "adjective",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    },
+    {
+     "id": "c2-u2-w8",
+     "en": "reservation",
+     "ar": "تحفّظ",
+     "example": "I have some reservations.",
+     "exampleAr": "لديّ بعض التحفظات.",
+     "phonetic": "/ˌrezərˈveɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "culture",
+     "difficulty": 5,
+     "level": "C2",
+     "unitID": "c2-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "c2-u2-q1",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "C2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«implicit» means:",
+     "options": [
+      "صريح ومباشر",
+      "ضمني غير معلن",
+      "خاطئ"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "implicit = ضمني."
+    },
+    {
+     "id": "c2-u2-q2",
+     "type": "multipleChoice",
+     "skill": "speaking",
+     "level": "C2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The most tactful way to disagree is:",
+     "options": [
+      "That's simply not true.",
+      "I see it slightly differently.",
+      "You clearly haven't read it."
+     ],
+     "correctIndex": 1,
+     "explanationAr": "الصيغة الثانية لبقة."
+    },
+    {
+     "id": "c2-u2-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "C2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "I have a few ___ about the timeline.",
+     "acceptedAnswers": [
+      "reservations"
+     ],
+     "explanationAr": "reservations = تحفظات."
+    },
+    {
+     "id": "c2-u2-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "C2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "I'm not entirely convinced by that argument.",
+     "options": [
+      "Polite disagreement",
+      "Strong agreement",
+      "A direct question"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "إنها صيغة اعتراض مهذب."
+    }
+   ]
+  }
+ ]
+}
