@@ -1,0 +1,667 @@
+{
+ "level": "C1",
+ "units": [
+  {
+   "id": "c1-u1",
+   "order": 1,
+   "level": "C1",
+   "titleEn": "Nuance and Register",
+   "titleAr": "الفروق الدقيقة ومستوى اللغة",
+   "summaryAr": "اختر المستوى اللغوي المناسب: رسمي، محايد، أو غير رسمي.",
+   "systemImage": "slider.horizontal.3",
+   "lessons": [
+    {
+     "id": "c1-u1-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Formal vs Informal",
+     "titleAr": "الرسمي وغير الرسمي",
+     "explanationAr": "اللغة الإنجليزية تتغير بتغير الموقف. الكلمة نفسها قد تبدو مهذبة في بريد عمل وثقيلة بين الأصدقاء.",
+     "keyPointsAr": [
+      "ask for → request (رسمي)",
+      "get → obtain / receive",
+      "find out → discover / ascertain",
+      "الأفعال المركبة (phrasal verbs) أقل رسمية من نظائرها اللاتينية."
+     ],
+     "examples": [
+      {
+       "en": "I would like to request an extension.",
+       "ar": "أود طلب تمديد."
+      },
+      {
+       "en": "Could you let me know by Thursday?",
+       "ar": "هل يمكنك إعلامي بحلول الخميس؟"
+      },
+      {
+       "en": "We were unable to obtain the data.",
+       "ar": "لم نتمكن من الحصول على البيانات."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c1-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which is the most formal?",
+       "options": [
+        "Can you send it?",
+        "Could you send it?",
+        "I would be grateful if you could send it."
+       ],
+       "correctIndex": 2,
+       "explanationAr": "الصيغة الأخيرة هي الأكثر رسمية."
+      },
+      {
+       "id": "c1-u1-l1-p2",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Formal equivalent of «find out»:",
+       "options": [
+        "figure out",
+        "ascertain",
+        "check up on"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "ascertain هي المقابل الرسمي."
+      },
+      {
+       "id": "c1-u1-l1-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "We regret to ___ you that the offer has expired.",
+       "acceptedAnswers": [
+        "inform"
+       ],
+       "explanationAr": "inform هي الصيغة الرسمية لـ tell."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 20
+    },
+    {
+     "id": "c1-u1-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Inversion for Emphasis",
+     "titleAr": "القلب للتوكيد",
+     "explanationAr": "في اللغة الراقية نقدّم ظرف النفي أو التقييد ثم نقلب ترتيب الفاعل والفعل المساعد للتوكيد.",
+     "keyPointsAr": [
+      "Never have I seen such a result.",
+      "Rarely does he change his mind.",
+      "Not only did they finish early, but they also cut costs."
+     ],
+     "examples": [
+      {
+       "en": "Never had I imagined such a response.",
+       "ar": "لم أتخيل قط استجابة كهذه."
+      },
+      {
+       "en": "Only after the meeting did we understand the risk.",
+       "ar": "لم نفهم الخطر إلا بعد الاجتماع."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c1-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the correct inversion:",
+       "options": [
+        "Never I have seen that.",
+        "Never have I seen that.",
+        "Never seen I have that."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد Never يأتي الفعل المساعد ثم الفاعل."
+      },
+      {
+       "id": "c1-u1-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Not only ___ the report, but he also presented it.",
+       "options": [
+        "he wrote",
+        "did he write",
+        "he did write"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "Not only تتطلب القلب: did he write."
+      },
+      {
+       "id": "c1-u1-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "Rarely ___ we see such precision.",
+       "acceptedAnswers": [
+        "do"
+       ],
+       "explanationAr": "Rarely تتطلب فعلًا مساعدًا قبل الفاعل."
+      }
+     ],
+     "estimatedMinutes": 10,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "c1-u1-w1",
+     "en": "nuance",
+     "ar": "فرق دقيق",
+     "example": "The nuance is easy to miss.",
+     "exampleAr": "من السهل تفويت الفرق الدقيق.",
+     "phonetic": "/ˈnuːɑːns/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w2",
+     "en": "register",
+     "ar": "مستوى اللغة",
+     "example": "Adjust your register to the audience.",
+     "exampleAr": "اضبط مستوى لغتك حسب الجمهور.",
+     "phonetic": "/ˈredʒɪstər/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w3",
+     "en": "concise",
+     "ar": "موجز",
+     "example": "Keep the summary concise.",
+     "exampleAr": "اجعل الملخص موجزًا.",
+     "phonetic": "/kənˈsaɪs/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w4",
+     "en": "ambiguous",
+     "ar": "غامض/محتمل لأكثر من معنى",
+     "example": "The wording is ambiguous.",
+     "exampleAr": "الصياغة غامضة.",
+     "phonetic": "/æmˈbɪɡjuəs/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w5",
+     "en": "articulate",
+     "ar": "يعبّر بوضوح",
+     "example": "She articulated the problem clearly.",
+     "exampleAr": "عبّرت عن المشكلة بوضوح.",
+     "phonetic": "/ɑːrˈtɪkjuleɪt/",
+     "partOfSpeech": "verb",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w6",
+     "en": "subtle",
+     "ar": "خفيّ/دقيق",
+     "example": "There is a subtle difference.",
+     "exampleAr": "هناك فرق خفيّ.",
+     "phonetic": "/ˈsʌtl/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w7",
+     "en": "implication",
+     "ar": "دلالة ضمنية",
+     "example": "Consider the implications.",
+     "exampleAr": "ضع الدلالات الضمنية في الحسبان.",
+     "phonetic": "/ˌɪmplɪˈkeɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    },
+    {
+     "id": "c1-u1-w8",
+     "en": "coherent",
+     "ar": "متماسك",
+     "example": "The argument is coherent.",
+     "exampleAr": "الحجة متماسكة.",
+     "phonetic": "/koʊˈhɪrənt/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "c1-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "C1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "Seldom ___ such an opportunity.",
+     "options": [
+      "we see",
+      "do we see",
+      "we do see"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "Seldom تتطلب القلب."
+    },
+    {
+     "id": "c1-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "C1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«ambiguous» means:",
+     "options": [
+      "واضح تمامًا",
+      "يحتمل أكثر من معنى",
+      "طويل"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "ambiguous = يحتمل أكثر من معنى."
+    },
+    {
+     "id": "c1-u1-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "C1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "Please keep your answer ___ and to the point.",
+     "acceptedAnswers": [
+      "concise"
+     ],
+     "explanationAr": "concise = موجز."
+    },
+    {
+     "id": "c1-u1-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "C1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "Never",
+      "have",
+      "I",
+      "seen",
+      "such",
+      "a",
+      "detailed",
+      "report."
+     ],
+     "correctSentence": "Never have I seen such a detailed report.",
+     "explanationAr": "Never + فعل مساعد + فاعل."
+    }
+   ]
+  },
+  {
+   "id": "c1-u2",
+   "order": 2,
+   "level": "C1",
+   "titleEn": "Idiomatic English",
+   "titleAr": "التعابير الاصطلاحية",
+   "summaryAr": "افهم واستخدم التعابير الشائعة التي لا تُترجم حرفيًا.",
+   "systemImage": "quote.opening",
+   "lessons": [
+    {
+     "id": "c1-u2-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Common Idioms",
+     "titleAr": "تعابير شائعة",
+     "explanationAr": "التعبير الاصطلاحي معناه لا يُستخرج من كلماته. تعلّمه ككتلة واحدة مع سياقه.",
+     "keyPointsAr": [
+      "get the ball rolling = يبدأ العمل",
+      "be on the same page = متفقون في الفهم",
+      "a blessing in disguise = نعمة في ثوب محنة",
+      "cut corners = يختصر على حساب الجودة"
+     ],
+     "examples": [
+      {
+       "en": "Let's get the ball rolling.",
+       "ar": "لنبدأ العمل."
+      },
+      {
+       "en": "We need to be on the same page before the meeting.",
+       "ar": "علينا أن نتفق في الفهم قبل الاجتماع."
+      },
+      {
+       "en": "Losing that contract was a blessing in disguise.",
+       "ar": "خسارة ذلك العقد كانت نعمة في ثوب محنة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c1-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "«cut corners» means:",
+       "options": [
+        "work carefully",
+        "save time or money by lowering quality",
+        "turn left quickly"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "cut corners = يختصر على حساب الجودة."
+      },
+      {
+       "id": "c1-u2-l1-p2",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "«on the same page» means:",
+       "options": [
+        "reading together",
+        "in agreement",
+        "in the same office"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "متفقون في الفهم."
+      },
+      {
+       "id": "c1-u2-l1-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "C1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "It was a blessing in ___ .",
+       "acceptedAnswers": [
+        "disguise"
+       ],
+       "explanationAr": "التعبير الكامل: a blessing in disguise."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 20
+    },
+    {
+     "id": "c1-u2-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Advanced Collocations",
+     "titleAr": "المتلازمات اللفظية",
+     "explanationAr": "المتحدث المتقدم لا يختار كلمات صحيحة فقط، بل كلمات تسير معًا عادةً.",
+     "keyPointsAr": [
+      "make a decision (وليس do a decision)",
+      "take responsibility، meet a deadline",
+      "raise concerns، draw a conclusion",
+      "heavy rain، strong coffee (وليس العكس)"
+     ],
+     "examples": [
+      {
+       "en": "We need to draw a conclusion from the data.",
+       "ar": "علينا استخلاص نتيجة من البيانات."
+      },
+      {
+       "en": "She raised serious concerns about the plan.",
+       "ar": "أثارت مخاوف جدية بشأن الخطة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "c1-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the natural collocation:",
+       "options": [
+        "do a decision",
+        "make a decision",
+        "take a decision quickly only"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "make a decision هي المتلازمة الصحيحة."
+      },
+      {
+       "id": "c1-u2-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ a deadline",
+       "options": [
+        "meet",
+        "catch",
+        "hold"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "meet a deadline = يلتزم بالموعد النهائي."
+      },
+      {
+       "id": "c1-u2-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "C1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "The report ___ several concerns.",
+       "acceptedAnswers": [
+        "raised",
+        "raises"
+       ],
+       "explanationAr": "raise concerns هي المتلازمة الصحيحة."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "c1-u2-w1",
+     "en": "collocation",
+     "ar": "متلازمة لفظية",
+     "example": "Learn words in collocations.",
+     "exampleAr": "تعلّم الكلمات في متلازماتها.",
+     "phonetic": "/ˌkɑːləˈkeɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w2",
+     "en": "idiom",
+     "ar": "تعبير اصطلاحي",
+     "example": "That idiom is very common.",
+     "exampleAr": "هذا التعبير شائع جدًا.",
+     "phonetic": "/ˈɪdiəm/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 4,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w3",
+     "en": "figurative",
+     "ar": "مجازي",
+     "example": "The meaning is figurative.",
+     "exampleAr": "المعنى مجازي.",
+     "phonetic": "/ˈfɪɡjərətɪv/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 5,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w4",
+     "en": "literal",
+     "ar": "حرفي",
+     "example": "Don't take it in the literal sense.",
+     "exampleAr": "لا تأخذها بالمعنى الحرفي.",
+     "phonetic": "/ˈlɪtərəl/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 4,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w5",
+     "en": "context",
+     "ar": "سياق",
+     "example": "Context changes meaning.",
+     "exampleAr": "السياق يغيّر المعنى.",
+     "phonetic": "/ˈkɑːntekst/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 4,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w6",
+     "en": "fluent",
+     "ar": "طليق",
+     "example": "He is fluent in three languages.",
+     "exampleAr": "هو طليق بثلاث لغات.",
+     "phonetic": "/ˈfluːənt/",
+     "partOfSpeech": "adjective",
+     "category": "language",
+     "difficulty": 3,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w7",
+     "en": "phrase",
+     "ar": "عبارة",
+     "example": "That phrase sounds natural.",
+     "exampleAr": "تلك العبارة تبدو طبيعية.",
+     "phonetic": "/freɪz/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 3,
+     "level": "C1",
+     "unitID": "c1-u2"
+    },
+    {
+     "id": "c1-u2-w8",
+     "en": "emphasis",
+     "ar": "توكيد",
+     "example": "Put emphasis on the first word.",
+     "exampleAr": "ضع التوكيد على الكلمة الأولى.",
+     "phonetic": "/ˈemfəsɪs/",
+     "partOfSpeech": "noun",
+     "category": "language",
+     "difficulty": 4,
+     "level": "C1",
+     "unitID": "c1-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "c1-u2-q1",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "C1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«get the ball rolling» means:",
+     "options": [
+      "to start something",
+      "to play sport",
+      "to finish quickly"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "يبدأ العمل."
+    },
+    {
+     "id": "c1-u2-q2",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "C1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "We must ___ responsibility for the delay.",
+     "options": [
+      "make",
+      "take",
+      "do"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "take responsibility."
+    },
+    {
+     "id": "c1-u2-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "C1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "Meaning depends heavily on ___ .",
+     "acceptedAnswers": [
+      "context"
+     ],
+     "explanationAr": "context = السياق."
+    },
+    {
+     "id": "c1-u2-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "C1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "They cut corners to meet the deadline.",
+     "options": [
+      "They lowered quality to finish on time.",
+      "They turned at the corner.",
+      "They extended the deadline."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "cut corners = يختصر على حساب الجودة."
+    }
+   ]
+  }
+ ]
+}

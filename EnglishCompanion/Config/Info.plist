@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ar</string>
+	<key>CFBundleDisplayName</key>
+	<string>رفيق الإنجليزي</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>ar</string>
+		<string>en</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>نحتاج إلى الميكروفون لتسجيل نطقك أثناء تمارين المحادثة والنطق، وإعطائك ملاحظات فورية. لا يتم تسجيل أي شيء إلا عند ضغطك على زر الميكروفون.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>نستخدم التعرّف على الكلام لتحويل نطقك إلى نص ومقارنته بالجملة الصحيحة، لمساعدتك على تحسين نطقك.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>ECAIProvider</key>
+	<string>$(EC_AI_PROVIDER)</string>
+	<key>ECAIBaseURL</key>
+	<string>$(EC_AI_BASE_URL)</string>
+	<key>ECAIModel</key>
+	<string>$(EC_AI_MODEL)</string>
+	<key>ECAIAPIKey</key>
+	<string>$(EC_AI_API_KEY)</string>
+	<key>ECBuildEnvironment</key>
+	<string>$(EC_BUILD_ENVIRONMENT)</string>
+</dict>
+</plist>

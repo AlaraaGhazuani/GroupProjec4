@@ -1,0 +1,29 @@
+// Base.xcconfig
+// إعدادات البناء المشتركة بين Debug و Release
+// ------------------------------------------------------------
+// غيّر القيم التالية إلى القيم الخاصة بك قبل النشر على App Store.
+
+// معرّف الحزمة — غيّره إلى المعرّف الخاص بك، مثال: com.yourname.englishcompanion
+EC_BUNDLE_ID = com.yourcompany.englishcompanion
+
+// رقم الإصدار المعروض في App Store
+MARKETING_VERSION = 1.0.0
+
+// رقم البناء — زِدْه مع كل رفع إلى App Store Connect
+CURRENT_PROJECT_VERSION = 1
+
+// فريق التطوير — اتركه فارغًا هنا واختر فريقك من Xcode > Signing & Capabilities
+// أو ضع Team ID الخاص بك في ملف Secrets.xcconfig (غير مُتتبع في Git).
+DEVELOPMENT_TEAM =
+
+PRODUCT_BUNDLE_IDENTIFIER = $(EC_BUNDLE_ID)
+
+// ------------------------------------------------------------
+// إعدادات الذكاء الاصطناعي (اختيارية أثناء التطوير فقط)
+// لا تضع أي مفتاح هنا. القيم الحقيقية تُوضع في Config/Secrets.xcconfig
+// وهو ملف مُستثنى من Git. الطريقة الموصى بها للإنتاج: إدخال المفتاح
+// من داخل التطبيق (حسابي > إعدادات الذكاء الاصطناعي) حيث يُحفظ في Keychain.
+EC_AI_PROVIDER =
+EC_AI_BASE_URL =
+EC_AI_MODEL =
+EC_AI_API_KEY =

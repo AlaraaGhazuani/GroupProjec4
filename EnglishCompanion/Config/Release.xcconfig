@@ -1,0 +1,6 @@
+// Release.xcconfig
+#include "Base.xcconfig"
+
+#include? "Secrets.xcconfig"
+
+EC_BUILD_ENVIRONMENT = production

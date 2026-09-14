@@ -1,0 +1,559 @@
+[
+ {
+  "id": "pl-a1-1",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "A1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "She ___ my sister.",
+  "options": [
+   "am",
+   "is",
+   "are"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "مع she نستخدم is."
+ },
+ {
+  "id": "pl-a1-2",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "A1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Which word means «كتاب»?",
+  "options": [
+   "book",
+   "door",
+   "chair"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "book = كتاب."
+ },
+ {
+  "id": "pl-a1-3",
+  "type": "fillInBlank",
+  "skill": "grammar",
+  "level": "A1",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "I ___ a student.",
+  "acceptedAnswers": [
+   "am",
+   "'m"
+  ],
+  "explanationAr": "مع I نستخدم am."
+ },
+ {
+  "id": "pl-a1-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "A1",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "two",
+   "I",
+   "brothers",
+   "have"
+  ],
+  "correctSentence": "I have two brothers.",
+  "explanationAr": "الفاعل ثم الفعل ثم المفعول."
+ },
+ {
+  "id": "pl-a1-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "A1",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "My name is Sara.",
+  "options": [
+   "My name is Sara.",
+   "My name is Sarah's.",
+   "My game is Sara."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "استمع إلى بداية الكلمات."
+ },
+ {
+  "id": "pl-a1-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "A1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «Ali is from Jazan. He is a student.» Where is Ali from?",
+  "options": [
+   "Jazan",
+   "Riyadh",
+   "Cairo"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "النص يقول: Ali is from Jazan."
+ },
+ {
+  "id": "pl-a2-1",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "A2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "I ___ to the market yesterday.",
+  "options": [
+   "go",
+   "went",
+   "gone"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "yesterday تدل على الماضي."
+ },
+ {
+  "id": "pl-a2-2",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "A2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "The opposite of «expensive» is ___.",
+  "options": [
+   "cheap",
+   "heavy",
+   "quiet"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "عكس غالٍ هو رخيص."
+ },
+ {
+  "id": "pl-a2-3",
+  "type": "fillInBlank",
+  "skill": "grammar",
+  "level": "A2",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "She ___ going to travel next week.",
+  "acceptedAnswers": [
+   "is"
+  ],
+  "explanationAr": "مع she نستخدم is."
+ },
+ {
+  "id": "pl-a2-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "A2",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "didn't",
+   "We",
+   "the",
+   "watch",
+   "match."
+  ],
+  "correctSentence": "We didn't watch the match.",
+  "explanationAr": "النفي في الماضي: didn't + فعل مجرد."
+ },
+ {
+  "id": "pl-a2-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "A2",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "The train leaves at half past nine.",
+  "options": [
+   "9:30",
+   "9:15",
+   "8:30"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "half past nine = التاسعة والنصف."
+ },
+ {
+  "id": "pl-a2-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "A2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «The shop opens at 9 and closes at 9 p.m., except on Friday.» Is it open on Friday morning?",
+  "options": [
+   "We cannot be sure from the text.",
+   "Yes, always.",
+   "No, never."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "النص يستثني الجمعة دون توضيح، فلا يمكن الجزم."
+ },
+ {
+  "id": "pl-b1-1",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "B1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "I have lived here ___ 2018.",
+  "options": [
+   "for",
+   "since",
+   "from"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "مع نقطة زمنية محددة نستخدم since."
+ },
+ {
+  "id": "pl-b1-2",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "B1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "«improve» means:",
+  "options": [
+   "يقلّل",
+   "يحسّن",
+   "يؤجل"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "improve = يحسّن."
+ },
+ {
+  "id": "pl-b1-3",
+  "type": "fillInBlank",
+  "skill": "grammar",
+  "level": "B1",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "If it rains, we ___ stay at home.",
+  "acceptedAnswers": [
+   "will",
+   "'ll"
+  ],
+  "explanationAr": "الشرط الأول: نتيجة بـ will."
+ },
+ {
+  "id": "pl-b1-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "B1",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "written",
+   "The",
+   "report",
+   "was",
+   "by",
+   "the",
+   "manager."
+  ],
+  "correctSentence": "The report was written by the manager.",
+  "explanationAr": "المبني للمجهول: was + التصريف الثالث + by."
+ },
+ {
+  "id": "pl-b1-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "B1",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "The meeting has been postponed until next Tuesday.",
+  "options": [
+   "It was delayed to next Tuesday.",
+   "It was cancelled completely.",
+   "It started on Tuesday."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "postponed = أُجّل."
+ },
+ {
+  "id": "pl-b1-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "B1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «Although the price rose, sales continued to grow.» What does this tell us?",
+  "options": [
+   "Higher prices did not stop sales growing.",
+   "Sales fell because of the price.",
+   "The price stayed the same."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "Although تدل على التناقض بين ارتفاع السعر ونمو المبيعات."
+ },
+ {
+  "id": "pl-b2-1",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "B2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "If I ___ more time, I would take that course.",
+  "options": [
+   "have",
+   "had",
+   "will have"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "الشرط الثاني: ماضٍ بسيط بعد if."
+ },
+ {
+  "id": "pl-b2-2",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "B2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "«reliable» describes something that is:",
+  "options": [
+   "expensive",
+   "trustworthy",
+   "temporary"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "reliable = موثوق."
+ },
+ {
+  "id": "pl-b2-3",
+  "type": "fillInBlank",
+  "skill": "grammar",
+  "level": "B2",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "\"I will call you.\" → He said he ___ call me.",
+  "acceptedAnswers": [
+   "would"
+  ],
+  "explanationAr": "will تتحول إلى would في الكلام المنقول."
+ },
+ {
+  "id": "pl-b2-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "B2",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "Not",
+   "only",
+   "did",
+   "she",
+   "finish",
+   "early,",
+   "but",
+   "she",
+   "also",
+   "helped",
+   "us."
+  ],
+  "correctSentence": "Not only did she finish early, but she also helped us.",
+  "explanationAr": "Not only تتطلب قلب الفاعل والفعل المساعد."
+ },
+ {
+  "id": "pl-b2-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "B2",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "The results were statistically significant, though the sample was small.",
+  "options": [
+   "The results mattered despite a small sample.",
+   "The sample was large and the results weak.",
+   "There were no meaningful results."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "though تدل على التنازل: رغم صغر العينة."
+ },
+ {
+  "id": "pl-b2-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "B2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «The policy, while well intentioned, produced little measurable change.» The writer is:",
+  "options": [
+   "Praising the policy strongly.",
+   "Criticising its results while accepting its intent.",
+   "Saying the policy was never applied."
+  ],
+  "correctIndex": 1,
+  "explanationAr": "while well intentioned تنازل، ثم نقد للنتائج."
+ },
+ {
+  "id": "pl-c1-1",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "C1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Rarely ___ such a clear explanation.",
+  "options": [
+   "we hear",
+   "do we hear",
+   "we do hear"
+  ],
+  "correctIndex": 1,
+  "explanationAr": "Rarely تتطلب القلب."
+ },
+ {
+  "id": "pl-c1-2",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "C1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "«ambiguous» means:",
+  "options": [
+   "open to more than one interpretation",
+   "extremely detailed",
+   "completely false"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "ambiguous = يحتمل أكثر من معنى."
+ },
+ {
+  "id": "pl-c1-3",
+  "type": "fillInBlank",
+  "skill": "grammar",
+  "level": "C1",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "It is essential that every form ___ signed.",
+  "acceptedAnswers": [
+   "be"
+  ],
+  "explanationAr": "صيغة الوجوب تستخدم be."
+ },
+ {
+  "id": "pl-c1-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "C1",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "Had",
+   "we",
+   "known",
+   "the",
+   "risk,",
+   "we",
+   "would",
+   "have",
+   "acted",
+   "sooner."
+  ],
+  "correctSentence": "Had we known the risk, we would have acted sooner.",
+  "explanationAr": "الشرط الثالث بالقلب: Had + فاعل + التصريف الثالث."
+ },
+ {
+  "id": "pl-c1-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "C1",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "The proposal was, to put it mildly, poorly received.",
+  "options": [
+   "It was received badly.",
+   "It was received very well.",
+   "It was never presented."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "to put it mildly تعبير تلطيف يعني أن الأمر أسوأ مما قيل."
+ },
+ {
+  "id": "pl-c1-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "C1",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «Her argument, though elegantly constructed, rests on a questionable premise.» The writer:",
+  "options": [
+   "Admires the style but doubts the foundation.",
+   "Agrees fully with the argument.",
+   "Finds the writing confusing."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "though elegantly constructed مدح للأسلوب، ثم تشكيك في المقدمة."
+ },
+ {
+  "id": "pl-c2-1",
+  "type": "multipleChoice",
+  "skill": "vocabulary",
+  "level": "C2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Choose the most precise word: The tone is deliberately ___ .",
+  "options": [
+   "understated",
+   "small",
+   "quiet"
+  ],
+  "correctIndex": 0,
+  "explanationAr": "understated = متحفظ عن قصد."
+ },
+ {
+  "id": "pl-c2-2",
+  "type": "multipleChoice",
+  "skill": "grammar",
+  "level": "C2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Which sentence hedges a claim most carefully?",
+  "options": [
+   "This proves the theory beyond doubt.",
+   "The evidence may well point in that direction.",
+   "Everyone knows this is true."
+  ],
+  "correctIndex": 1,
+  "explanationAr": "may well تعبير تحوّط دقيق."
+ },
+ {
+  "id": "pl-c2-3",
+  "type": "fillInBlank",
+  "skill": "writing",
+  "level": "C2",
+  "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+  "promptEn": "Replace «due to the fact that» with one word: ___",
+  "acceptedAnswers": [
+   "because"
+  ],
+  "explanationAr": "because أوجز وأدق."
+ },
+ {
+  "id": "pl-c2-4",
+  "type": "arrangeWords",
+  "skill": "grammar",
+  "level": "C2",
+  "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+  "promptEn": "",
+  "options": [
+   "Seldom",
+   "has",
+   "a",
+   "decision",
+   "been",
+   "so",
+   "widely",
+   "misunderstood."
+  ],
+  "correctSentence": "Seldom has a decision been so widely misunderstood.",
+  "explanationAr": "Seldom + has + فاعل + التصريف الثالث."
+ },
+ {
+  "id": "pl-c2-5",
+  "type": "listening",
+  "skill": "listening",
+  "level": "C2",
+  "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+  "promptEn": "",
+  "audioText": "I hear what you're saying, but the timeline seems optimistic.",
+  "options": [
+   "Polite disagreement about the timeline.",
+   "Complete agreement with the plan.",
+   "A request for more information."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "I hear what you're saying, but… مقدمة اعتراض مهذب."
+ },
+ {
+  "id": "pl-c2-6",
+  "type": "multipleChoice",
+  "skill": "reading",
+  "level": "C2",
+  "promptAr": "اختر الإجابة الصحيحة",
+  "promptEn": "Read: «The reform was, at best, a partial success — and at worst, a distraction.» The writer's stance is:",
+  "options": [
+   "Broadly negative, with a small concession.",
+   "Strongly positive.",
+   "Entirely neutral."
+  ],
+  "correctIndex": 0,
+  "explanationAr": "at best… at worst… بنية تقلل من قيمة الشيء مع تنازل بسيط."
+ }
+]

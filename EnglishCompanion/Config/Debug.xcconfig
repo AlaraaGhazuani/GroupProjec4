@@ -1,0 +1,8 @@
+// Debug.xcconfig
+#include "Base.xcconfig"
+
+// تضمين اختياري: لن يفشل البناء إذا لم يكن الملف موجودًا.
+// أنشئ Config/Secrets.xcconfig انطلاقًا من Config/Secrets.example.xcconfig
+#include? "Secrets.xcconfig"
+
+EC_BUILD_ENVIRONMENT = development

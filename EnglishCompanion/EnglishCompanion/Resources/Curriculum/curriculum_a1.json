@@ -1,0 +1,3875 @@
+{
+ "level": "A1",
+ "units": [
+  {
+   "id": "a1-u1",
+   "order": 1,
+   "level": "A1",
+   "titleEn": "Introductions",
+   "titleAr": "التعارف",
+   "summaryAr": "تعلّم كيف تحيّي الناس وتعرّف بنفسك وتسأل عن أسماء الآخرين.",
+   "systemImage": "hand.wave",
+   "lessons": [
+    {
+     "id": "a1-u1-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Greetings",
+     "titleAr": "التحيات",
+     "explanationAr": "التحيات هي أول ما تحتاجه في أي لقاء. في الإنجليزية نبدأ بـ Hello أو Hi، ثم نسأل عن الاسم، وننهي الحديث بـ Goodbye.",
+     "keyPointsAr": [
+      "Hi أقصر وأكثر ودًا من Hello.",
+      "نقول Good morning حتى الظهر، وGood evening بعد المغرب.",
+      "Nice to meet you تُقال في أول لقاء فقط."
+     ],
+     "examples": [
+      {
+       "en": "Hello! How are you?",
+       "ar": "مرحبًا! كيف حالك؟"
+      },
+      {
+       "en": "I'm fine, thank you.",
+       "ar": "أنا بخير، شكرًا لك."
+      },
+      {
+       "en": "Nice to meet you.",
+       "ar": "سعدت بلقائك."
+      },
+      {
+       "en": "Goodbye! See you later.",
+       "ar": "مع السلامة! أراك لاحقًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Someone says: \"Nice to meet you.\" What do you answer?",
+       "options": [
+        "Nice to meet you too.",
+        "I am fine, goodbye.",
+        "Yes, please."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "الرد المعتاد هو إعادة العبارة مع كلمة too التي تعني «أيضًا».",
+       "relatedWordID": "a1-u1-w6"
+      },
+      {
+       "id": "a1-u1-l1-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "___, my name is Omar.",
+       "acceptedAnswers": [
+        "hello",
+        "hi"
+       ],
+       "explanationAr": "نبدأ التعريف بأنفسنا بـ Hello أو Hi.",
+       "relatedWordID": "a1-u1-w1"
+      },
+      {
+       "id": "a1-u1-l1-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "You are leaving the class. You say:",
+       "options": [
+        "Goodbye!",
+        "Welcome!",
+        "Please."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "Goodbye تُقال عند المغادرة.",
+       "relatedWordID": "a1-u1-w9"
+      }
+     ],
+     "estimatedMinutes": 5,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u1-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Verb To Be",
+     "titleAr": "فعل الكينونة (am / is / are)",
+     "explanationAr": "فعل To Be يعني «يكون». نستخدمه لنقول من نحن ومن أين نحن. له ثلاث صور في المضارع: am مع I، وis مع he/she/it، وare مع you/we/they.",
+     "keyPointsAr": [
+      "I ← am",
+      "He / She / It ← is",
+      "You / We / They ← are",
+      "للنفي نضيف not: I am not a teacher."
+     ],
+     "examples": [
+      {
+       "en": "I am a student.",
+       "ar": "أنا طالب."
+      },
+      {
+       "en": "She is my teacher.",
+       "ar": "هي معلّمتي."
+      },
+      {
+       "en": "They are from Egypt.",
+       "ar": "هم من مصر."
+      },
+      {
+       "en": "You are welcome here.",
+       "ar": "أنت مرحّب بك هنا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She ___ a doctor.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع she نستخدم is دائمًا."
+      },
+      {
+       "id": "a1-u1-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "We ___ students.",
+       "options": [
+        "is",
+        "am",
+        "are"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "مع we نستخدم are."
+      },
+      {
+       "id": "a1-u1-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I ___ from Jeddah.",
+       "acceptedAnswers": [
+        "am",
+        "'m"
+       ],
+       "explanationAr": "مع I نستخدم am فقط."
+      },
+      {
+       "id": "a1-u1-l2-p4",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "He are my friend.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: He is my friend. لأن he تأخذ is."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u1-l3",
+     "order": 3,
+     "skill": "reading",
+     "titleEn": "Meet Sara",
+     "titleAr": "تعرّف على سارة",
+     "explanationAr": "اقرأ الفقرة القصيرة ثم أجب. لا تتوقف عند كل كلمة؛ حاول فهم المعنى العام أولًا.",
+     "keyPointsAr": [
+      "ابحث عن الاسم والمدينة والعمل في أي تعريف شخصي.",
+      "الجملة الأولى في الفقرة غالبًا تحمل الفكرة الرئيسية."
+     ],
+     "examples": [
+      {
+       "en": "My name is Sara.",
+       "ar": "اسمي سارة."
+      },
+      {
+       "en": "I live in Riyadh.",
+       "ar": "أعيش في الرياض."
+      }
+     ],
+     "readingPassage": "Hello! My name is Sara. I am from Riyadh. I am a student at the university. I have one brother and two sisters. My favourite subject is English. Every morning I drink tea and read for thirty minutes. Nice to meet you!",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u1-l3-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Where is Sara from?",
+       "options": [
+        "Riyadh",
+        "Cairo",
+        "Dubai"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "ذكرت الفقرة: I am from Riyadh."
+      },
+      {
+       "id": "a1-u1-l3-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What is Sara's job?",
+       "options": [
+        "She is a teacher.",
+        "She is a student.",
+        "She is a doctor."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قالت: I am a student at the university."
+      },
+      {
+       "id": "a1-u1-l3-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "Sara has one brother.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "في الفقرة: I have one brother."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u1-l4",
+     "order": 4,
+     "skill": "speaking",
+     "titleEn": "Introduce Yourself",
+     "titleAr": "عرّف بنفسك",
+     "explanationAr": "الآن دورك. اضغط زر الميكروفون وانطق الجمل التالية بوضوح. لا تستعجل، وركّز على نطق كل كلمة كاملة.",
+     "keyPointsAr": [
+      "تحدث ببطء في البداية؛ الوضوح أهم من السرعة.",
+      "استخدم قالبًا ثابتًا: الاسم ← المدينة ← العمل."
+     ],
+     "examples": [
+      {
+       "en": "My name is Ahmed.",
+       "ar": "اسمي أحمد."
+      },
+      {
+       "en": "I am from Jazan.",
+       "ar": "أنا من جازان."
+      },
+      {
+       "en": "I am a student.",
+       "ar": "أنا طالب."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "Hello, my name is Ahmed.",
+      "I am from Jazan.",
+      "I am a student and I like English.",
+      "Nice to meet you."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u1-l4-p1",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which sentence introduces you correctly?",
+       "options": [
+        "My name Ahmed.",
+        "My name is Ahmed.",
+        "I name is Ahmed."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "نحتاج فعل الكينونة is بين الاسم والمعلومة."
+      },
+      {
+       "id": "a1-u1-l4-p2",
+       "type": "arrangeWords",
+       "skill": "speaking",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "student",
+        "a",
+        "I",
+        "am"
+       ],
+       "correctSentence": "I am a student.",
+       "explanationAr": "ترتيب الجملة الإنجليزية: الفاعل ثم الفعل ثم بقية الجملة."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u1-w1",
+     "en": "hello",
+     "ar": "مرحبًا",
+     "example": "Hello, my name is Sara.",
+     "exampleAr": "مرحبًا، اسمي سارة.",
+     "phonetic": "/həˈloʊ/",
+     "partOfSpeech": "phrase",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w2",
+     "en": "name",
+     "ar": "اسم",
+     "example": "What is your name?",
+     "exampleAr": "ما اسمك؟",
+     "phonetic": "/neɪm/",
+     "partOfSpeech": "noun",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w3",
+     "en": "friend",
+     "ar": "صديق",
+     "example": "He is my friend.",
+     "exampleAr": "هو صديقي.",
+     "phonetic": "/frend/",
+     "partOfSpeech": "noun",
+     "category": "people",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w4",
+     "en": "teacher",
+     "ar": "معلّم",
+     "example": "My teacher is very kind.",
+     "exampleAr": "معلّمي لطيف جدًا.",
+     "phonetic": "/ˈtiːtʃər/",
+     "partOfSpeech": "noun",
+     "category": "people",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w5",
+     "en": "student",
+     "ar": "طالب",
+     "example": "I am a student.",
+     "exampleAr": "أنا طالب.",
+     "phonetic": "/ˈstuːdənt/",
+     "partOfSpeech": "noun",
+     "category": "people",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w6",
+     "en": "nice",
+     "ar": "لطيف",
+     "example": "Nice to meet you.",
+     "exampleAr": "سعدت بلقائك.",
+     "phonetic": "/naɪs/",
+     "partOfSpeech": "adjective",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w7",
+     "en": "from",
+     "ar": "من",
+     "example": "I am from Saudi Arabia.",
+     "exampleAr": "أنا من السعودية.",
+     "phonetic": "/frʌm/",
+     "partOfSpeech": "preposition",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w8",
+     "en": "welcome",
+     "ar": "أهلًا وسهلًا",
+     "example": "Welcome to our class.",
+     "exampleAr": "أهلًا بك في صفّنا.",
+     "phonetic": "/ˈwelkəm/",
+     "partOfSpeech": "phrase",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w9",
+     "en": "goodbye",
+     "ar": "مع السلامة",
+     "example": "Goodbye, see you tomorrow.",
+     "exampleAr": "مع السلامة، أراك غدًا.",
+     "phonetic": "/ɡʊdˈbaɪ/",
+     "partOfSpeech": "phrase",
+     "category": "greetings",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    },
+    {
+     "id": "a1-u1-w10",
+     "en": "please",
+     "ar": "من فضلك",
+     "example": "Please sit down.",
+     "exampleAr": "من فضلك اجلس.",
+     "phonetic": "/pliːz/",
+     "partOfSpeech": "adverb",
+     "category": "politeness",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "I ___ a teacher.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مع I نستخدم am."
+    },
+    {
+     "id": "a1-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The person who teaches you is a ___.",
+     "options": [
+      "student",
+      "teacher",
+      "friend"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "teacher = معلّم.",
+     "relatedWordID": "a1-u1-w4"
+    },
+    {
+     "id": "a1-u1-q3",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "They ___ my friends.",
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanationAr": "مع they نستخدم are."
+    },
+    {
+     "id": "a1-u1-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "from",
+      "She",
+      "Egypt",
+      "is"
+     ],
+     "correctSentence": "She is from Egypt.",
+     "explanationAr": "الفاعل She ثم is ثم from ثم البلد."
+    },
+    {
+     "id": "a1-u1-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "Nice to meet you.",
+     "options": [
+      "Nice to meet you.",
+      "Nice to eat you.",
+      "Night to meet you."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "استمع إلى حرف m في meet."
+    }
+   ]
+  },
+  {
+   "id": "a1-u2",
+   "order": 2,
+   "level": "A1",
+   "titleEn": "Family",
+   "titleAr": "العائلة",
+   "summaryAr": "تحدث عن أفراد عائلتك وعن الملكية باستخدام have و has.",
+   "systemImage": "figure.2.and.child.holdinghands",
+   "lessons": [
+    {
+     "id": "a1-u2-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Family Members",
+     "titleAr": "أفراد العائلة",
+     "explanationAr": "كلمات العائلة من أكثر الكلمات استخدامًا. لاحظ أن الإنجليزية لا تفرّق بين العم والخال؛ كلاهما uncle، وكذلك aunt للعمة والخالة.",
+     "keyPointsAr": [
+      "parents = الوالدان معًا.",
+      "grandfather / grandmother = الجد / الجدة.",
+      "uncle = العم والخال، aunt = العمة والخالة."
+     ],
+     "examples": [
+      {
+       "en": "This is my mother.",
+       "ar": "هذه أمي."
+      },
+      {
+       "en": "I have two brothers and one sister.",
+       "ar": "لديّ أخوان وأخت واحدة."
+      },
+      {
+       "en": "My parents live in Abha.",
+       "ar": "والداي يعيشان في أبها."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Your father's brother is your ___.",
+       "options": [
+        "uncle",
+        "cousin",
+        "nephew"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "أخو الأب هو uncle."
+      },
+      {
+       "id": "a1-u2-l1-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "My ___ cooks dinner every day.",
+       "acceptedAnswers": [
+        "mother",
+        "mom",
+        "mum"
+       ],
+       "explanationAr": "الأم بالإنجليزية mother.",
+       "relatedWordID": "a1-u2-w3"
+      },
+      {
+       "id": "a1-u2-l1-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which word means «أخت»?",
+       "options": [
+        "brother",
+        "sister",
+        "daughter"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "sister = أخت.",
+       "relatedWordID": "a1-u2-w5"
+      }
+     ],
+     "estimatedMinutes": 5,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u2-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Have / Has",
+     "titleAr": "الملكية باستخدام have و has",
+     "explanationAr": "نستخدم have للتعبير عن الامتلاك. مع I / you / we / they نقول have، ومع he / she / it نقول has.",
+     "keyPointsAr": [
+      "I have a sister.",
+      "She has two children.",
+      "في النفي: I don't have… / He doesn't have…"
+     ],
+     "examples": [
+      {
+       "en": "I have one brother.",
+       "ar": "لديّ أخ واحد."
+      },
+      {
+       "en": "He has a big family.",
+       "ar": "لديه عائلة كبيرة."
+      },
+      {
+       "en": "We don't have a car.",
+       "ar": "ليس لدينا سيارة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She ___ three sisters.",
+       "options": [
+        "have",
+        "has",
+        "having"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع she نستخدم has."
+      },
+      {
+       "id": "a1-u2-l2-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "They ___ a small house.",
+       "acceptedAnswers": [
+        "have"
+       ],
+       "explanationAr": "مع they نستخدم have."
+      },
+      {
+       "id": "a1-u2-l2-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "My father have a new car.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: My father has a new car."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u2-l3",
+     "order": 3,
+     "skill": "listening",
+     "titleEn": "My Family",
+     "titleAr": "عائلتي — استماع",
+     "explanationAr": "استمع إلى الفقرة كاملة أولًا دون توقف، ثم استمع مرة ثانية وأجب عن الأسئلة.",
+     "keyPointsAr": [
+      "لا تحاول فهم كل كلمة من أول مرة.",
+      "ركّز على الأرقام وأسماء أفراد العائلة."
+     ],
+     "examples": [
+      {
+       "en": "I have a big family.",
+       "ar": "لديّ عائلة كبيرة."
+      },
+      {
+       "en": "My sister is a nurse.",
+       "ar": "أختي ممرضة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": "Hi, I am Khalid. I have a big family. I have two brothers and one sister. My father is a teacher and my mother is a doctor. We live together in Abha. On Friday we eat lunch with my grandparents.",
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u2-l3-p1",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "I have two brothers and one sister.",
+       "options": [
+        "Two brothers and one sister.",
+        "One brother and two sisters.",
+        "Two sisters only."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "استمع جيدًا إلى الأرقام: two ثم one."
+      },
+      {
+       "id": "a1-u2-l3-p2",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "My father is a teacher and my mother is a doctor.",
+       "options": [
+        "Father: teacher, Mother: doctor",
+        "Father: doctor, Mother: teacher",
+        "Both are teachers"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "الأب معلّم والأم طبيبة."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u2-l4",
+     "order": 4,
+     "skill": "writing",
+     "titleEn": "Describe Your Family",
+     "titleAr": "اكتب عن عائلتك",
+     "explanationAr": "اكتب من ثلاث إلى خمس جمل عن عائلتك مستخدمًا have / has وفعل To Be. لا تحتاج إلى جمل طويلة.",
+     "keyPointsAr": [
+      "ابدأ بجملة عامة: My family is small / big.",
+      "ثم عدّد الأفراد: I have…",
+      "ثم صف واحدًا منهم: My brother is…"
+     ],
+     "examples": [
+      {
+       "en": "My family is small.",
+       "ar": "عائلتي صغيرة."
+      },
+      {
+       "en": "I have one sister.",
+       "ar": "لديّ أخت واحدة."
+      },
+      {
+       "en": "My father is an engineer.",
+       "ar": "أبي مهندس."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": "اكتب أربع جمل عن عائلتك: كم عددهم؟ ماذا يعملون؟ أين يعيشون؟",
+     "practice": [
+      {
+       "id": "a1-u2-l4-p1",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "brothers",
+        "have",
+        "two",
+        "I"
+       ],
+       "correctSentence": "I have two brothers.",
+       "explanationAr": "الفاعل I ثم الفعل have ثم المفعول."
+      },
+      {
+       "id": "a1-u2-l4-p2",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which sentence is correct?",
+       "options": [
+        "My family are big.",
+        "My family is big.",
+        "My family big."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "كلمة family تُعامل كمفرد هنا، لذلك is."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u2-w1",
+     "en": "family",
+     "ar": "عائلة",
+     "example": "My family is big.",
+     "exampleAr": "عائلتي كبيرة.",
+     "phonetic": "/ˈfæməli/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w2",
+     "en": "father",
+     "ar": "أب",
+     "example": "My father works in a bank.",
+     "exampleAr": "أبي يعمل في بنك.",
+     "phonetic": "/ˈfɑːðər/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w3",
+     "en": "mother",
+     "ar": "أم",
+     "example": "My mother cooks very well.",
+     "exampleAr": "أمي تطبخ جيدًا جدًا.",
+     "phonetic": "/ˈmʌðər/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w4",
+     "en": "brother",
+     "ar": "أخ",
+     "example": "I have two brothers.",
+     "exampleAr": "لديّ أخوان.",
+     "phonetic": "/ˈbrʌðər/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w5",
+     "en": "sister",
+     "ar": "أخت",
+     "example": "My sister is a nurse.",
+     "exampleAr": "أختي ممرضة.",
+     "phonetic": "/ˈsɪstər/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w6",
+     "en": "son",
+     "ar": "ابن",
+     "example": "Their son is five years old.",
+     "exampleAr": "ابنهم عمره خمس سنوات.",
+     "phonetic": "/sʌn/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w7",
+     "en": "daughter",
+     "ar": "ابنة",
+     "example": "His daughter studies medicine.",
+     "exampleAr": "ابنته تدرس الطب.",
+     "phonetic": "/ˈdɔːtər/",
+     "partOfSpeech": "noun",
+     "category": "family",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w8",
+     "en": "young",
+     "ar": "صغير السن",
+     "example": "My cousin is young.",
+     "exampleAr": "ابن عمي صغير السن.",
+     "phonetic": "/jʌŋ/",
+     "partOfSpeech": "adjective",
+     "category": "description",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w9",
+     "en": "old",
+     "ar": "كبير السن",
+     "example": "My grandfather is old.",
+     "exampleAr": "جدي كبير في السن.",
+     "phonetic": "/oʊld/",
+     "partOfSpeech": "adjective",
+     "category": "description",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u2"
+    },
+    {
+     "id": "a1-u2-w10",
+     "en": "married",
+     "ar": "متزوج",
+     "example": "My brother is married.",
+     "exampleAr": "أخي متزوج.",
+     "phonetic": "/ˈmærid/",
+     "partOfSpeech": "adjective",
+     "category": "family",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u2-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "He ___ two daughters.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مع he نستخدم has."
+    },
+    {
+     "id": "a1-u2-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "Your mother's daughter is your ___.",
+     "options": [
+      "sister",
+      "aunt",
+      "cousin"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "ابنة الأم هي الأخت."
+    },
+    {
+     "id": "a1-u2-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "My ___ and mother live in Jazan.",
+     "acceptedAnswers": [
+      "father",
+      "dad"
+     ],
+     "explanationAr": "father = الأب.",
+     "relatedWordID": "a1-u2-w2"
+    },
+    {
+     "id": "a1-u2-q4",
+     "type": "trueFalse",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "هل هذه الجملة صحيحة؟",
+     "promptEn": "We has a big family.",
+     "options": [
+      "صحيحة",
+      "خاطئة"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "الصحيح: We have a big family."
+    },
+    {
+     "id": "a1-u2-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "My sister is married.",
+     "options": [
+      "My sister is married.",
+      "My sister is worried.",
+      "My teacher is married."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "ركّز على بداية الكلمة: married وليس worried."
+    }
+   ]
+  },
+  {
+   "id": "a1-u3",
+   "order": 3,
+   "level": "A1",
+   "titleEn": "Daily Life",
+   "titleAr": "الحياة اليومية",
+   "summaryAr": "المضارع البسيط وأفعال الروتين اليومي وظروف التكرار.",
+   "systemImage": "sun.horizon",
+   "lessons": [
+    {
+     "id": "a1-u3-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Present Simple",
+     "titleAr": "المضارع البسيط",
+     "explanationAr": "نستخدم المضارع البسيط للعادات والأشياء المتكررة كل يوم. القاعدة سهلة: الفعل يبقى كما هو، إلا مع he / she / it فنضيف s.",
+     "keyPointsAr": [
+      "I work every day.",
+      "She works at a hospital.",
+      "للنفي: I don't work / He doesn't work.",
+      "للسؤال: Do you work? / Does he work?"
+     ],
+     "examples": [
+      {
+       "en": "I work every day.",
+       "ar": "أعمل كل يوم."
+      },
+      {
+       "en": "She works at a hospital.",
+       "ar": "هي تعمل في مستشفى."
+      },
+      {
+       "en": "We study English on Sunday.",
+       "ar": "ندرس الإنجليزية يوم الأحد."
+      },
+      {
+       "en": "He doesn't drink coffee.",
+       "ar": "هو لا يشرب القهوة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u3-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "He ___ to school every morning.",
+       "options": [
+        "go",
+        "goes",
+        "going"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع he نضيف es إلى الفعل go."
+      },
+      {
+       "id": "a1-u3-l1-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I ___ English every day.",
+       "acceptedAnswers": [
+        "study"
+       ],
+       "explanationAr": "مع I يبقى الفعل كما هو."
+      },
+      {
+       "id": "a1-u3-l1-p3",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ she work on Friday?",
+       "options": [
+        "Do",
+        "Does",
+        "Is"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "في السؤال مع she نستخدم Does."
+      },
+      {
+       "id": "a1-u3-l1-p4",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "She work in a bank.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: She works in a bank."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    },
+    {
+     "id": "a1-u3-l2",
+     "order": 2,
+     "skill": "vocabulary",
+     "titleEn": "Daily Routine",
+     "titleAr": "الروتين اليومي",
+     "explanationAr": "أفعال الروتين اليومي تتكرر في كل محادثة تقريبًا. تعلّمها كعبارات كاملة وليس ككلمات مفردة.",
+     "keyPointsAr": [
+      "wake up = يستيقظ، get up = ينهض من السرير.",
+      "have breakfast / lunch / dinner = يتناول الوجبة.",
+      "go to work / school = يذهب إلى العمل / المدرسة."
+     ],
+     "examples": [
+      {
+       "en": "I wake up at six o'clock.",
+       "ar": "أستيقظ في السادسة."
+      },
+      {
+       "en": "Then I have breakfast.",
+       "ar": "ثم أتناول الفطور."
+      },
+      {
+       "en": "I go to work at seven.",
+       "ar": "أذهب إلى العمل في السابعة."
+      },
+      {
+       "en": "I sleep at eleven.",
+       "ar": "أنام في الحادية عشرة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u3-l2-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "The first meal of the day is ___.",
+       "options": [
+        "dinner",
+        "lunch",
+        "breakfast"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "وجبة الصباح هي breakfast.",
+       "relatedWordID": "a1-u3-w2"
+      },
+      {
+       "id": "a1-u3-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "at",
+        "wake",
+        "I",
+        "six",
+        "up"
+       ],
+       "correctSentence": "I wake up at six.",
+       "explanationAr": "الفاعل ثم الفعل المركّب wake up ثم الوقت."
+      },
+      {
+       "id": "a1-u3-l2-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "At night I ___ eight hours.",
+       "acceptedAnswers": [
+        "sleep"
+       ],
+       "explanationAr": "sleep = ينام.",
+       "relatedWordID": "a1-u3-w5"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u3-l3",
+     "order": 3,
+     "skill": "grammar",
+     "titleEn": "Adverbs of Frequency",
+     "titleAr": "ظروف التكرار",
+     "explanationAr": "ظروف التكرار تخبرنا كم مرة يحدث الشيء. مكانها قبل الفعل الأساسي، لكن بعد فعل To Be.",
+     "keyPointsAr": [
+      "always ١٠٠٪ ← usually ← often ← sometimes ← never ٠٪.",
+      "I always drink tea. (قبل الفعل)",
+      "He is always late. (بعد is)"
+     ],
+     "examples": [
+      {
+       "en": "I always wake up early.",
+       "ar": "أستيقظ دائمًا مبكرًا."
+      },
+      {
+       "en": "She sometimes walks to work.",
+       "ar": "هي تمشي أحيانًا إلى العمل."
+      },
+      {
+       "en": "They never watch TV.",
+       "ar": "هم لا يشاهدون التلفاز أبدًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u3-l3-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Where does «always» go? I ___ drink water.",
+       "options": [
+        "always",
+        "drink always",
+        "am always"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "الظرف يأتي قبل الفعل الأساسي: I always drink."
+      },
+      {
+       "id": "a1-u3-l3-p2",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "He is never late.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "صحيحة: بعد فعل To Be يأتي الظرف."
+      },
+      {
+       "id": "a1-u3-l3-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "«sometimes» means:",
+       "options": [
+        "دائمًا",
+        "أحيانًا",
+        "أبدًا"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "sometimes = أحيانًا.",
+       "relatedWordID": "a1-u3-w7"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u3-l4",
+     "order": 4,
+     "skill": "speaking",
+     "titleEn": "Talk About Your Day",
+     "titleAr": "تحدث عن يومك",
+     "explanationAr": "انطق الجمل التالية عن يومك. غيّر الأوقات لتناسب حياتك الحقيقية — هذا يجعل الحفظ أسهل.",
+     "keyPointsAr": [
+      "استخدم then وafter that لربط الجمل.",
+      "لا تنسَ إضافة s مع he / she."
+     ],
+     "examples": [
+      {
+       "en": "I wake up at five thirty.",
+       "ar": "أستيقظ في الخامسة والنصف."
+      },
+      {
+       "en": "Then I have breakfast with my family.",
+       "ar": "ثم أتناول الفطور مع عائلتي."
+      },
+      {
+       "en": "After that, I go to work.",
+       "ar": "بعد ذلك أذهب إلى العمل."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "I wake up at six o'clock.",
+      "I always have breakfast with my family.",
+      "After that, I go to work.",
+      "In the evening, I study English for thirty minutes."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u3-l4-p1",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "English",
+        "She",
+        "every",
+        "studies",
+        "evening"
+       ],
+       "correctSentence": "She studies English every evening.",
+       "explanationAr": "الفاعل ثم الفعل بصيغة s ثم المفعول ثم الوقت."
+      },
+      {
+       "id": "a1-u3-l4-p2",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which is correct?",
+       "options": [
+        "I am go to work at seven.",
+        "I go to work at seven.",
+        "I going work at seven."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "في المضارع البسيط لا نستخدم am مع الفعل."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u3-w1",
+     "en": "wake up",
+     "ar": "يستيقظ",
+     "example": "I wake up at six.",
+     "exampleAr": "أستيقظ في السادسة.",
+     "phonetic": "/weɪk ʌp/",
+     "partOfSpeech": "verb",
+     "category": "routine",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w2",
+     "en": "breakfast",
+     "ar": "فطور",
+     "example": "I eat breakfast at home.",
+     "exampleAr": "أتناول الفطور في المنزل.",
+     "phonetic": "/ˈbrekfəst/",
+     "partOfSpeech": "noun",
+     "category": "routine",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w3",
+     "en": "work",
+     "ar": "يعمل / عمل",
+     "example": "I work every day.",
+     "exampleAr": "أعمل كل يوم.",
+     "phonetic": "/wɜːrk/",
+     "partOfSpeech": "verb",
+     "category": "routine",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w4",
+     "en": "study",
+     "ar": "يدرس",
+     "example": "She studies at night.",
+     "exampleAr": "هي تدرس ليلًا.",
+     "phonetic": "/ˈstʌdi/",
+     "partOfSpeech": "verb",
+     "category": "routine",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w5",
+     "en": "sleep",
+     "ar": "ينام",
+     "example": "I sleep eight hours.",
+     "exampleAr": "أنام ثماني ساعات.",
+     "phonetic": "/sliːp/",
+     "partOfSpeech": "verb",
+     "category": "routine",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w6",
+     "en": "always",
+     "ar": "دائمًا",
+     "example": "I always drink tea.",
+     "exampleAr": "أشرب الشاي دائمًا.",
+     "phonetic": "/ˈɔːlweɪz/",
+     "partOfSpeech": "adverb",
+     "category": "frequency",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w7",
+     "en": "sometimes",
+     "ar": "أحيانًا",
+     "example": "Sometimes I walk to work.",
+     "exampleAr": "أحيانًا أمشي إلى العمل.",
+     "phonetic": "/ˈsʌmtaɪmz/",
+     "partOfSpeech": "adverb",
+     "category": "frequency",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w8",
+     "en": "never",
+     "ar": "أبدًا",
+     "example": "He never drinks coffee.",
+     "exampleAr": "هو لا يشرب القهوة أبدًا.",
+     "phonetic": "/ˈnevər/",
+     "partOfSpeech": "adverb",
+     "category": "frequency",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w9",
+     "en": "early",
+     "ar": "مبكرًا",
+     "example": "I get up early.",
+     "exampleAr": "أستيقظ مبكرًا.",
+     "phonetic": "/ˈɜːrli/",
+     "partOfSpeech": "adverb",
+     "category": "routine",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u3"
+    },
+    {
+     "id": "a1-u3-w10",
+     "en": "late",
+     "ar": "متأخرًا",
+     "example": "He arrives late.",
+     "exampleAr": "هو يصل متأخرًا.",
+     "phonetic": "/leɪt/",
+     "partOfSpeech": "adverb",
+     "category": "routine",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u3"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u3-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "My brother ___ in a hospital.",
+     "options": [
+      "work",
+      "works",
+      "working"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مع my brother (= he) نضيف s."
+    },
+    {
+     "id": "a1-u3-q2",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "I ___ like coffee.",
+     "options": [
+      "don't",
+      "doesn't",
+      "not"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "مع I ننفي بـ don't."
+    },
+    {
+     "id": "a1-u3-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "I ___ up at 6 a.m.",
+     "acceptedAnswers": [
+      "wake",
+      "get"
+     ],
+     "explanationAr": "wake up = يستيقظ.",
+     "relatedWordID": "a1-u3-w1"
+    },
+    {
+     "id": "a1-u3-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "watches",
+      "TV",
+      "He",
+      "never"
+     ],
+     "correctSentence": "He never watches TV.",
+     "explanationAr": "ظرف التكرار never يأتي قبل الفعل."
+    },
+    {
+     "id": "a1-u3-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "She always wakes up early.",
+     "options": [
+      "She always wakes up early.",
+      "She always walks up early.",
+      "She never wakes up early."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "انتبه للفرق بين wakes و walks."
+    }
+   ]
+  },
+  {
+   "id": "a1-u4",
+   "order": 4,
+   "level": "A1",
+   "titleEn": "Food",
+   "titleAr": "الطعام",
+   "summaryAr": "مفردات الطعام والشراب، وsome و any، والطلب في المطعم.",
+   "systemImage": "fork.knife",
+   "lessons": [
+    {
+     "id": "a1-u4-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Food and Drinks",
+     "titleAr": "الطعام والشراب",
+     "explanationAr": "كلمات الطعام تُستخدم يوميًا. لاحظ أن بعضها لا يُجمع مثل water وrice وbread — نسميها أسماء غير معدودة.",
+     "keyPointsAr": [
+      "غير معدود: water, rice, bread, milk.",
+      "معدود: apple → apples، egg → eggs.",
+      "نقول a bottle of water وa piece of bread."
+     ],
+     "examples": [
+      {
+       "en": "I am hungry.",
+       "ar": "أنا جائع."
+      },
+      {
+       "en": "This chicken is delicious.",
+       "ar": "هذا الدجاج لذيذ."
+      },
+      {
+       "en": "I drink two cups of tea every day.",
+       "ar": "أشرب كوبين من الشاي كل يوم."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u4-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which word means «لذيذ»?",
+       "options": [
+        "hungry",
+        "delicious",
+        "expensive"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "delicious = لذيذ.",
+       "relatedWordID": "a1-u4-w7"
+      },
+      {
+       "id": "a1-u4-l1-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I am thirsty. I need some ___.",
+       "acceptedAnswers": [
+        "water"
+       ],
+       "explanationAr": "عند العطش نحتاج water.",
+       "relatedWordID": "a1-u4-w2"
+      },
+      {
+       "id": "a1-u4-l1-p3",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the correct one:",
+       "options": [
+        "two breads",
+        "two pieces of bread",
+        "two bread"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "bread غير معدود، لذلك نقول pieces of bread."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u4-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Some and Any",
+     "titleAr": "some و any",
+     "explanationAr": "نستخدم some في الجمل المثبتة، وany في النفي والسؤال. كلاهما يعني «بعض» أو «أي».",
+     "keyPointsAr": [
+      "I have some rice. (إثبات)",
+      "I don't have any bread. (نفي)",
+      "Do you have any water? (سؤال)",
+      "استثناء: نستخدم some في الطلب المهذب: Would you like some tea?"
+     ],
+     "examples": [
+      {
+       "en": "I have some vegetables.",
+       "ar": "لديّ بعض الخضروات."
+      },
+      {
+       "en": "We don't have any milk.",
+       "ar": "ليس لدينا أي حليب."
+      },
+      {
+       "en": "Do you want any help?",
+       "ar": "هل تريد أي مساعدة؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u4-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I don't have ___ money.",
+       "options": [
+        "some",
+        "any",
+        "a"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "في النفي نستخدم any."
+      },
+      {
+       "id": "a1-u4-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "There is ___ rice on the table.",
+       "options": [
+        "any",
+        "some",
+        "an"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "في الإثبات نستخدم some."
+      },
+      {
+       "id": "a1-u4-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "Do you have ___ questions?",
+       "acceptedAnswers": [
+        "any"
+       ],
+       "explanationAr": "في السؤال نستخدم any."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u4-l3",
+     "order": 3,
+     "skill": "reading",
+     "titleEn": "At the Restaurant",
+     "titleAr": "في المطعم",
+     "explanationAr": "اقرأ الحوار القصير، وانتبه إلى العبارات المهذبة التي تُستخدم في أي مطعم.",
+     "keyPointsAr": [
+      "I would like… أدبّ من I want…",
+      "Can I have the bill, please? = الحساب من فضلك."
+     ],
+     "examples": [
+      {
+       "en": "Can I see the menu, please?",
+       "ar": "هل يمكنني رؤية القائمة من فضلك؟"
+      },
+      {
+       "en": "I would like rice with chicken.",
+       "ar": "أود أرزًا مع دجاج."
+      }
+     ],
+     "readingPassage": "Waiter: Good evening. Can I help you?\nOmar: Yes, please. Can I see the menu?\nWaiter: Here you are.\nOmar: I would like rice with chicken, please. And a bottle of water.\nWaiter: Of course. Anything else?\nOmar: No, thank you. ... Can I have the bill, please?",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u4-l3-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What does Omar order?",
+       "options": [
+        "Fish and salad",
+        "Rice with chicken",
+        "Only water"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قال: I would like rice with chicken, please."
+      },
+      {
+       "id": "a1-u4-l3-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What does he drink?",
+       "options": [
+        "Water",
+        "Coffee",
+        "Juice"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "طلب a bottle of water."
+      },
+      {
+       "id": "a1-u4-l3-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "Omar asks for the bill at the end.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "في نهاية الحوار قال: Can I have the bill, please?"
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u4-w1",
+     "en": "food",
+     "ar": "طعام",
+     "example": "The food is ready.",
+     "exampleAr": "الطعام جاهز.",
+     "phonetic": "/fuːd/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w2",
+     "en": "water",
+     "ar": "ماء",
+     "example": "I drink a lot of water.",
+     "exampleAr": "أشرب كثيرًا من الماء.",
+     "phonetic": "/ˈwɔːtər/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w3",
+     "en": "bread",
+     "ar": "خبز",
+     "example": "We buy fresh bread.",
+     "exampleAr": "نشتري خبزًا طازجًا.",
+     "phonetic": "/bred/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w4",
+     "en": "rice",
+     "ar": "أرز",
+     "example": "Rice with chicken is my favourite.",
+     "exampleAr": "الأرز مع الدجاج طبقي المفضل.",
+     "phonetic": "/raɪs/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w5",
+     "en": "chicken",
+     "ar": "دجاج",
+     "example": "She cooks chicken on Friday.",
+     "exampleAr": "تطبخ الدجاج يوم الجمعة.",
+     "phonetic": "/ˈtʃɪkɪn/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w6",
+     "en": "vegetables",
+     "ar": "خضروات",
+     "example": "Eat more vegetables.",
+     "exampleAr": "تناول مزيدًا من الخضروات.",
+     "phonetic": "/ˈvedʒtəbəlz/",
+     "partOfSpeech": "noun",
+     "category": "food",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w7",
+     "en": "delicious",
+     "ar": "لذيذ",
+     "example": "This soup is delicious.",
+     "exampleAr": "هذا الحساء لذيذ.",
+     "phonetic": "/dɪˈlɪʃəs/",
+     "partOfSpeech": "adjective",
+     "category": "food",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w8",
+     "en": "hungry",
+     "ar": "جائع",
+     "example": "I am hungry.",
+     "exampleAr": "أنا جائع.",
+     "phonetic": "/ˈhʌŋɡri/",
+     "partOfSpeech": "adjective",
+     "category": "food",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w9",
+     "en": "menu",
+     "ar": "قائمة الطعام",
+     "example": "Can I see the menu?",
+     "exampleAr": "هل يمكنني رؤية قائمة الطعام؟",
+     "phonetic": "/ˈmenjuː/",
+     "partOfSpeech": "noun",
+     "category": "restaurant",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u4"
+    },
+    {
+     "id": "a1-u4-w10",
+     "en": "order",
+     "ar": "يطلب",
+     "example": "I would like to order now.",
+     "exampleAr": "أود أن أطلب الآن.",
+     "phonetic": "/ˈɔːrdər/",
+     "partOfSpeech": "verb",
+     "category": "restaurant",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u4"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u4-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "There isn't ___ bread in the kitchen.",
+     "options": [
+      "some",
+      "any",
+      "a"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "بعد النفي isn't نستخدم any."
+    },
+    {
+     "id": "a1-u4-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "You say this when you want food:",
+     "options": [
+      "I am tired.",
+      "I am hungry.",
+      "I am late."
+     ],
+     "correctIndex": 1,
+     "explanationAr": "hungry = جائع.",
+     "relatedWordID": "a1-u4-w8"
+    },
+    {
+     "id": "a1-u4-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "Can I see the ___, please?",
+     "acceptedAnswers": [
+      "menu"
+     ],
+     "explanationAr": "menu = قائمة الطعام.",
+     "relatedWordID": "a1-u4-w9"
+    },
+    {
+     "id": "a1-u4-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "water",
+      "would",
+      "I",
+      "some",
+      "like"
+     ],
+     "correctSentence": "I would like some water.",
+     "explanationAr": "I would like + some + اسم غير معدود."
+    },
+    {
+     "id": "a1-u4-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "The chicken is delicious.",
+     "options": [
+      "The chicken is delicious.",
+      "The kitchen is delicious.",
+      "The chicken is expensive."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "انتبه للفرق بين chicken و kitchen."
+    }
+   ]
+  },
+  {
+   "id": "a1-u5",
+   "order": 5,
+   "level": "A1",
+   "titleEn": "Places",
+   "titleAr": "الأماكن",
+   "summaryAr": "أماكن المدينة، وThere is / There are، والاتجاهات.",
+   "systemImage": "building.2",
+   "lessons": [
+    {
+     "id": "a1-u5-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "There is / There are",
+     "titleAr": "يوجد",
+     "explanationAr": "نستخدم There is مع المفرد، وThere are مع الجمع، للتعبير عن وجود شيء في مكان ما.",
+     "keyPointsAr": [
+      "There is a bank near my house.",
+      "There are two schools in this street.",
+      "النفي: There isn't / There aren't.",
+      "السؤال: Is there…? / Are there…?"
+     ],
+     "examples": [
+      {
+       "en": "There is a mosque in our street.",
+       "ar": "يوجد مسجد في شارعنا."
+      },
+      {
+       "en": "There are many shops here.",
+       "ar": "توجد محلات كثيرة هنا."
+      },
+      {
+       "en": "Is there a hospital near here?",
+       "ar": "هل يوجد مستشفى قريب من هنا؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u5-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ a big park in my city.",
+       "options": [
+        "There is",
+        "There are",
+        "It is"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "park مفرد، لذلك There is."
+      },
+      {
+       "id": "a1-u5-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ three hospitals in Jazan.",
+       "options": [
+        "There is",
+        "There are",
+        "There be"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "hospitals جمع، لذلك There are."
+      },
+      {
+       "id": "a1-u5-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "Is ___ a bank near here?",
+       "acceptedAnswers": [
+        "there"
+       ],
+       "explanationAr": "صيغة السؤال: Is there…?"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u5-l2",
+     "order": 2,
+     "skill": "vocabulary",
+     "titleEn": "Places in the City",
+     "titleAr": "أماكن في المدينة",
+     "explanationAr": "تعلّم أسماء الأماكن التي تذهب إليها كل أسبوع، ثم استخدمها مع حروف الجر: in, on, near, between.",
+     "keyPointsAr": [
+      "in = داخل، on = على، near = قريب من.",
+      "on the left / on the right = على اليسار / اليمين.",
+      "next to = بجانب."
+     ],
+     "examples": [
+      {
+       "en": "The bank is near the school.",
+       "ar": "البنك قريب من المدرسة."
+      },
+      {
+       "en": "My house is on King Street.",
+       "ar": "منزلي في شارع الملك."
+      },
+      {
+       "en": "The café is between the bank and the hotel.",
+       "ar": "المقهى بين البنك والفندق."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u5-l2-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "You go here when you are sick:",
+       "options": [
+        "school",
+        "hospital",
+        "market"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "hospital = مستشفى.",
+       "relatedWordID": "a1-u5-w4"
+      },
+      {
+       "id": "a1-u5-l2-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "The shop is ___ the bank and the café.",
+       "acceptedAnswers": [
+        "between"
+       ],
+       "explanationAr": "between = بين شيئين.",
+       "relatedWordID": "a1-u5-w7"
+      },
+      {
+       "id": "a1-u5-l2-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Turn ___ at the traffic light. (اليمين)",
+       "options": [
+        "left",
+        "right",
+        "near"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "right = يمين.",
+       "relatedWordID": "a1-u5-w9"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u5-l3",
+     "order": 3,
+     "skill": "listening",
+     "titleEn": "Where Is the Bank?",
+     "titleAr": "أين البنك؟",
+     "explanationAr": "استمع إلى الإرشادات، وتخيّل الطريق في ذهنك أثناء الاستماع.",
+     "keyPointsAr": [
+      "go straight = امشِ مستقيمًا.",
+      "turn left / right = انعطف يسارًا / يمينًا.",
+      "It's on your left. = هو على يسارك."
+     ],
+     "examples": [
+      {
+       "en": "Go straight, then turn left.",
+       "ar": "امشِ مستقيمًا ثم انعطف يسارًا."
+      },
+      {
+       "en": "It is next to the pharmacy.",
+       "ar": "هو بجانب الصيدلية."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": "Excuse me, where is the bank? Go straight for two minutes, then turn left. The bank is on your right, next to the pharmacy. It is very near.",
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u5-l3-p1",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "Go straight and turn left. The bank is on your right.",
+       "options": [
+        "Turn left, then the bank is on the right.",
+        "Turn right, then the bank is on the left.",
+        "The bank is behind you."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "الترتيب: انعطف يسارًا ثم البنك على اليمين."
+      },
+      {
+       "id": "a1-u5-l3-p2",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A1",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "The hospital is between the school and the park.",
+       "options": [
+        "Between the school and the park.",
+        "Next to the market.",
+        "In front of the mosque."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "between the school and the park."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u5-w1",
+     "en": "city",
+     "ar": "مدينة",
+     "example": "Jazan is a beautiful city.",
+     "exampleAr": "جازان مدينة جميلة.",
+     "phonetic": "/ˈsɪti/",
+     "partOfSpeech": "noun",
+     "category": "places",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w2",
+     "en": "house",
+     "ar": "منزل",
+     "example": "Our house is near the sea.",
+     "exampleAr": "منزلنا قريب من البحر.",
+     "phonetic": "/haʊs/",
+     "partOfSpeech": "noun",
+     "category": "places",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w3",
+     "en": "school",
+     "ar": "مدرسة",
+     "example": "The school opens at seven.",
+     "exampleAr": "المدرسة تفتح في السابعة.",
+     "phonetic": "/skuːl/",
+     "partOfSpeech": "noun",
+     "category": "places",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w4",
+     "en": "hospital",
+     "ar": "مستشفى",
+     "example": "My mother works in a hospital.",
+     "exampleAr": "أمي تعمل في مستشفى.",
+     "phonetic": "/ˈhɑːspɪtl/",
+     "partOfSpeech": "noun",
+     "category": "places",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w5",
+     "en": "street",
+     "ar": "شارع",
+     "example": "The street is very busy.",
+     "exampleAr": "الشارع مزدحم جدًا.",
+     "phonetic": "/striːt/",
+     "partOfSpeech": "noun",
+     "category": "places",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w6",
+     "en": "near",
+     "ar": "قريب من",
+     "example": "The bank is near the mosque.",
+     "exampleAr": "البنك قريب من المسجد.",
+     "phonetic": "/nɪr/",
+     "partOfSpeech": "preposition",
+     "category": "directions",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w7",
+     "en": "between",
+     "ar": "بين",
+     "example": "The shop is between the bank and the café.",
+     "exampleAr": "المحل بين البنك والمقهى.",
+     "phonetic": "/bɪˈtwiːn/",
+     "partOfSpeech": "preposition",
+     "category": "directions",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w8",
+     "en": "left",
+     "ar": "يسار",
+     "example": "Turn left at the corner.",
+     "exampleAr": "انعطف يسارًا عند الزاوية.",
+     "phonetic": "/left/",
+     "partOfSpeech": "noun",
+     "category": "directions",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w9",
+     "en": "right",
+     "ar": "يمين",
+     "example": "The library is on your right.",
+     "exampleAr": "المكتبة على يمينك.",
+     "phonetic": "/raɪt/",
+     "partOfSpeech": "noun",
+     "category": "directions",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u5"
+    },
+    {
+     "id": "a1-u5-w10",
+     "en": "beautiful",
+     "ar": "جميل",
+     "example": "She has a beautiful voice.",
+     "exampleAr": "لديها صوت جميل.",
+     "phonetic": "/ˈbjuːtɪfl/",
+     "partOfSpeech": "adjective",
+     "category": "description",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u5"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u5-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "___ two schools in my street.",
+     "options": [
+      "There is",
+      "There are",
+      "It is"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "two schools جمع."
+    },
+    {
+     "id": "a1-u5-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "Which word means «جميل»?",
+     "options": [
+      "busy",
+      "beautiful",
+      "hungry"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "beautiful = جميل.",
+     "relatedWordID": "a1-u5-w10"
+    },
+    {
+     "id": "a1-u5-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "My house is ___ the sea.",
+     "acceptedAnswers": [
+      "near",
+      "next to"
+     ],
+     "explanationAr": "near = قريب من.",
+     "relatedWordID": "a1-u5-w6"
+    },
+    {
+     "id": "a1-u5-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "park",
+      "There",
+      "a",
+      "near",
+      "my",
+      "is",
+      "house"
+     ],
+     "correctSentence": "There is a park near my house.",
+     "explanationAr": "There is + a + اسم مفرد + مكان."
+    },
+    {
+     "id": "a1-u5-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "Turn right at the corner.",
+     "options": [
+      "Turn right at the corner.",
+      "Turn left at the corner.",
+      "Turn right at the counter."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "انتبه للفرق بين corner و counter."
+    }
+   ]
+  },
+  {
+   "id": "a1-u6",
+   "order": 6,
+   "level": "A1",
+   "titleEn": "Time",
+   "titleAr": "الوقت",
+   "summaryAr": "قراءة الساعة، وحروف الجر at / on / in، وتحديد المواعيد.",
+   "systemImage": "clock",
+   "lessons": [
+    {
+     "id": "a1-u6-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Telling the Time",
+     "titleAr": "قراءة الساعة",
+     "explanationAr": "لقراءة الساعة نستخدم o'clock للساعة التامة، وpast للدقائق بعدها، وto للدقائق قبل الساعة التالية.",
+     "keyPointsAr": [
+      "7:00 = seven o'clock",
+      "7:15 = quarter past seven",
+      "7:30 = half past seven",
+      "7:45 = quarter to eight"
+     ],
+     "examples": [
+      {
+       "en": "It is nine o'clock.",
+       "ar": "الساعة التاسعة تمامًا."
+      },
+      {
+       "en": "It is half past six.",
+       "ar": "الساعة السادسة والنصف."
+      },
+      {
+       "en": "It is quarter to five.",
+       "ar": "الساعة الخامسة إلا ربع."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u6-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "8:30 is ___.",
+       "options": [
+        "half past eight",
+        "half to eight",
+        "eight and half"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "النصف بعد الساعة: half past."
+      },
+      {
+       "id": "a1-u6-l1-p2",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "10:45 is ___.",
+       "options": [
+        "quarter past ten",
+        "quarter to eleven",
+        "quarter to ten"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قبل الحادية عشرة بربع: quarter to eleven."
+      },
+      {
+       "id": "a1-u6-l1-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "It is five ___ . (5:00)",
+       "acceptedAnswers": [
+        "o'clock",
+        "oclock"
+       ],
+       "explanationAr": "الساعة التامة تُقرأ بـ o'clock.",
+       "relatedWordID": "a1-u6-w10"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u6-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Prepositions of Time",
+     "titleAr": "حروف الجر مع الوقت",
+     "explanationAr": "ثلاثة حروف فقط تحكم الوقت: at للساعة، on لليوم، in للشهر والسنة وأوقات اليوم.",
+     "keyPointsAr": [
+      "at 7 o'clock, at night",
+      "on Sunday, on 5 May",
+      "in the morning, in May, in 2026"
+     ],
+     "examples": [
+      {
+       "en": "I wake up at six.",
+       "ar": "أستيقظ في السادسة."
+      },
+      {
+       "en": "We meet on Friday.",
+       "ar": "نلتقي يوم الجمعة."
+      },
+      {
+       "en": "It is cold in January.",
+       "ar": "الجو بارد في يناير."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u6-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "The class starts ___ 8 o'clock.",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "مع الساعة نستخدم at."
+      },
+      {
+       "id": "a1-u6-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I don't work ___ Friday.",
+       "options": [
+        "at",
+        "on",
+        "in"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع أيام الأسبوع نستخدم on."
+      },
+      {
+       "id": "a1-u6-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I study ___ the evening.",
+       "acceptedAnswers": [
+        "in"
+       ],
+       "explanationAr": "مع أوقات اليوم نستخدم in، ما عدا at night."
+      },
+      {
+       "id": "a1-u6-l2-p4",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "I sleep in night.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: at night — وهي استثناء يجب حفظه."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u6-l3",
+     "order": 3,
+     "skill": "speaking",
+     "titleEn": "Make an Appointment",
+     "titleAr": "حدّد موعدًا",
+     "explanationAr": "تدرب على تحديد المواعيد. هذه الجمل تُستخدم في العمل والدراسة والحياة اليومية.",
+     "keyPointsAr": [
+      "What time is it? = كم الساعة؟",
+      "Are you free at…? = هل أنت متفرغ في…؟",
+      "See you at… = أراك في…"
+     ],
+     "examples": [
+      {
+       "en": "What time is the meeting?",
+       "ar": "متى الاجتماع؟"
+      },
+      {
+       "en": "Are you free tomorrow morning?",
+       "ar": "هل أنت متفرغ صباح الغد؟"
+      },
+      {
+       "en": "See you at four o'clock.",
+       "ar": "أراك في الرابعة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "What time is it?",
+      "The class starts at eight o'clock.",
+      "Are you free tomorrow evening?",
+      "See you on Sunday."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u6-l3-p1",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "at",
+        "The",
+        "is",
+        "ten",
+        "meeting",
+        "o'clock"
+       ],
+       "correctSentence": "The meeting is at ten o'clock.",
+       "explanationAr": "الفاعل ثم is ثم at ثم الوقت."
+      },
+      {
+       "id": "a1-u6-l3-p2",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Someone asks: «What time is it?» You answer:",
+       "options": [
+        "It is half past three.",
+        "I am half past three.",
+        "There is half past three."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "نستخدم It is لقراءة الساعة."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u6-w1",
+     "en": "time",
+     "ar": "وقت",
+     "example": "What time is it?",
+     "exampleAr": "كم الساعة؟",
+     "phonetic": "/taɪm/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w2",
+     "en": "hour",
+     "ar": "ساعة (مدة)",
+     "example": "I study for one hour.",
+     "exampleAr": "أدرس لمدة ساعة.",
+     "phonetic": "/ˈaʊər/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w3",
+     "en": "minute",
+     "ar": "دقيقة",
+     "example": "Wait five minutes, please.",
+     "exampleAr": "انتظر خمس دقائق من فضلك.",
+     "phonetic": "/ˈmɪnɪt/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w4",
+     "en": "morning",
+     "ar": "صباح",
+     "example": "I run in the morning.",
+     "exampleAr": "أجري في الصباح.",
+     "phonetic": "/ˈmɔːrnɪŋ/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w5",
+     "en": "evening",
+     "ar": "مساء",
+     "example": "We meet in the evening.",
+     "exampleAr": "نلتقي في المساء.",
+     "phonetic": "/ˈiːvnɪŋ/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w6",
+     "en": "today",
+     "ar": "اليوم",
+     "example": "Today is Sunday.",
+     "exampleAr": "اليوم هو الأحد.",
+     "phonetic": "/təˈdeɪ/",
+     "partOfSpeech": "adverb",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w7",
+     "en": "tomorrow",
+     "ar": "غدًا",
+     "example": "See you tomorrow.",
+     "exampleAr": "أراك غدًا.",
+     "phonetic": "/təˈmɑːroʊ/",
+     "partOfSpeech": "adverb",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w8",
+     "en": "week",
+     "ar": "أسبوع",
+     "example": "I work five days a week.",
+     "exampleAr": "أعمل خمسة أيام في الأسبوع.",
+     "phonetic": "/wiːk/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w9",
+     "en": "month",
+     "ar": "شهر",
+     "example": "This month is very busy.",
+     "exampleAr": "هذا الشهر مزدحم جدًا.",
+     "phonetic": "/mʌnθ/",
+     "partOfSpeech": "noun",
+     "category": "time",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u6"
+    },
+    {
+     "id": "a1-u6-w10",
+     "en": "o'clock",
+     "ar": "تمامًا (للساعة)",
+     "example": "It is seven o'clock.",
+     "exampleAr": "الساعة السابعة تمامًا.",
+     "phonetic": "/əˈklɑːk/",
+     "partOfSpeech": "adverb",
+     "category": "time",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u6"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u6-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "We have English ___ Monday.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مع أيام الأسبوع on."
+    },
+    {
+     "id": "a1-u6-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "6:30 is ___.",
+     "options": [
+      "half past six",
+      "half past seven",
+      "quarter past six"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "النصف بعد السادسة."
+    },
+    {
+     "id": "a1-u6-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "See you ___! (غدًا)",
+     "acceptedAnswers": [
+      "tomorrow"
+     ],
+     "explanationAr": "tomorrow = غدًا.",
+     "relatedWordID": "a1-u6-w7"
+    },
+    {
+     "id": "a1-u6-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "at",
+      "I",
+      "up",
+      "six",
+      "wake",
+      "in",
+      "the",
+      "morning"
+     ],
+     "correctSentence": "I wake up at six in the morning.",
+     "explanationAr": "الفاعل ثم الفعل ثم at + الساعة ثم in the morning."
+    },
+    {
+     "id": "a1-u6-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "The train leaves at quarter past nine.",
+     "options": [
+      "Quarter past nine.",
+      "Quarter to nine.",
+      "Half past nine."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "past تعني بعد الساعة."
+    }
+   ]
+  },
+  {
+   "id": "a1-u7",
+   "order": 7,
+   "level": "A1",
+   "titleEn": "Shopping",
+   "titleAr": "التسوق",
+   "summaryAr": "عبارات الشراء، وHow much / How many، والأسعار.",
+   "systemImage": "bag",
+   "lessons": [
+    {
+     "id": "a1-u7-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "In the Shop",
+     "titleAr": "في المتجر",
+     "explanationAr": "عبارات التسوق قليلة ومتكررة. احفظ خمس عبارات فقط وستستطيع الشراء في أي مكان.",
+     "keyPointsAr": [
+      "How much is it? = بكم هو؟",
+      "Can I try it on? = هل يمكنني تجربته؟",
+      "Do you have another size? = هل لديكم مقاس آخر؟",
+      "I'll take it. = سآخذه."
+     ],
+     "examples": [
+      {
+       "en": "How much is this shirt?",
+       "ar": "بكم هذا القميص؟"
+      },
+      {
+       "en": "It is too expensive.",
+       "ar": "إنه غالٍ جدًا."
+      },
+      {
+       "en": "Do you have it in blue?",
+       "ar": "هل لديكم منه باللون الأزرق؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u7-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "You want to know the price. You ask:",
+       "options": [
+        "How many is it?",
+        "How much is it?",
+        "What is it?"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "مع السعر نستخدم How much."
+      },
+      {
+       "id": "a1-u7-l1-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "This bag is not expensive, it is ___.",
+       "acceptedAnswers": [
+        "cheap"
+       ],
+       "explanationAr": "عكس expensive هو cheap.",
+       "relatedWordID": "a1-u7-w4"
+      },
+      {
+       "id": "a1-u7-l1-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which word means «مقاس»?",
+       "options": [
+        "price",
+        "size",
+        "colour"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "size = مقاس.",
+       "relatedWordID": "a1-u7-w7"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u7-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "How much / How many",
+     "titleAr": "كم؟",
+     "explanationAr": "How much للأشياء غير المعدودة وللسعر، وHow many للأشياء المعدودة.",
+     "keyPointsAr": [
+      "How much water do you drink?",
+      "How many books do you have?",
+      "How much is this? = كم سعره؟"
+     ],
+     "examples": [
+      {
+       "en": "How many brothers do you have?",
+       "ar": "كم أخًا لديك؟"
+      },
+      {
+       "en": "How much money do you need?",
+       "ar": "كم من المال تحتاج؟"
+      },
+      {
+       "en": "How much are these shoes?",
+       "ar": "بكم هذا الحذاء؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u7-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ apples do you want?",
+       "options": [
+        "How much",
+        "How many"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "apples معدودة ← How many."
+      },
+      {
+       "id": "a1-u7-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "___ rice do we need?",
+       "options": [
+        "How much",
+        "How many"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "rice غير معدود ← How much."
+      },
+      {
+       "id": "a1-u7-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "How ___ is this shirt?",
+       "acceptedAnswers": [
+        "much"
+       ],
+       "explanationAr": "مع السعر نستخدم How much."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u7-l3",
+     "order": 3,
+     "skill": "reading",
+     "titleEn": "A Day at the Market",
+     "titleAr": "يوم في السوق",
+     "explanationAr": "اقرأ القصة القصيرة وانتبه إلى الأرقام والأسعار.",
+     "keyPointsAr": [
+      "ابحث عن الأرقام أولًا عند قراءة نص عن التسوق."
+     ],
+     "examples": [
+      {
+       "en": "She buys two shirts.",
+       "ar": "تشتري قميصين."
+      },
+      {
+       "en": "The price is fifty riyals.",
+       "ar": "السعر خمسون ريالًا."
+      }
+     ],
+     "readingPassage": "Nora goes to the market on Thursday. She sees a nice shirt.\nNora: How much is this shirt?\nSeller: It is 120 riyals.\nNora: That is too expensive. Do you have a cheaper one?\nSeller: Yes, this one is 50 riyals. And the shoes are 80 riyals.\nNora: Good. I'll take the shirt and the shoes, please.",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u7-l3-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What does Nora buy?",
+       "options": [
+        "A shirt and shoes",
+        "Only shoes",
+        "A bag and a shirt"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "اشترت قميصًا وحذاءً."
+      },
+      {
+       "id": "a1-u7-l3-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "How much are the shoes?",
+       "options": [
+        "50 riyals",
+        "80 riyals",
+        "120 riyals"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قال البائع: The shoes are 80 riyals."
+      },
+      {
+       "id": "a1-u7-l3-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "Nora thinks the first shirt is cheap.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قالت عنه: too expensive."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u7-w1",
+     "en": "shop",
+     "ar": "متجر",
+     "example": "This shop opens at nine.",
+     "exampleAr": "هذا المتجر يفتح في التاسعة.",
+     "phonetic": "/ʃɑːp/",
+     "partOfSpeech": "noun",
+     "category": "shopping",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w2",
+     "en": "buy",
+     "ar": "يشتري",
+     "example": "I want to buy a shirt.",
+     "exampleAr": "أريد أن أشتري قميصًا.",
+     "phonetic": "/baɪ/",
+     "partOfSpeech": "verb",
+     "category": "shopping",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w3",
+     "en": "price",
+     "ar": "سعر",
+     "example": "What is the price?",
+     "exampleAr": "كم السعر؟",
+     "phonetic": "/praɪs/",
+     "partOfSpeech": "noun",
+     "category": "shopping",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w4",
+     "en": "cheap",
+     "ar": "رخيص",
+     "example": "This bag is cheap.",
+     "exampleAr": "هذه الحقيبة رخيصة.",
+     "phonetic": "/tʃiːp/",
+     "partOfSpeech": "adjective",
+     "category": "shopping",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w5",
+     "en": "expensive",
+     "ar": "غالٍ",
+     "example": "That phone is expensive.",
+     "exampleAr": "ذلك الهاتف غالٍ.",
+     "phonetic": "/ɪkˈspensɪv/",
+     "partOfSpeech": "adjective",
+     "category": "shopping",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w6",
+     "en": "money",
+     "ar": "مال",
+     "example": "I don't have money today.",
+     "exampleAr": "ليس لديّ مال اليوم.",
+     "phonetic": "/ˈmʌni/",
+     "partOfSpeech": "noun",
+     "category": "shopping",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w7",
+     "en": "size",
+     "ar": "مقاس",
+     "example": "Do you have a bigger size?",
+     "exampleAr": "هل لديكم مقاس أكبر؟",
+     "phonetic": "/saɪz/",
+     "partOfSpeech": "noun",
+     "category": "shopping",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w8",
+     "en": "colour",
+     "ar": "لون",
+     "example": "My favourite colour is blue.",
+     "exampleAr": "لوني المفضل هو الأزرق.",
+     "phonetic": "/ˈkʌlər/",
+     "partOfSpeech": "noun",
+     "category": "shopping",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w9",
+     "en": "shirt",
+     "ar": "قميص",
+     "example": "This shirt is very nice.",
+     "exampleAr": "هذا القميص جميل جدًا.",
+     "phonetic": "/ʃɜːrt/",
+     "partOfSpeech": "noun",
+     "category": "clothes",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    },
+    {
+     "id": "a1-u7-w10",
+     "en": "shoes",
+     "ar": "حذاء",
+     "example": "These shoes are comfortable.",
+     "exampleAr": "هذا الحذاء مريح.",
+     "phonetic": "/ʃuːz/",
+     "partOfSpeech": "noun",
+     "category": "clothes",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u7"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u7-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "___ books are in your bag?",
+     "options": [
+      "How much",
+      "How many"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "books معدودة."
+    },
+    {
+     "id": "a1-u7-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The opposite of «cheap» is ___.",
+     "options": [
+      "expensive",
+      "beautiful",
+      "small"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "عكس رخيص هو غالٍ.",
+     "relatedWordID": "a1-u7-w5"
+    },
+    {
+     "id": "a1-u7-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "I want to ___ a new phone.",
+     "acceptedAnswers": [
+      "buy"
+     ],
+     "explanationAr": "buy = يشتري.",
+     "relatedWordID": "a1-u7-w2"
+    },
+    {
+     "id": "a1-u7-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "much",
+      "How",
+      "shirt",
+      "is",
+      "this"
+     ],
+     "correctSentence": "How much is this shirt?",
+     "explanationAr": "How much + is + المفرد."
+    },
+    {
+     "id": "a1-u7-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "These shoes are very cheap.",
+     "options": [
+      "These shoes are very cheap.",
+      "These shoes are very cheerful.",
+      "These shops are very cheap."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "shoes وليس shops، وcheap وليس cheerful."
+    }
+   ]
+  },
+  {
+   "id": "a1-u8",
+   "order": 8,
+   "level": "A1",
+   "titleEn": "Travel",
+   "titleAr": "السفر",
+   "summaryAr": "السفر والمطار، وفعل can للقدرة والطلب المهذب.",
+   "systemImage": "airplane",
+   "lessons": [
+    {
+     "id": "a1-u8-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Can for Ability and Requests",
+     "titleAr": "can للقدرة والطلب",
+     "explanationAr": "can فعل مساعد سهل: لا يتغير مع الفاعل، ويأتي بعده الفعل مجردًا بدون to.",
+     "keyPointsAr": [
+      "I can speak English.",
+      "Can you help me? (طلب مهذب)",
+      "النفي: can't = cannot.",
+      "لا نقول: He cans."
+     ],
+     "examples": [
+      {
+       "en": "I can speak a little English.",
+       "ar": "أستطيع التحدث بالإنجليزية قليلًا."
+      },
+      {
+       "en": "Can you help me, please?",
+       "ar": "هل يمكنك مساعدتي من فضلك؟"
+      },
+      {
+       "en": "She can't come today.",
+       "ar": "لا تستطيع المجيء اليوم."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u8-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "He ___ swim very well.",
+       "options": [
+        "can",
+        "cans",
+        "can to"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "can لا تتغير مع he."
+      },
+      {
+       "id": "a1-u8-l1-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "___ you help me, please?",
+       "acceptedAnswers": [
+        "can"
+       ],
+       "explanationAr": "الطلب المهذب يبدأ بـ Can you…?"
+      },
+      {
+       "id": "a1-u8-l1-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "She can to drive a car.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد can يأتي الفعل بدون to: She can drive."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u8-l2",
+     "order": 2,
+     "skill": "vocabulary",
+     "titleEn": "At the Airport",
+     "titleAr": "في المطار",
+     "explanationAr": "كل ما تحتاجه في المطار: التذكرة، الجواز، الحقيبة، البوابة. تعلّم العبارات كاملة لتستخدمها مباشرة.",
+     "keyPointsAr": [
+      "Where is gate 12? = أين البوابة ١٢؟",
+      "I have one bag. = لديّ حقيبة واحدة.",
+      "What time does the plane leave? = متى تقلع الطائرة؟"
+     ],
+     "examples": [
+      {
+       "en": "Can I see your passport?",
+       "ar": "هل يمكنني رؤية جواز سفرك؟"
+      },
+      {
+       "en": "My flight leaves at ten.",
+       "ar": "رحلتي تقلع في العاشرة."
+      },
+      {
+       "en": "Where is the gate?",
+       "ar": "أين البوابة؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u8-l2-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "You need this document to travel abroad:",
+       "options": [
+        "ticket",
+        "passport",
+        "menu"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "passport = جواز السفر.",
+       "relatedWordID": "a1-u8-w4"
+      },
+      {
+       "id": "a1-u8-l2-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "The plane ___ at 9 a.m. (تقلع/تغادر)",
+       "acceptedAnswers": [
+        "leaves"
+       ],
+       "explanationAr": "leave = يغادر، ومع the plane نضيف s.",
+       "relatedWordID": "a1-u8-w9"
+      },
+      {
+       "id": "a1-u8-l2-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "We sleep here when we travel:",
+       "options": [
+        "hotel",
+        "airport",
+        "shop"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "hotel = فندق.",
+       "relatedWordID": "a1-u8-w5"
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a1-u8-l3",
+     "order": 3,
+     "skill": "speaking",
+     "titleEn": "Travel Conversation",
+     "titleAr": "محادثة السفر",
+     "explanationAr": "انطق هذه الجمل بصوت واضح. ستحتاجها فعليًا في أي مطار.",
+     "keyPointsAr": [
+      "ابدأ دائمًا بـ Excuse me عند سؤال شخص غريب.",
+      "استخدم please في كل طلب."
+     ],
+     "examples": [
+      {
+       "en": "Excuse me, where is gate twelve?",
+       "ar": "عفوًا، أين البوابة رقم اثني عشر؟"
+      },
+      {
+       "en": "I would like a window seat, please.",
+       "ar": "أود مقعدًا بجانب النافذة من فضلك."
+      },
+      {
+       "en": "What time does the plane arrive?",
+       "ar": "متى تصل الطائرة؟"
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "Excuse me, where is the gate?",
+      "Can I see the ticket, please?",
+      "My flight leaves at ten o'clock.",
+      "I would like a window seat."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a1-u8-l3-p1",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A1",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "see",
+        "Can",
+        "passport",
+        "I",
+        "your"
+       ],
+       "correctSentence": "Can I see your passport?",
+       "explanationAr": "الطلب: Can + I + الفعل + المفعول."
+      },
+      {
+       "id": "a1-u8-l3-p2",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "A1",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the polite question:",
+       "options": [
+        "Give me a ticket.",
+        "Can I have a ticket, please?",
+        "I want ticket now."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "Can I have… please هي الصيغة المهذبة."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a1-u8-w1",
+     "en": "travel",
+     "ar": "يسافر / سفر",
+     "example": "I love to travel.",
+     "exampleAr": "أحب السفر.",
+     "phonetic": "/ˈtrævl/",
+     "partOfSpeech": "verb",
+     "category": "travel",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w2",
+     "en": "airport",
+     "ar": "مطار",
+     "example": "The airport is far from here.",
+     "exampleAr": "المطار بعيد عن هنا.",
+     "phonetic": "/ˈerpɔːrt/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w3",
+     "en": "ticket",
+     "ar": "تذكرة",
+     "example": "I bought a ticket online.",
+     "exampleAr": "اشتريت تذكرة عبر الإنترنت.",
+     "phonetic": "/ˈtɪkɪt/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w4",
+     "en": "passport",
+     "ar": "جواز سفر",
+     "example": "Show me your passport, please.",
+     "exampleAr": "أرني جواز سفرك من فضلك.",
+     "phonetic": "/ˈpæspɔːrt/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w5",
+     "en": "hotel",
+     "ar": "فندق",
+     "example": "The hotel is near the beach.",
+     "exampleAr": "الفندق قريب من الشاطئ.",
+     "phonetic": "/hoʊˈtel/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w6",
+     "en": "bag",
+     "ar": "حقيبة",
+     "example": "My bag is very heavy.",
+     "exampleAr": "حقيبتي ثقيلة جدًا.",
+     "phonetic": "/bæɡ/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w7",
+     "en": "plane",
+     "ar": "طائرة",
+     "example": "The plane leaves at noon.",
+     "exampleAr": "الطائرة تقلع ظهرًا.",
+     "phonetic": "/pleɪn/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 1,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w8",
+     "en": "arrive",
+     "ar": "يصل",
+     "example": "We arrive at eight.",
+     "exampleAr": "نصل في الثامنة.",
+     "phonetic": "/əˈraɪv/",
+     "partOfSpeech": "verb",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w9",
+     "en": "leave",
+     "ar": "يغادر",
+     "example": "The bus leaves in ten minutes.",
+     "exampleAr": "الحافلة تغادر بعد عشر دقائق.",
+     "phonetic": "/liːv/",
+     "partOfSpeech": "verb",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u8"
+    },
+    {
+     "id": "a1-u8-w10",
+     "en": "holiday",
+     "ar": "إجازة",
+     "example": "We go on holiday in summer.",
+     "exampleAr": "نذهب في إجازة في الصيف.",
+     "phonetic": "/ˈhɑːlədeɪ/",
+     "partOfSpeech": "noun",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A1",
+     "unitID": "a1-u8"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a1-u8-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "I ___ speak three languages.",
+     "options": [
+      "can",
+      "cans",
+      "am can"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "can ثابتة مع كل الفواعل."
+    },
+    {
+     "id": "a1-u8-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "You show this at the airport:",
+     "options": [
+      "menu",
+      "passport",
+      "size"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "passport = جواز السفر.",
+     "relatedWordID": "a1-u8-w4"
+    },
+    {
+     "id": "a1-u8-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A1",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "We ___ in Riyadh at 8 p.m.",
+     "acceptedAnswers": [
+      "arrive"
+     ],
+     "explanationAr": "arrive = يصل.",
+     "relatedWordID": "a1-u8-w8"
+    },
+    {
+     "id": "a1-u8-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A1",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "leaves",
+      "The",
+      "at",
+      "plane",
+      "ten",
+      "o'clock"
+     ],
+     "correctSentence": "The plane leaves at ten o'clock.",
+     "explanationAr": "الفاعل ثم الفعل ثم at + الوقت."
+    },
+    {
+     "id": "a1-u8-q5",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A1",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "I would like a window seat, please.",
+     "options": [
+      "A window seat.",
+      "A window street.",
+      "A wooden seat."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "window seat = مقعد بجانب النافذة."
+    }
+   ]
+  }
+ ]
+}

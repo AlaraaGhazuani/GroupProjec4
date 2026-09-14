@@ -1,0 +1,992 @@
+{
+ "level": "B2",
+ "units": [
+  {
+   "id": "b2-u1",
+   "order": 1,
+   "level": "B2",
+   "titleEn": "Career and Ambition",
+   "titleAr": "المسار المهني والطموح",
+   "summaryAr": "تحدث بثقة عن مسارك المهني وأهدافك ومقابلات العمل.",
+   "systemImage": "chart.line.uptrend.xyaxis",
+   "lessons": [
+    {
+     "id": "b2-u1-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Second Conditional",
+     "titleAr": "الشرط من النوع الثاني",
+     "explanationAr": "للحديث عن موقف غير واقعي أو بعيد الاحتمال: If + ماضٍ بسيط، would + فعل.",
+     "keyPointsAr": [
+      "If I had more time, I would learn two languages.",
+      "مع الشرط الثاني نستخدم were مع كل الفواعل: If I were you…",
+      "الفرق عن الشرط الأول: الأول محتمل، والثاني افتراضي."
+     ],
+     "examples": [
+      {
+       "en": "If I were the manager, I would change the schedule.",
+       "ar": "لو كنت المدير، لغيّرت الجدول."
+      },
+      {
+       "en": "If she spoke French, she would get the job.",
+       "ar": "لو كانت تتحدث الفرنسية، لحصلت على الوظيفة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "If I ___ you, I would apply today.",
+       "options": [
+        "am",
+        "was",
+        "were"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "في الشرط الثاني نفضّل were مع كل الفواعل."
+      },
+      {
+       "id": "b2-u1-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "If we had a bigger budget, we ___ hire more people.",
+       "options": [
+        "will",
+        "would",
+        "did"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "نتيجة الشرط الثاني تأخذ would."
+      },
+      {
+       "id": "b2-u1-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "If he ___ (know) the answer, he would tell us.",
+       "acceptedAnswers": [
+        "knew"
+       ],
+       "explanationAr": "بعد if في الشرط الثاني نستخدم الماضي البسيط."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 25
+    },
+    {
+     "id": "b2-u1-l2",
+     "order": 2,
+     "skill": "speaking",
+     "titleEn": "Job Interview Answers",
+     "titleAr": "إجابات مقابلة العمل",
+     "explanationAr": "المقابلة اختبار لغة قبل أن تكون اختبار خبرة. استخدم بنية STAR: الموقف، المهمة، الفعل، النتيجة.",
+     "keyPointsAr": [
+      "Tell me about yourself → لخّص في ٦٠ ثانية.",
+      "استخدم أفعالًا قوية: led, improved, designed, solved.",
+      "أنهِ كل إجابة بنتيجة قابلة للقياس."
+     ],
+     "examples": [
+      {
+       "en": "I led a team of four developers.",
+       "ar": "قدت فريقًا من أربعة مطورين."
+      },
+      {
+       "en": "As a result, we reduced errors by thirty percent.",
+       "ar": "ونتيجة لذلك قللنا الأخطاء بنسبة ٣٠٪."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "Let me tell you briefly about my background.",
+      "I led a team of four people on that project.",
+      "As a result, we improved delivery time by twenty percent.",
+      "I am looking for a role where I can grow."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which answer is strongest in an interview?",
+       "options": [
+        "I worked in a company.",
+        "I led a small team and we cut delivery time by 20%.",
+        "I am good at everything."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الإجابة القوية محددة وقابلة للقياس."
+      },
+      {
+       "id": "b2-u1-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "result,",
+        "As",
+        "a",
+        "we",
+        "improved",
+        "the",
+        "process."
+       ],
+       "correctSentence": "As a result, we improved the process.",
+       "explanationAr": "As a result تبدأ جملة النتيجة."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b2-u1-w1",
+     "en": "ambition",
+     "ar": "طموح",
+     "example": "Her ambition is to lead the company.",
+     "exampleAr": "طموحها قيادة الشركة.",
+     "phonetic": "/æmˈbɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w2",
+     "en": "promotion",
+     "ar": "ترقية",
+     "example": "He got a promotion last year.",
+     "exampleAr": "حصل على ترقية العام الماضي.",
+     "phonetic": "/prəˈmoʊʃn/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w3",
+     "en": "deadline",
+     "ar": "موعد نهائي",
+     "example": "We met the deadline.",
+     "exampleAr": "التزمنا بالموعد النهائي.",
+     "phonetic": "/ˈdedlaɪn/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w4",
+     "en": "negotiate",
+     "ar": "يتفاوض",
+     "example": "They negotiated a better contract.",
+     "exampleAr": "تفاوضوا على عقد أفضل.",
+     "phonetic": "/nɪˈɡoʊʃieɪt/",
+     "partOfSpeech": "verb",
+     "category": "career",
+     "difficulty": 5,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w5",
+     "en": "responsibility",
+     "ar": "مسؤولية",
+     "example": "It is my responsibility.",
+     "exampleAr": "إنها مسؤوليتي.",
+     "phonetic": "/rɪˌspɑːnsəˈbɪləti/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w6",
+     "en": "efficient",
+     "ar": "كفؤ / فعّال",
+     "example": "The new process is more efficient.",
+     "exampleAr": "العملية الجديدة أكثر كفاءة.",
+     "phonetic": "/ɪˈfɪʃnt/",
+     "partOfSpeech": "adjective",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w7",
+     "en": "colleague",
+     "ar": "زميل",
+     "example": "My colleagues are supportive.",
+     "exampleAr": "زملائي داعمون.",
+     "phonetic": "/ˈkɑːliːɡ/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 3,
+     "level": "B2",
+     "unitID": "b2-u1"
+    },
+    {
+     "id": "b2-u1-w8",
+     "en": "achievement",
+     "ar": "إنجاز",
+     "example": "That was my biggest achievement.",
+     "exampleAr": "كان ذلك أكبر إنجازاتي.",
+     "phonetic": "/əˈtʃiːvmənt/",
+     "partOfSpeech": "noun",
+     "category": "career",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "If I ___ more experience, I would apply.",
+     "options": [
+      "have",
+      "had",
+      "will have"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "الشرط الثاني يستخدم الماضي البسيط بعد if."
+    },
+    {
+     "id": "b2-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«efficient» means:",
+     "options": [
+      "بطيء",
+      "فعّال بأقل جهد",
+      "مكلف"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "efficient = يحقق النتيجة بأقل هدر."
+    },
+    {
+     "id": "b2-u1-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "B2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "We must meet the ___ on Thursday.",
+     "acceptedAnswers": [
+      "deadline"
+     ],
+     "explanationAr": "deadline = الموعد النهائي."
+    },
+    {
+     "id": "b2-u1-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "B2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "If",
+      "I",
+      "were",
+      "you,",
+      "I",
+      "would",
+      "take",
+      "the",
+      "offer."
+     ],
+     "correctSentence": "If I were you, I would take the offer.",
+     "explanationAr": "If I were you + would + فعل."
+    }
+   ]
+  },
+  {
+   "id": "b2-u2",
+   "order": 2,
+   "level": "B2",
+   "titleEn": "Opinion and Argument",
+   "titleAr": "الرأي والحجة",
+   "summaryAr": "اعرض رأيك، وادعمه، وردّ على الرأي المخالف بلغة مهذبة وقوية.",
+   "systemImage": "text.bubble",
+   "lessons": [
+    {
+     "id": "b2-u2-l1",
+     "order": 1,
+     "skill": "writing",
+     "titleEn": "Structuring an Argument",
+     "titleAr": "بناء الحجة",
+     "explanationAr": "الحجة القوية أربع خطوات: الرأي، السبب، المثال، النتيجة. استخدم روابط واضحة بينها.",
+     "keyPointsAr": [
+      "In my view… / I would argue that…",
+      "The main reason is that…",
+      "For instance… / For example…",
+      "Therefore… / Consequently…"
+     ],
+     "examples": [
+      {
+       "en": "In my view, remote work increases productivity.",
+       "ar": "في رأيي، العمل عن بُعد يزيد الإنتاجية."
+      },
+      {
+       "en": "The main reason is that people lose less time commuting.",
+       "ar": "السبب الرئيسي أن الناس يفقدون وقتًا أقل في التنقل."
+      },
+      {
+       "en": "Therefore, companies should offer flexible options.",
+       "ar": "لذلك ينبغي أن تقدّم الشركات خيارات مرنة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which phrase introduces a consequence?",
+       "options": [
+        "For instance",
+        "Therefore",
+        "However"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "Therefore تقدّم النتيجة."
+      },
+      {
+       "id": "b2-u2-l1-p2",
+       "type": "multipleChoice",
+       "skill": "writing",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which phrase introduces a contrast?",
+       "options": [
+        "Moreover",
+        "However",
+        "Because"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "However تقدّم التناقض."
+      },
+      {
+       "id": "b2-u2-l1-p3",
+       "type": "fillInBlank",
+       "skill": "writing",
+       "level": "B2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "___ instance, many companies saved money.",
+       "acceptedAnswers": [
+        "for"
+       ],
+       "explanationAr": "For instance = على سبيل المثال."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 20
+    },
+    {
+     "id": "b2-u2-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Modals of Deduction",
+     "titleAr": "أفعال الاستنتاج",
+     "explanationAr": "must للاستنتاج شبه المؤكد، might/may للاحتمال، can't للاستحالة.",
+     "keyPointsAr": [
+      "He must be tired. (شبه مؤكد)",
+      "She might be at work. (محتمل)",
+      "That can't be true. (مستحيل)"
+     ],
+     "examples": [
+      {
+       "en": "He must be very experienced.",
+       "ar": "لا بد أنه ذو خبرة كبيرة."
+      },
+      {
+       "en": "They might arrive late.",
+       "ar": "قد يصلون متأخرين."
+      },
+      {
+       "en": "This can't be the right address.",
+       "ar": "لا يمكن أن يكون هذا العنوان الصحيح."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "The lights are off. They ___ be at home.",
+       "options": [
+        "must",
+        "can't",
+        "should"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الأدلة تنفي وجودهم ← can't."
+      },
+      {
+       "id": "b2-u2-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She studied for months. She ___ pass the exam.",
+       "options": [
+        "can't",
+        "must",
+        "mustn't"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "دليل قوي ← must."
+      },
+      {
+       "id": "b2-u2-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I'm not sure. He ___ be in a meeting.",
+       "acceptedAnswers": [
+        "might",
+        "may",
+        "could"
+       ],
+       "explanationAr": "الاحتمال غير المؤكد ← might / may / could."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b2-u2-w1",
+     "en": "argue",
+     "ar": "يحاجج",
+     "example": "She argued her case well.",
+     "exampleAr": "عرضت حجتها جيدًا.",
+     "phonetic": "/ˈɑːrɡjuː/",
+     "partOfSpeech": "verb",
+     "category": "discussion",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w2",
+     "en": "evidence",
+     "ar": "دليل",
+     "example": "There is strong evidence.",
+     "exampleAr": "هناك دليل قوي.",
+     "phonetic": "/ˈevɪdəns/",
+     "partOfSpeech": "noun",
+     "category": "discussion",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w3",
+     "en": "assume",
+     "ar": "يفترض",
+     "example": "Don't assume the worst.",
+     "exampleAr": "لا تفترض الأسوأ.",
+     "phonetic": "/əˈsuːm/",
+     "partOfSpeech": "verb",
+     "category": "discussion",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w4",
+     "en": "furthermore",
+     "ar": "علاوة على ذلك",
+     "example": "Furthermore, costs went down.",
+     "exampleAr": "علاوة على ذلك انخفضت التكاليف.",
+     "phonetic": "/ˈfɜːrðərmɔːr/",
+     "partOfSpeech": "adverb",
+     "category": "linking",
+     "difficulty": 5,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w5",
+     "en": "however",
+     "ar": "لكن",
+     "example": "However, the risk remains.",
+     "exampleAr": "لكن الخطر يبقى.",
+     "phonetic": "/haʊˈevər/",
+     "partOfSpeech": "adverb",
+     "category": "linking",
+     "difficulty": 3,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w6",
+     "en": "convince",
+     "ar": "يقنع",
+     "example": "He convinced the team.",
+     "exampleAr": "أقنع الفريق.",
+     "phonetic": "/kənˈvɪns/",
+     "partOfSpeech": "verb",
+     "category": "discussion",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w7",
+     "en": "perspective",
+     "ar": "منظور",
+     "example": "From my perspective, it works.",
+     "exampleAr": "من منظوري، الأمر ناجح.",
+     "phonetic": "/pərˈspektɪv/",
+     "partOfSpeech": "noun",
+     "category": "discussion",
+     "difficulty": 5,
+     "level": "B2",
+     "unitID": "b2-u2"
+    },
+    {
+     "id": "b2-u2-w8",
+     "en": "reliable",
+     "ar": "موثوق",
+     "example": "That is a reliable source.",
+     "exampleAr": "هذا مصدر موثوق.",
+     "phonetic": "/rɪˈlaɪəbl/",
+     "partOfSpeech": "adjective",
+     "category": "discussion",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u2-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "He has been working all night. He ___ be exhausted.",
+     "options": [
+      "can't",
+      "must",
+      "might not"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "دليل قوي ← must."
+    },
+    {
+     "id": "b2-u2-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«evidence» means:",
+     "options": [
+      "رأي",
+      "دليل",
+      "سؤال"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "evidence = دليل."
+    },
+    {
+     "id": "b2-u2-q3",
+     "type": "fillInBlank",
+     "skill": "writing",
+     "level": "B2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "___ , the results were surprising. (لكن)",
+     "acceptedAnswers": [
+      "however"
+     ],
+     "explanationAr": "However = لكن."
+    },
+    {
+     "id": "b2-u2-q4",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "B2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "view,",
+      "In",
+      "my",
+      "this",
+      "approach",
+      "is",
+      "more",
+      "effective."
+     ],
+     "correctSentence": "In my view, this approach is more effective.",
+     "explanationAr": "In my view تبدأ عرض الرأي."
+    }
+   ]
+  },
+  {
+   "id": "b2-u3",
+   "order": 3,
+   "level": "B2",
+   "titleEn": "Science and Innovation",
+   "titleAr": "العلوم والابتكار",
+   "summaryAr": "اقرأ وناقش موضوعات علمية بلغة دقيقة.",
+   "systemImage": "atom",
+   "lessons": [
+    {
+     "id": "b2-u3-l1",
+     "order": 1,
+     "skill": "reading",
+     "titleEn": "How Vaccines Work",
+     "titleAr": "كيف تعمل اللقاحات",
+     "explanationAr": "نص علمي مبسّط. تدرّب على استخراج المعنى من السياق دون قاموس.",
+     "keyPointsAr": [
+      "الكلمات العلمية غالبًا تتكرر — استنتج معناها من الجملة.",
+      "ركّز على الروابط: because, therefore, as a result."
+     ],
+     "examples": [
+      {
+       "en": "The immune system learns to recognise the virus.",
+       "ar": "يتعلّم جهاز المناعة التعرّف على الفيروس."
+      },
+      {
+       "en": "As a result, the body responds faster.",
+       "ar": "ونتيجة لذلك يستجيب الجسم أسرع."
+      }
+     ],
+     "readingPassage": "A vaccine works like a training exercise for the immune system. Instead of the real virus, it introduces a harmless piece of it, or a weakened version. The immune system studies this intruder and produces antibodies against it. Crucially, it also creates memory cells. If the real virus appears months later, those memory cells recognise it immediately, and the body responds far faster than it could the first time.",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u3-l1-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What does a vaccine actually contain?",
+       "options": [
+        "A live, dangerous virus",
+        "A harmless part or weakened form of the virus",
+        "A strong antibiotic"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "النص: a harmless piece of it, or a weakened version."
+      },
+      {
+       "id": "b2-u3-l1-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Why is the second exposure faster?",
+       "options": [
+        "The body has already built memory cells.",
+        "The virus becomes weaker over time.",
+        "The body produces more blood."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "النص: memory cells remember the intruder."
+      },
+      {
+       "id": "b2-u3-l1-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "B2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "According to the text, vaccines teach the body before it meets the real virus.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "هذه هي الفكرة الأساسية للنص."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 20
+    },
+    {
+     "id": "b2-u3-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Reported Speech",
+     "titleAr": "الكلام المنقول",
+     "explanationAr": "عند نقل كلام شخص نرجع الزمن خطوة إلى الوراء ونغيّر الضمائر وكلمات الزمن.",
+     "keyPointsAr": [
+      "\"I am tired\" → He said he was tired.",
+      "\"I will call\" → She said she would call.",
+      "today → that day، tomorrow → the next day."
+     ],
+     "examples": [
+      {
+       "en": "He said he was working on a new project.",
+       "ar": "قال إنه يعمل على مشروع جديد."
+      },
+      {
+       "en": "She told me she had finished the report.",
+       "ar": "أخبرتني أنها أنهت التقرير."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "b2-u3-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "\"I will help you.\" → He said he ___ help me.",
+       "options": [
+        "will",
+        "would",
+        "will be"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "will تتحول إلى would."
+      },
+      {
+       "id": "b2-u3-l2-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "\"We are ready.\" → They said they ___ ready.",
+       "options": [
+        "are",
+        "were",
+        "have been"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "are تتحول إلى were."
+      },
+      {
+       "id": "b2-u3-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "B2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "\"I saw it yesterday.\" → He said he ___ seen it the day before.",
+       "acceptedAnswers": [
+        "had"
+       ],
+       "explanationAr": "الماضي البسيط يتحول إلى الماضي التام."
+      }
+     ],
+     "estimatedMinutes": 9,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "b2-u3-w1",
+     "en": "research",
+     "ar": "بحث علمي",
+     "example": "The research was published.",
+     "exampleAr": "نُشر البحث.",
+     "phonetic": "/rɪˈsɜːrtʃ/",
+     "partOfSpeech": "noun",
+     "category": "science",
+     "difficulty": 3,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w2",
+     "en": "evidence",
+     "ar": "بيّنة",
+     "example": "The evidence is convincing.",
+     "exampleAr": "البيّنة مقنعة.",
+     "phonetic": "/ˈevɪdəns/",
+     "partOfSpeech": "noun",
+     "category": "science",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w3",
+     "en": "discover",
+     "ar": "يكتشف",
+     "example": "They discovered a new method.",
+     "exampleAr": "اكتشفوا طريقة جديدة.",
+     "phonetic": "/dɪˈskʌvər/",
+     "partOfSpeech": "verb",
+     "category": "science",
+     "difficulty": 3,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w4",
+     "en": "experiment",
+     "ar": "تجربة علمية",
+     "example": "The experiment failed twice.",
+     "exampleAr": "فشلت التجربة مرتين.",
+     "phonetic": "/ɪkˈsperɪmənt/",
+     "partOfSpeech": "noun",
+     "category": "science",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w5",
+     "en": "innovation",
+     "ar": "ابتكار",
+     "example": "Innovation drives growth.",
+     "exampleAr": "الابتكار يقود النمو.",
+     "phonetic": "/ˌɪnəˈveɪʃn/",
+     "partOfSpeech": "noun",
+     "category": "science",
+     "difficulty": 5,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w6",
+     "en": "significant",
+     "ar": "ذو دلالة/مهم",
+     "example": "There was a significant change.",
+     "exampleAr": "كان هناك تغير مهم.",
+     "phonetic": "/sɪɡˈnɪfɪkənt/",
+     "partOfSpeech": "adjective",
+     "category": "science",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w7",
+     "en": "hypothesis",
+     "ar": "فرضية",
+     "example": "The hypothesis was correct.",
+     "exampleAr": "كانت الفرضية صحيحة.",
+     "phonetic": "/haɪˈpɑːθəsɪs/",
+     "partOfSpeech": "noun",
+     "category": "science",
+     "difficulty": 5,
+     "level": "B2",
+     "unitID": "b2-u3"
+    },
+    {
+     "id": "b2-u3-w8",
+     "en": "accurate",
+     "ar": "دقيق",
+     "example": "The data must be accurate.",
+     "exampleAr": "يجب أن تكون البيانات دقيقة.",
+     "phonetic": "/ˈækjərət/",
+     "partOfSpeech": "adjective",
+     "category": "science",
+     "difficulty": 4,
+     "level": "B2",
+     "unitID": "b2-u3"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "b2-u3-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "\"I am busy.\" → She said she ___ busy.",
+     "options": [
+      "is",
+      "was",
+      "has been"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "am تتحول إلى was."
+    },
+    {
+     "id": "b2-u3-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "B2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«accurate» means:",
+     "options": [
+      "سريع",
+      "دقيق",
+      "غامض"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "accurate = دقيق."
+    },
+    {
+     "id": "b2-u3-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "B2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "The team tested their ___ in the lab.",
+     "acceptedAnswers": [
+      "hypothesis"
+     ],
+     "explanationAr": "hypothesis = فرضية."
+    },
+    {
+     "id": "b2-u3-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "B2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "The results were statistically significant.",
+     "options": [
+      "significant",
+      "sufficient",
+      "specific"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "significant = ذو دلالة."
+    }
+   ]
+  }
+ ]
+}

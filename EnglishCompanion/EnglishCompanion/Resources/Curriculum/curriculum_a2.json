@@ -1,0 +1,1995 @@
+{
+ "level": "A2",
+ "units": [
+  {
+   "id": "a2-u1",
+   "order": 1,
+   "level": "A2",
+   "titleEn": "Hobbies and Free Time",
+   "titleAr": "الهوايات ووقت الفراغ",
+   "summaryAr": "تحدث عن هواياتك واهتماماتك باستخدام like / love / enjoy + ing.",
+   "systemImage": "figure.run",
+   "lessons": [
+    {
+     "id": "a2-u1-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Like + -ing",
+     "titleAr": "الأفعال التي يتبعها ing",
+     "explanationAr": "بعد أفعال المشاعر مثل like و love و enjoy و hate يأتي الفعل بصيغة ing، وليس بصيغة المصدر.",
+     "keyPointsAr": [
+      "I enjoy reading. (وليس I enjoy to read)",
+      "بعد want و would like يأتي to: I want to read.",
+      "hate + ing = يكره فعل الشيء."
+     ],
+     "examples": [
+      {
+       "en": "I love playing football.",
+       "ar": "أحب لعب كرة القدم."
+      },
+      {
+       "en": "She enjoys reading novels.",
+       "ar": "هي تستمتع بقراءة الروايات."
+      },
+      {
+       "en": "They hate waking up early.",
+       "ar": "يكرهون الاستيقاظ مبكرًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u1-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I enjoy ___ to music.",
+       "options": [
+        "listen",
+        "listening",
+        "to listen"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد enjoy يأتي الفعل بصيغة ing."
+      },
+      {
+       "id": "a2-u1-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She wants ___ a new language.",
+       "options": [
+        "learning",
+        "learn",
+        "to learn"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "بعد want نستخدم to + الفعل."
+      },
+      {
+       "id": "a2-u1-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "He loves ___ (swim) in the sea.",
+       "acceptedAnswers": [
+        "swimming"
+       ],
+       "explanationAr": "بعد love نضيف ing إلى الفعل."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    },
+    {
+     "id": "a2-u1-l2",
+     "order": 2,
+     "skill": "vocabulary",
+     "titleEn": "Free Time Activities",
+     "titleAr": "أنشطة وقت الفراغ",
+     "explanationAr": "تعلّم أسماء الأنشطة الشائعة، ولاحظ الأفعال التي تصاحبها: play مع الرياضة والألعاب، go مع الأنشطة المنتهية بـ ing.",
+     "keyPointsAr": [
+      "play football / chess / the guitar",
+      "go swimming / shopping / running",
+      "do exercise / yoga / homework"
+     ],
+     "examples": [
+      {
+       "en": "I go running every morning.",
+       "ar": "أذهب للجري كل صباح."
+      },
+      {
+       "en": "We play chess on Friday.",
+       "ar": "نلعب الشطرنج يوم الجمعة."
+      },
+      {
+       "en": "She does yoga twice a week.",
+       "ar": "تمارس اليوغا مرتين أسبوعيًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u1-l2-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "We ___ football every Friday.",
+       "options": [
+        "do",
+        "go",
+        "play"
+       ],
+       "correctIndex": 2,
+       "explanationAr": "مع الرياضات الجماعية نستخدم play."
+      },
+      {
+       "id": "a2-u1-l2-p2",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I ___ swimming after work.",
+       "options": [
+        "go",
+        "play",
+        "make"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "مع الأنشطة المنتهية بـ ing نستخدم go."
+      },
+      {
+       "id": "a2-u1-l2-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "My hobby is ___ books.",
+       "acceptedAnswers": [
+        "reading",
+        "read"
+       ],
+       "explanationAr": "reading books = قراءة الكتب."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u1-w1",
+     "en": "hobby",
+     "ar": "هواية",
+     "example": "My hobby is drawing.",
+     "exampleAr": "هوايتي الرسم.",
+     "phonetic": "/ˈhɑːbi/",
+     "partOfSpeech": "noun",
+     "category": "hobbies",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w2",
+     "en": "enjoy",
+     "ar": "يستمتع",
+     "example": "I enjoy cooking.",
+     "exampleAr": "أستمتع بالطبخ.",
+     "phonetic": "/ɪnˈdʒɔɪ/",
+     "partOfSpeech": "verb",
+     "category": "hobbies",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w3",
+     "en": "exercise",
+     "ar": "تمرين رياضي",
+     "example": "I do exercise every day.",
+     "exampleAr": "أمارس التمارين يوميًا.",
+     "phonetic": "/ˈeksərsaɪz/",
+     "partOfSpeech": "noun",
+     "category": "hobbies",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w4",
+     "en": "team",
+     "ar": "فريق",
+     "example": "Our team won the match.",
+     "exampleAr": "فريقنا فاز بالمباراة.",
+     "phonetic": "/tiːm/",
+     "partOfSpeech": "noun",
+     "category": "sport",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w5",
+     "en": "match",
+     "ar": "مباراة",
+     "example": "The match starts at eight.",
+     "exampleAr": "المباراة تبدأ في الثامنة.",
+     "phonetic": "/mætʃ/",
+     "partOfSpeech": "noun",
+     "category": "sport",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w6",
+     "en": "boring",
+     "ar": "ممل",
+     "example": "This film is boring.",
+     "exampleAr": "هذا الفيلم ممل.",
+     "phonetic": "/ˈbɔːrɪŋ/",
+     "partOfSpeech": "adjective",
+     "category": "opinion",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w7",
+     "en": "interesting",
+     "ar": "مثير للاهتمام",
+     "example": "The book was interesting.",
+     "exampleAr": "كان الكتاب مثيرًا للاهتمام.",
+     "phonetic": "/ˈɪntrəstɪŋ/",
+     "partOfSpeech": "adjective",
+     "category": "opinion",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    },
+    {
+     "id": "a2-u1-w8",
+     "en": "free time",
+     "ar": "وقت الفراغ",
+     "example": "I read in my free time.",
+     "exampleAr": "أقرأ في وقت فراغي.",
+     "phonetic": "/friː taɪm/",
+     "partOfSpeech": "phrase",
+     "category": "hobbies",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u1"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u1-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "They enjoy ___ new places.",
+     "options": [
+      "visit",
+      "visiting",
+      "to visit"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "بعد enjoy يأتي ing."
+    },
+    {
+     "id": "a2-u1-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The opposite of «interesting» is ___.",
+     "options": [
+      "boring",
+      "busy",
+      "cheap"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "عكس مثير للاهتمام هو ممل."
+    },
+    {
+     "id": "a2-u1-q3",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "watching",
+      "I",
+      "films",
+      "like",
+      "at",
+      "home"
+     ],
+     "correctSentence": "I like watching films at home.",
+     "explanationAr": "الفاعل + like + ing + المفعول + المكان."
+    },
+    {
+     "id": "a2-u1-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "She enjoys playing the guitar.",
+     "options": [
+      "She enjoys playing the guitar.",
+      "She enjoys playing the guitar loudly.",
+      "She enjoyed playing the guitar."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "الفعل في المضارع: enjoys."
+    }
+   ]
+  },
+  {
+   "id": "a2-u2",
+   "order": 2,
+   "level": "A2",
+   "titleEn": "Past Events",
+   "titleAr": "أحداث الماضي",
+   "summaryAr": "احكِ ما حدث أمس والأسبوع الماضي باستخدام الماضي البسيط.",
+   "systemImage": "clock.arrow.circlepath",
+   "lessons": [
+    {
+     "id": "a2-u2-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Past Simple",
+     "titleAr": "الماضي البسيط",
+     "explanationAr": "نستخدم الماضي البسيط لحدث انتهى في وقت محدد. الأفعال المنتظمة نضيف لها ed، وغير المنتظمة لها صيغة خاصة يجب حفظها.",
+     "keyPointsAr": [
+      "work → worked، play → played، study → studied",
+      "go → went، eat → ate، see → saw، buy → bought",
+      "النفي: I didn't go. (الفعل يعود مجردًا)",
+      "السؤال: Did you go?"
+     ],
+     "examples": [
+      {
+       "en": "I went to school yesterday.",
+       "ar": "ذهبت إلى المدرسة أمس."
+      },
+      {
+       "en": "She watched a film last night.",
+       "ar": "شاهدت فيلمًا الليلة الماضية."
+      },
+      {
+       "en": "We didn't travel last summer.",
+       "ar": "لم نسافر الصيف الماضي."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u2-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I ___ to the market yesterday.",
+       "options": [
+        "go",
+        "went",
+        "gone"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "yesterday تدل على الماضي، وماضي go هو went."
+      },
+      {
+       "id": "a2-u2-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She didn't ___ the message.",
+       "options": [
+        "saw",
+        "see",
+        "seen"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد didn't يعود الفعل مجردًا."
+      },
+      {
+       "id": "a2-u2-l1-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "I am go to school yesterday.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: I went to school yesterday، لأن yesterday تدل على الماضي."
+      },
+      {
+       "id": "a2-u2-l1-p4",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "They ___ (buy) a new car last month.",
+       "acceptedAnswers": [
+        "bought"
+       ],
+       "explanationAr": "ماضي buy هو bought."
+      }
+     ],
+     "estimatedMinutes": 8,
+     "xpReward": 25
+    },
+    {
+     "id": "a2-u2-l2",
+     "order": 2,
+     "skill": "reading",
+     "titleEn": "My Last Weekend",
+     "titleAr": "عطلتي الماضية",
+     "explanationAr": "اقرأ القصة وحدّد الأفعال في الماضي. حاول أن تلاحظ الأفعال غير المنتظمة.",
+     "keyPointsAr": [
+      "ابحث عن كلمات الزمن: last, yesterday, ago.",
+      "الأفعال غير المنتظمة لا تنتهي بـ ed."
+     ],
+     "examples": [
+      {
+       "en": "Last weekend I visited my grandparents.",
+       "ar": "زرت جدي وجدتي نهاية الأسبوع الماضي."
+      },
+      {
+       "en": "We ate lunch together.",
+       "ar": "تناولنا الغداء معًا."
+      }
+     ],
+     "readingPassage": "Last weekend was busy but nice. On Friday I went to my grandparents' house. We ate rice and fish, and my grandmother told us old stories. In the afternoon we walked near the sea. On Saturday evening I studied English for an hour, then I slept early because work started on Sunday.",
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u2-l2-p1",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Where did Faisal go on Friday?",
+       "options": [
+        "To the beach",
+        "To his grandparents' house",
+        "To the airport"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "في النص: On Friday I went to my grandparents' house."
+      },
+      {
+       "id": "a2-u2-l2-p2",
+       "type": "multipleChoice",
+       "skill": "reading",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "What did they eat?",
+       "options": [
+        "Rice and fish",
+        "Pizza",
+        "Only fruit"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "قال: We ate rice and fish."
+      },
+      {
+       "id": "a2-u2-l2-p3",
+       "type": "trueFalse",
+       "skill": "reading",
+       "level": "A2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "Faisal studied on Saturday evening.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "في النص: On Saturday evening I studied English for an hour."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u2-w1",
+     "en": "yesterday",
+     "ar": "أمس",
+     "example": "I called you yesterday.",
+     "exampleAr": "اتصلت بك أمس.",
+     "phonetic": "/ˈjestərdeɪ/",
+     "partOfSpeech": "adverb",
+     "category": "time",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w2",
+     "en": "ago",
+     "ar": "منذ",
+     "example": "I moved here two years ago.",
+     "exampleAr": "انتقلت إلى هنا قبل سنتين.",
+     "phonetic": "/əˈɡoʊ/",
+     "partOfSpeech": "adverb",
+     "category": "time",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w3",
+     "en": "visit",
+     "ar": "يزور",
+     "example": "We visited the museum.",
+     "exampleAr": "زرنا المتحف.",
+     "phonetic": "/ˈvɪzɪt/",
+     "partOfSpeech": "verb",
+     "category": "travel",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w4",
+     "en": "story",
+     "ar": "قصة",
+     "example": "She told a funny story.",
+     "exampleAr": "روت قصة مضحكة.",
+     "phonetic": "/ˈstɔːri/",
+     "partOfSpeech": "noun",
+     "category": "general",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w5",
+     "en": "remember",
+     "ar": "يتذكر",
+     "example": "I remember that day well.",
+     "exampleAr": "أتذكر ذلك اليوم جيدًا.",
+     "phonetic": "/rɪˈmembər/",
+     "partOfSpeech": "verb",
+     "category": "general",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w6",
+     "en": "forget",
+     "ar": "ينسى",
+     "example": "Don't forget your keys.",
+     "exampleAr": "لا تنسَ مفاتيحك.",
+     "phonetic": "/fərˈɡet/",
+     "partOfSpeech": "verb",
+     "category": "general",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w7",
+     "en": "happen",
+     "ar": "يحدث",
+     "example": "What happened last night?",
+     "exampleAr": "ماذا حدث الليلة الماضية؟",
+     "phonetic": "/ˈhæpən/",
+     "partOfSpeech": "verb",
+     "category": "general",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u2"
+    },
+    {
+     "id": "a2-u2-w8",
+     "en": "finally",
+     "ar": "أخيرًا",
+     "example": "Finally, we arrived home.",
+     "exampleAr": "أخيرًا وصلنا إلى المنزل.",
+     "phonetic": "/ˈfaɪnəli/",
+     "partOfSpeech": "adverb",
+     "category": "linking",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u2"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u2-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "We ___ dinner at eight last night.",
+     "options": [
+      "have",
+      "had",
+      "has"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "ماضي have هو had."
+    },
+    {
+     "id": "a2-u2-q2",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "___ you see the match yesterday?",
+     "acceptedAnswers": [
+      "did"
+     ],
+     "explanationAr": "سؤال الماضي يبدأ بـ Did."
+    },
+    {
+     "id": "a2-u2-q3",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "to",
+      "I",
+      "market",
+      "went",
+      "the",
+      "yesterday"
+     ],
+     "correctSentence": "I went to the market yesterday.",
+     "explanationAr": "الفاعل + الفعل الماضي + المكان + الزمن."
+    },
+    {
+     "id": "a2-u2-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "They travelled to Egypt last summer.",
+     "options": [
+      "Last summer.",
+      "Next summer.",
+      "Every summer."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "last summer = الصيف الماضي."
+    }
+   ]
+  },
+  {
+   "id": "a2-u3",
+   "order": 3,
+   "level": "A2",
+   "titleEn": "Health",
+   "titleAr": "الصحة",
+   "summaryAr": "تحدث عن صحتك ووصف الأعراض وزيارة الطبيب.",
+   "systemImage": "heart.text.square",
+   "lessons": [
+    {
+     "id": "a2-u3-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "At the Doctor",
+     "titleAr": "عند الطبيب",
+     "explanationAr": "لوصف الألم نستخدم I have a … أو My … hurts. احفظ العبارتين وستستطيع وصف أي ألم.",
+     "keyPointsAr": [
+      "I have a headache / a cold / a fever.",
+      "My back hurts. = ظهري يؤلمني.",
+      "You should rest. = يجب أن ترتاح."
+     ],
+     "examples": [
+      {
+       "en": "I have a bad headache.",
+       "ar": "لديّ صداع شديد."
+      },
+      {
+       "en": "My throat hurts.",
+       "ar": "حلقي يؤلمني."
+      },
+      {
+       "en": "You should drink water and rest.",
+       "ar": "يجب أن تشرب الماء وترتاح."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u3-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Your head hurts. You say:",
+       "options": [
+        "I have a headache.",
+        "I am a headache.",
+        "I make a headache."
+       ],
+       "correctIndex": 0,
+       "explanationAr": "نستخدم have مع الأعراض."
+      },
+      {
+       "id": "a2-u3-l1-p2",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "You look tired. You ___ rest.",
+       "acceptedAnswers": [
+        "should"
+       ],
+       "explanationAr": "should للنصيحة."
+      },
+      {
+       "id": "a2-u3-l1-p3",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Which word means «دواء»?",
+       "options": [
+        "medicine",
+        "menu",
+        "market"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "medicine = دواء."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a2-u3-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Should for Advice",
+     "titleAr": "should للنصيحة",
+     "explanationAr": "should تعني «ينبغي». نستخدمها للنصيحة، وبعدها الفعل مجرد بدون to.",
+     "keyPointsAr": [
+      "You should sleep early.",
+      "You shouldn't drink coffee at night.",
+      "Should I call the doctor?"
+     ],
+     "examples": [
+      {
+       "en": "You should see a doctor.",
+       "ar": "ينبغي أن ترى طبيبًا."
+      },
+      {
+       "en": "He shouldn't eat so much sugar.",
+       "ar": "لا ينبغي أن يأكل هذا القدر من السكر."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u3-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "You ___ smoke. It is bad for you.",
+       "options": [
+        "should",
+        "shouldn't",
+        "don't should"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "للنصح بالترك نستخدم shouldn't."
+      },
+      {
+       "id": "a2-u3-l2-p2",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "You should to rest.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "بعد should يأتي الفعل بدون to."
+      },
+      {
+       "id": "a2-u3-l2-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "___ I take this medicine now?",
+       "acceptedAnswers": [
+        "should"
+       ],
+       "explanationAr": "السؤال يبدأ بـ Should."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u3-w1",
+     "en": "health",
+     "ar": "صحة",
+     "example": "Health is very important.",
+     "exampleAr": "الصحة مهمة جدًا.",
+     "phonetic": "/helθ/",
+     "partOfSpeech": "noun",
+     "category": "health",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w2",
+     "en": "doctor",
+     "ar": "طبيب",
+     "example": "The doctor is very kind.",
+     "exampleAr": "الطبيب لطيف جدًا.",
+     "phonetic": "/ˈdɑːktər/",
+     "partOfSpeech": "noun",
+     "category": "health",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w3",
+     "en": "medicine",
+     "ar": "دواء",
+     "example": "Take this medicine twice a day.",
+     "exampleAr": "خذ هذا الدواء مرتين يوميًا.",
+     "phonetic": "/ˈmedɪsn/",
+     "partOfSpeech": "noun",
+     "category": "health",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w4",
+     "en": "headache",
+     "ar": "صداع",
+     "example": "I have a headache.",
+     "exampleAr": "لديّ صداع.",
+     "phonetic": "/ˈhedeɪk/",
+     "partOfSpeech": "noun",
+     "category": "health",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w5",
+     "en": "tired",
+     "ar": "متعب",
+     "example": "I feel tired today.",
+     "exampleAr": "أشعر بالتعب اليوم.",
+     "phonetic": "/ˈtaɪərd/",
+     "partOfSpeech": "adjective",
+     "category": "health",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w6",
+     "en": "hurt",
+     "ar": "يؤلم",
+     "example": "My leg hurts.",
+     "exampleAr": "ساقي تؤلمني.",
+     "phonetic": "/hɜːrt/",
+     "partOfSpeech": "verb",
+     "category": "health",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w7",
+     "en": "healthy",
+     "ar": "صحي",
+     "example": "Eat healthy food.",
+     "exampleAr": "تناول طعامًا صحيًا.",
+     "phonetic": "/ˈhelθi/",
+     "partOfSpeech": "adjective",
+     "category": "health",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u3"
+    },
+    {
+     "id": "a2-u3-w8",
+     "en": "rest",
+     "ar": "يرتاح / راحة",
+     "example": "You need rest.",
+     "exampleAr": "تحتاج إلى راحة.",
+     "phonetic": "/rest/",
+     "partOfSpeech": "noun",
+     "category": "health",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u3"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u3-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "You ___ sleep more than five hours.",
+     "options": [
+      "should",
+      "shouldn't",
+      "should to"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "النصيحة الإيجابية تستخدم should."
+    },
+    {
+     "id": "a2-u3-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«tired» means:",
+     "options": [
+      "جائع",
+      "متعب",
+      "سعيد"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "tired = متعب."
+    },
+    {
+     "id": "a2-u3-q3",
+     "type": "fillInBlank",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "I have a ___ , my head hurts.",
+     "acceptedAnswers": [
+      "headache"
+     ],
+     "explanationAr": "headache = صداع."
+    },
+    {
+     "id": "a2-u3-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "You should drink more water.",
+     "options": [
+      "You should drink more water.",
+      "You shouldn't drink more water.",
+      "You should think more water."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "should وليس shouldn't."
+    }
+   ]
+  },
+  {
+   "id": "a2-u4",
+   "order": 4,
+   "level": "A2",
+   "titleEn": "Work and Jobs",
+   "titleAr": "العمل والوظائف",
+   "summaryAr": "تحدث عن عملك ومهامك اليومية ومستقبلك المهني.",
+   "systemImage": "briefcase",
+   "lessons": [
+    {
+     "id": "a2-u4-l1",
+     "order": 1,
+     "skill": "vocabulary",
+     "titleEn": "Jobs",
+     "titleAr": "الوظائف",
+     "explanationAr": "لوصف الوظيفة نستخدم: I am a / an + الوظيفة، أو I work as a…",
+     "keyPointsAr": [
+      "I am an engineer.",
+      "I work as a nurse in a hospital.",
+      "I work for a big company."
+     ],
+     "examples": [
+      {
+       "en": "She is a nurse.",
+       "ar": "هي ممرضة."
+      },
+      {
+       "en": "He works as a driver.",
+       "ar": "يعمل سائقًا."
+      },
+      {
+       "en": "I work for a small company.",
+       "ar": "أعمل لدى شركة صغيرة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u4-l1-p1",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "I work ___ a teacher.",
+       "options": [
+        "as",
+        "like",
+        "for"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "work as + الوظيفة."
+      },
+      {
+       "id": "a2-u4-l1-p2",
+       "type": "multipleChoice",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "This person builds bridges:",
+       "options": [
+        "engineer",
+        "nurse",
+        "chef"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "engineer = مهندس."
+      },
+      {
+       "id": "a2-u4-l1-p3",
+       "type": "fillInBlank",
+       "skill": "vocabulary",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "She is ___ engineer.",
+       "acceptedAnswers": [
+        "an"
+       ],
+       "explanationAr": "engineer تبدأ بحرف متحرك، لذلك an."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    },
+    {
+     "id": "a2-u4-l2",
+     "order": 2,
+     "skill": "grammar",
+     "titleEn": "Going to for Plans",
+     "titleAr": "be going to للخطط",
+     "explanationAr": "نستخدم be going to للخطط المقررة مسبقًا في المستقبل.",
+     "keyPointsAr": [
+      "I am going to study medicine.",
+      "She is going to change her job.",
+      "النفي: I'm not going to work tomorrow."
+     ],
+     "examples": [
+      {
+       "en": "I am going to apply for a new job.",
+       "ar": "سأتقدم لوظيفة جديدة."
+      },
+      {
+       "en": "They are going to open a shop.",
+       "ar": "سيفتحون متجرًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u4-l2-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "She ___ going to start next week.",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "مع she نستخدم is."
+      },
+      {
+       "id": "a2-u4-l2-p2",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "We are going ___ travel in July.",
+       "acceptedAnswers": [
+        "to"
+       ],
+       "explanationAr": "الصيغة: going to + الفعل."
+      },
+      {
+       "id": "a2-u4-l2-p3",
+       "type": "trueFalse",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "هل هذه الجملة صحيحة؟",
+       "promptEn": "I am going to studying tonight.",
+       "options": [
+        "صحيحة",
+        "خاطئة"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصحيح: I am going to study tonight."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u4-w1",
+     "en": "job",
+     "ar": "وظيفة",
+     "example": "He has a good job.",
+     "exampleAr": "لديه وظيفة جيدة.",
+     "phonetic": "/dʒɑːb/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w2",
+     "en": "company",
+     "ar": "شركة",
+     "example": "I work for a big company.",
+     "exampleAr": "أعمل لدى شركة كبيرة.",
+     "phonetic": "/ˈkʌmpəni/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w3",
+     "en": "engineer",
+     "ar": "مهندس",
+     "example": "My brother is an engineer.",
+     "exampleAr": "أخي مهندس.",
+     "phonetic": "/ˌendʒɪˈnɪr/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w4",
+     "en": "nurse",
+     "ar": "ممرض/ممرضة",
+     "example": "The nurse helped the patient.",
+     "exampleAr": "ساعدت الممرضة المريض.",
+     "phonetic": "/nɜːrs/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w5",
+     "en": "salary",
+     "ar": "راتب",
+     "example": "The salary is good.",
+     "exampleAr": "الراتب جيد.",
+     "phonetic": "/ˈsæləri/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w6",
+     "en": "meeting",
+     "ar": "اجتماع",
+     "example": "The meeting is at ten.",
+     "exampleAr": "الاجتماع في العاشرة.",
+     "phonetic": "/ˈmiːtɪŋ/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w7",
+     "en": "colleague",
+     "ar": "زميل عمل",
+     "example": "My colleague helped me.",
+     "exampleAr": "ساعدني زميلي.",
+     "phonetic": "/ˈkɑːliːɡ/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u4"
+    },
+    {
+     "id": "a2-u4-w8",
+     "en": "experience",
+     "ar": "خبرة",
+     "example": "She has five years of experience.",
+     "exampleAr": "لديها خمس سنوات خبرة.",
+     "phonetic": "/ɪkˈspɪriəns/",
+     "partOfSpeech": "noun",
+     "category": "work",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u4"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u4-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "They ___ going to move to Riyadh.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "مع they نستخدم are."
+    },
+    {
+     "id": "a2-u4-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "The money you get for your work is your ___.",
+     "options": [
+      "salary",
+      "meeting",
+      "company"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "salary = راتب."
+    },
+    {
+     "id": "a2-u4-q3",
+     "type": "arrangeWords",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+     "promptEn": "",
+     "options": [
+      "going",
+      "I",
+      "to",
+      "am",
+      "start",
+      "a",
+      "new",
+      "job"
+     ],
+     "correctSentence": "I am going to start a new job.",
+     "explanationAr": "الصيغة: am going to + فعل."
+    },
+    {
+     "id": "a2-u4-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "My colleague works in the same company.",
+     "options": [
+      "colleague",
+      "college",
+      "collect"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "colleague = زميل عمل."
+    }
+   ]
+  },
+  {
+   "id": "a2-u5",
+   "order": 5,
+   "level": "A2",
+   "titleEn": "Weather and Seasons",
+   "titleAr": "الطقس والفصول",
+   "summaryAr": "وصف الطقس والفصول والمقارنة بينها.",
+   "systemImage": "cloud.sun",
+   "lessons": [
+    {
+     "id": "a2-u5-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Comparatives",
+     "titleAr": "صيغة المقارنة",
+     "explanationAr": "للمقارنة بين شيئين نضيف er للصفات القصيرة، ونستخدم more مع الصفات الطويلة، ثم than.",
+     "keyPointsAr": [
+      "hot → hotter than",
+      "cold → colder than",
+      "beautiful → more beautiful than",
+      "شاذ: good → better, bad → worse"
+     ],
+     "examples": [
+      {
+       "en": "Summer is hotter than winter.",
+       "ar": "الصيف أحر من الشتاء."
+      },
+      {
+       "en": "This city is more beautiful than that one.",
+       "ar": "هذه المدينة أجمل من تلك."
+      },
+      {
+       "en": "Today is better than yesterday.",
+       "ar": "اليوم أفضل من أمس."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u5-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Jazan is ___ than Abha in summer.",
+       "options": [
+        "hot",
+        "hotter",
+        "more hot"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصفة القصيرة تأخذ er."
+      },
+      {
+       "id": "a2-u5-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "This book is ___ than that one.",
+       "options": [
+        "interestinger",
+        "more interesting",
+        "most interesting"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "الصفة الطويلة تأخذ more."
+      },
+      {
+       "id": "a2-u5-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "Today is ___ than yesterday. (good)",
+       "acceptedAnswers": [
+        "better"
+       ],
+       "explanationAr": "شاذ: good ← better."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 20
+    },
+    {
+     "id": "a2-u5-l2",
+     "order": 2,
+     "skill": "listening",
+     "titleEn": "Weather Report",
+     "titleAr": "نشرة الطقس",
+     "explanationAr": "استمع إلى نشرة قصيرة عن الطقس. ركّز على درجات الحرارة وأسماء المدن.",
+     "keyPointsAr": [
+      "degrees = درجات",
+      "sunny / rainy / windy / cloudy",
+      "It will be… = سيكون…"
+     ],
+     "examples": [
+      {
+       "en": "It is sunny and hot today.",
+       "ar": "الجو مشمس وحار اليوم."
+      },
+      {
+       "en": "Tomorrow will be cloudy.",
+       "ar": "غدًا سيكون غائمًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": "Good morning. Here is the weather. Today it is sunny in Jazan, and the temperature is thirty-five degrees. In Abha it is cooler, about twenty degrees. Tomorrow will be cloudy with some rain in the evening.",
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u5-l2-p1",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A2",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "Today it is sunny in Jazan, and the temperature is thirty-five degrees.",
+       "options": [
+        "35 degrees",
+        "25 degrees",
+        "15 degrees"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "قال: thirty-five degrees."
+      },
+      {
+       "id": "a2-u5-l2-p2",
+       "type": "listening",
+       "skill": "listening",
+       "level": "A2",
+       "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+       "promptEn": "",
+       "audioText": "Tomorrow will be cloudy with some rain in the evening.",
+       "options": [
+        "Cloudy with rain",
+        "Sunny and hot",
+        "Windy and cold"
+       ],
+       "correctIndex": 0,
+       "explanationAr": "cloudy with some rain."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 20
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u5-w1",
+     "en": "weather",
+     "ar": "طقس",
+     "example": "The weather is nice today.",
+     "exampleAr": "الطقس جميل اليوم.",
+     "phonetic": "/ˈweðər/",
+     "partOfSpeech": "noun",
+     "category": "weather",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w2",
+     "en": "hot",
+     "ar": "حار",
+     "example": "It is very hot in summer.",
+     "exampleAr": "الجو حار جدًا في الصيف.",
+     "phonetic": "/hɑːt/",
+     "partOfSpeech": "adjective",
+     "category": "weather",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w3",
+     "en": "cold",
+     "ar": "بارد",
+     "example": "The water is cold.",
+     "exampleAr": "الماء بارد.",
+     "phonetic": "/koʊld/",
+     "partOfSpeech": "adjective",
+     "category": "weather",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w4",
+     "en": "rain",
+     "ar": "مطر",
+     "example": "The rain stopped an hour ago.",
+     "exampleAr": "توقف المطر قبل ساعة.",
+     "phonetic": "/reɪn/",
+     "partOfSpeech": "noun",
+     "category": "weather",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w5",
+     "en": "wind",
+     "ar": "رياح",
+     "example": "The wind is strong today.",
+     "exampleAr": "الرياح قوية اليوم.",
+     "phonetic": "/wɪnd/",
+     "partOfSpeech": "noun",
+     "category": "weather",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w6",
+     "en": "summer",
+     "ar": "صيف",
+     "example": "We travel in summer.",
+     "exampleAr": "نسافر في الصيف.",
+     "phonetic": "/ˈsʌmər/",
+     "partOfSpeech": "noun",
+     "category": "seasons",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w7",
+     "en": "winter",
+     "ar": "شتاء",
+     "example": "Winter here is short.",
+     "exampleAr": "الشتاء هنا قصير.",
+     "phonetic": "/ˈwɪntər/",
+     "partOfSpeech": "noun",
+     "category": "seasons",
+     "difficulty": 1,
+     "level": "A2",
+     "unitID": "a2-u5"
+    },
+    {
+     "id": "a2-u5-w8",
+     "en": "temperature",
+     "ar": "درجة الحرارة",
+     "example": "The temperature is forty degrees.",
+     "exampleAr": "درجة الحرارة أربعون.",
+     "phonetic": "/ˈtemprətʃər/",
+     "partOfSpeech": "noun",
+     "category": "weather",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u5"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u5-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "Winter is ___ than summer.",
+     "options": [
+      "cold",
+      "colder",
+      "more cold"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "colder than."
+    },
+    {
+     "id": "a2-u5-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«temperature» means:",
+     "options": [
+      "الرياح",
+      "درجة الحرارة",
+      "المطر"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "temperature = درجة الحرارة."
+    },
+    {
+     "id": "a2-u5-q3",
+     "type": "fillInBlank",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "Today is ___ than yesterday. (bad)",
+     "acceptedAnswers": [
+      "worse"
+     ],
+     "explanationAr": "شاذ: bad ← worse."
+    },
+    {
+     "id": "a2-u5-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "It will be windy and cold tomorrow.",
+     "options": [
+      "Windy and cold",
+      "Sunny and warm",
+      "Rainy and hot"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "windy and cold."
+    }
+   ]
+  },
+  {
+   "id": "a2-u6",
+   "order": 6,
+   "level": "A2",
+   "titleEn": "Making Plans",
+   "titleAr": "وضع الخطط",
+   "summaryAr": "الترتيب للمستقبل والدعوات والاعتذار المهذب.",
+   "systemImage": "calendar",
+   "lessons": [
+    {
+     "id": "a2-u6-l1",
+     "order": 1,
+     "skill": "grammar",
+     "titleEn": "Will vs Going to",
+     "titleAr": "will مقابل going to",
+     "explanationAr": "نستخدم going to للخطة المقررة سابقًا، وwill للقرار اللحظي أو التوقع.",
+     "keyPointsAr": [
+      "I'm going to visit my aunt. (خطة سابقة)",
+      "The phone is ringing — I'll answer it. (قرار الآن)",
+      "I think it will rain tomorrow. (توقع)"
+     ],
+     "examples": [
+      {
+       "en": "I'm going to study tonight.",
+       "ar": "سأدرس الليلة (خطة)."
+      },
+      {
+       "en": "I'll help you with that.",
+       "ar": "سأساعدك في ذلك (قرار الآن)."
+      },
+      {
+       "en": "It will be hot tomorrow.",
+       "ar": "سيكون الجو حارًا غدًا."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u6-l1-p1",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "That bag looks heavy. I ___ help you.",
+       "options": [
+        "am going to",
+        "will",
+        "would"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "قرار لحظي ← will."
+      },
+      {
+       "id": "a2-u6-l1-p2",
+       "type": "multipleChoice",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "We ___ travel next month. We booked the tickets.",
+       "options": [
+        "will",
+        "are going to",
+        "go"
+       ],
+       "correctIndex": 1,
+       "explanationAr": "خطة محجوزة مسبقًا ← going to."
+      },
+      {
+       "id": "a2-u6-l1-p3",
+       "type": "fillInBlank",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+       "promptEn": "I think it ___ rain tomorrow.",
+       "acceptedAnswers": [
+        "will",
+        "'ll"
+       ],
+       "explanationAr": "التوقع يستخدم will."
+      }
+     ],
+     "estimatedMinutes": 7,
+     "xpReward": 25
+    },
+    {
+     "id": "a2-u6-l2",
+     "order": 2,
+     "skill": "speaking",
+     "titleEn": "Invitations",
+     "titleAr": "الدعوات",
+     "explanationAr": "تدرب على الدعوة والقبول والاعتذار بأدب.",
+     "keyPointsAr": [
+      "Would you like to…? = هل تود…؟",
+      "I'd love to. = يسعدني ذلك.",
+      "Sorry, I can't. I'm busy. = آسف، لا أستطيع."
+     ],
+     "examples": [
+      {
+       "en": "Would you like to have dinner with us?",
+       "ar": "هل تود تناول العشاء معنا؟"
+      },
+      {
+       "en": "I'd love to, thank you.",
+       "ar": "يسعدني ذلك، شكرًا."
+      },
+      {
+       "en": "Sorry, I can't tonight.",
+       "ar": "آسف، لا أستطيع الليلة."
+      }
+     ],
+     "readingPassage": null,
+     "listeningScript": null,
+     "speakingPrompts": [
+      "Would you like to join us for lunch?",
+      "I'd love to, thank you.",
+      "Sorry, I can't. I'm busy tonight.",
+      "Let's meet on Saturday morning."
+     ],
+     "writingPromptAr": null,
+     "practice": [
+      {
+       "id": "a2-u6-l2-p1",
+       "type": "multipleChoice",
+       "skill": "speaking",
+       "level": "A2",
+       "promptAr": "اختر الإجابة الصحيحة",
+       "promptEn": "Choose the polite invitation:",
+       "options": [
+        "Come with me now.",
+        "Would you like to come with me?",
+        "You come with me."
+       ],
+       "correctIndex": 1,
+       "explanationAr": "Would you like…? هي الصيغة المهذبة."
+      },
+      {
+       "id": "a2-u6-l2-p2",
+       "type": "arrangeWords",
+       "skill": "grammar",
+       "level": "A2",
+       "promptAr": "رتّب الكلمات لتكوّن جملة صحيحة",
+       "promptEn": "",
+       "options": [
+        "like",
+        "Would",
+        "join",
+        "you",
+        "to",
+        "us"
+       ],
+       "correctSentence": "Would you like to join us?",
+       "explanationAr": "Would + you + like + to + فعل."
+      }
+     ],
+     "estimatedMinutes": 6,
+     "xpReward": 25
+    }
+   ],
+   "vocabulary": [
+    {
+     "id": "a2-u6-w1",
+     "en": "plan",
+     "ar": "خطة / يخطط",
+     "example": "What is your plan for today?",
+     "exampleAr": "ما خطتك اليوم؟",
+     "phonetic": "/plæn/",
+     "partOfSpeech": "noun",
+     "category": "plans",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w2",
+     "en": "invite",
+     "ar": "يدعو",
+     "example": "They invited us to dinner.",
+     "exampleAr": "دعونا إلى العشاء.",
+     "phonetic": "/ɪnˈvaɪt/",
+     "partOfSpeech": "verb",
+     "category": "plans",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w3",
+     "en": "busy",
+     "ar": "مشغول",
+     "example": "I am busy this week.",
+     "exampleAr": "أنا مشغول هذا الأسبوع.",
+     "phonetic": "/ˈbɪzi/",
+     "partOfSpeech": "adjective",
+     "category": "plans",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w4",
+     "en": "free",
+     "ar": "متفرغ",
+     "example": "Are you free tomorrow?",
+     "exampleAr": "هل أنت متفرغ غدًا؟",
+     "phonetic": "/friː/",
+     "partOfSpeech": "adjective",
+     "category": "plans",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w5",
+     "en": "maybe",
+     "ar": "ربما",
+     "example": "Maybe I will come later.",
+     "exampleAr": "ربما آتي لاحقًا.",
+     "phonetic": "/ˈmeɪbi/",
+     "partOfSpeech": "adverb",
+     "category": "plans",
+     "difficulty": 2,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w6",
+     "en": "decide",
+     "ar": "يقرر",
+     "example": "We decided to stay home.",
+     "exampleAr": "قررنا البقاء في المنزل.",
+     "phonetic": "/dɪˈsaɪd/",
+     "partOfSpeech": "verb",
+     "category": "plans",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w7",
+     "en": "arrange",
+     "ar": "يرتّب",
+     "example": "Let's arrange a meeting.",
+     "exampleAr": "لنرتّب اجتماعًا.",
+     "phonetic": "/əˈreɪndʒ/",
+     "partOfSpeech": "verb",
+     "category": "plans",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u6"
+    },
+    {
+     "id": "a2-u6-w8",
+     "en": "appointment",
+     "ar": "موعد",
+     "example": "I have an appointment at four.",
+     "exampleAr": "لديّ موعد في الرابعة.",
+     "phonetic": "/əˈpɔɪntmənt/",
+     "partOfSpeech": "noun",
+     "category": "plans",
+     "difficulty": 3,
+     "level": "A2",
+     "unitID": "a2-u6"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "a2-u6-q1",
+     "type": "multipleChoice",
+     "skill": "grammar",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "Look at those clouds! It ___ rain.",
+     "options": [
+      "is going to",
+      "will be",
+      "would"
+     ],
+     "correctIndex": 0,
+     "explanationAr": "دليل حاضر أمامنا ← going to."
+    },
+    {
+     "id": "a2-u6-q2",
+     "type": "multipleChoice",
+     "skill": "vocabulary",
+     "level": "A2",
+     "promptAr": "اختر الإجابة الصحيحة",
+     "promptEn": "«busy» means:",
+     "options": [
+      "متفرغ",
+      "مشغول",
+      "متعب"
+     ],
+     "correctIndex": 1,
+     "explanationAr": "busy = مشغول."
+    },
+    {
+     "id": "a2-u6-q3",
+     "type": "fillInBlank",
+     "skill": "speaking",
+     "level": "A2",
+     "promptAr": "أكمل الفراغ بالكلمة المناسبة",
+     "promptEn": "___ you like to come with us?",
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanationAr": "الدعوة المهذبة تبدأ بـ Would."
+    },
+    {
+     "id": "a2-u6-q4",
+     "type": "listening",
+     "skill": "listening",
+     "level": "A2",
+     "promptAr": "استمع جيدًا ثم اختر ما سمعته",
+     "promptEn": "",
+     "audioText": "I have an appointment at four o'clock.",
+     "options": [
+      "At four o'clock.",
+      "At five o'clock.",
+      "At nine o'clock."
+     ],
+     "correctIndex": 0,
+     "explanationAr": "four وليس five."
+    }
+   ]
+  }
+ ]
+}
