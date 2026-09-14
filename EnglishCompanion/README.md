@@ -87,7 +87,7 @@
 | **Xcode** | **16.0 أو أحدث** (مطلوب — المشروع يستخدم مجلدات متزامنة `objectVersion = 77`) |
 | **iOS المستهدف** | **iOS 17.0** فأعلى |
 | Swift | 5.9+ (وضع لغة Swift 5) |
-| الأجهزة | iPhone و iPad (`TARGETED_DEVICE_FAMILY = 1,2`) — الاتجاه عمودي على iPhone |
+| الأجهزة | **iPhone فقط** (`TARGETED_DEVICE_FAMILY = 1`) — الاتجاه عمودي |
 | حساب Apple | Apple ID مجاني يكفي للتشغيل على جهازك؛ حساب Apple Developer المدفوع (٩٩$/سنة) مطلوب للنشر |
 
 > إن كان لديك Xcode 15، افتح `project.pbxproj` وغيّر `objectVersion = 77` إلى `70`،
